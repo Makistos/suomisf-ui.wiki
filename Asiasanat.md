@@ -10,7 +10,7 @@ Asiasanat on ryhmitelty luokkiin jotka noudattavat jossain määrin Kirjasammon 
 * Tyyli - Teoksen tyyli sekä sellaiset genret jotka eivät sovi järjestelmän genrejen alle,
 * Listat - Erilaisia teoslistauksia, esimerkiksi teoksia, joista on olemassa elokuva,
 * Paikat - Paikat, joissa teokset tapahtuvat,
-* Toimijat - Erilaiset toimijat (subjekti tai objekt),
+* Toimijat - Erilaiset toimijat (subjekti),
 * Tapahtuma-aika - Mihin aikaan teos sijoittuu, ei siis teoksen kirjoittamisajankohta,
 * Aihe - kaikki muut asiasanat.
 
