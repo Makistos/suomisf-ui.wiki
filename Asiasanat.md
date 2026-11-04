@@ -47,6 +47,47 @@ Kirjasampo käyttää asiasanojen yhdistelmiä, kuten alalaidassa oleva "etsint�
 
 Tallenna-napin painaminen tallentaa asiasanat teokselle ja kirjaa päivämäärän. Jo olemassaolevia asiasanoja ei koskaan poisteta vaikka Kirjasammosta asiasanaa ei löytyisikään.
 
+## Kirjasammon semanttinen haku
+
+Kirjasammosta voi hakea teoksia semanttisella haulla. Alla oleva esimerkki hakee kaikki teokset, joilta löytyy sekä tieteiskirjallisuus että kulttikirjat tiedoista. Tämän haun voi syöttää osoitteessa https://ldf.fi/kirjasampo/sparql.
+
+```
+PREFIX skos:     <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX kaunokki: <http://www.yso.fi/onto/kaunokki#>
+
+SELECT ?title
+       (GROUP_CONCAT(DISTINCT ?authorName; separator=", ") AS ?authors)
+       ?page
+WHERE {
+  # --- Edit these: label variants for each tag ---
+  VALUES ?tagALabel { "tieteiskirjallisuus"@fi "Tieteiskirjallisuus"@fi }
+  VALUES ?tagBLabel { "kulttikirjat"@fi "kulttikirja"@fi "Kulttikirjat"@fi }
+
+  ?tagA skos:prefLabel|rdfs:label ?tagALabel .
+  ?tagB skos:prefLabel|rdfs:label ?tagBLabel .
+
+  # --- ?tagAProp / ?tagBProp match any link type;
+  #     replace with e.g. kaunokki:laji to restrict ---
+  ?work ?tagAProp ?tagA ;
+        ?tagBProp ?tagB .
+
+  OPTIONAL { ?work skos:prefLabel|rdfs:label ?title }
+  OPTIONAL {
+    ?work kaunokki:tekija ?author .
+    ?author skos:prefLabel|rdfs:label ?authorName .
+  }
+  BIND(REPLACE(STR(?work), "^http://seco.tkk.fi/saha3/", "saha3:") AS ?short)
+  BIND(IRI(CONCAT("https://www.kirjasampo.fi/fi/kulsa/",
+                  ENCODE_FOR_URI(ENCODE_FOR_URI(?short)))) AS ?page)
+}
+GROUP BY ?title ?page
+ORDER BY ?title
+LIMIT 500
+```
+
+Yksittäisillä kentillä voi etsiä myös osoitteessa https://analyysi.kirjasampo.fi/fi.
+
 ## Yhteenveto
 1. Tarkista onko vastaavaa asiasanaa jo olemassa. Mutta ei hätää, virheen voi korjata!
 2. Konkreettiset, laskettavat asiat monikossa, abstraktit, ei laskettavat yksikössä.
