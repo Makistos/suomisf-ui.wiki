@@ -46,3 +46,10 @@ Dialogin ominaisuuksiin kuullu mahdollisuus määritellä pysyvästi ohitettavak
 Kirjasampo käyttää asiasanojen yhdistelmiä, kuten alalaidassa oleva "etsintä : käsikirjoitukset". SF-Bibliografiassa näitä ei ole, joten asiasanan nimeksi on vaihdettu "käsikirjoituksen etsintä". Tässä kentässä voi nimetä minkä tahansa Kirjasammon asiasanan uusiksi ja järjestelmä muistaa sen jatkossa. Kenttään voi syöttää joko kokonaan uuden asiasanan, jolloin myös ryhmän voi valita, tai voi hakea olemassaolevan.
 
 Tallenna-napin painaminen tallentaa asiasanat teokselle ja kirjaa päivämäärän. Jo olemassaolevia asiasanoja ei koskaan poisteta vaikka Kirjasammosta asiasanaa ei löytyisikään.
+
+## Yhteenveto
+1. Tarkista onko vastaavaa asiasanaa jo olemassa. Mutta ei hätää, virheen voi korjata!
+2. Konkreettiset, laskettavat asiat monikossa, abstraktit, ei laskettavat yksikössä.
+3. Korvaa Kirjasampon yhdistelmäasiasanat ("etsintä : käsikirjoitukset") yhdellä termillä ("käsikirjoituksen etsintä").
+4. Henkilön nimestä ja kuvitteellisista paikoista asiasana vain poikkeustapauksissa.
+5. Tapahtuma-aika joko ajanjakson nimenä tai vuosikymmenenä (1900- ja 2000-luvut) tai vuosisatana (muut ajat). Ei yksittäisiä vuosilukuja.
