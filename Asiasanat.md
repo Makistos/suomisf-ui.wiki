@@ -1,7 +1,7 @@
 # Asiasanat
 SF-Bibliografian asiasanat on tarkoitettu sekä käyttäjien avuksi että mahdollistamaan erilaiset automaattiset toiminnot kuten samankaltaisten teosten löytäminen.
 
-Pääosa asiasanoista tulee [Kirjasampo](http://www.kirjasampo.fi)-palvelusta joka noudattaa ilmeisesti [Finton](finto.fi) ontologiaa. Joitakin asiasanoja on poimittu myös [Risingshadowista](http://www.risingshadow.fi)-sivustolta sekä lisätty käsin oman harkinnan mukaan.
+Pääosa asiasanoista tulee [Kirjasampo](http://www.kirjasampo.fi)-palvelusta joka noudattaa ilmeisesti [Finton](finto.fi) ontologiaa. Joitakin asiasanoja on poimittu myös [Risingshadow](http://www.risingshadow.fi)-sivustolta sekä lisätty käsin oman harkinnan mukaan.
 
 ## Asiasanojen luokittelu
 
