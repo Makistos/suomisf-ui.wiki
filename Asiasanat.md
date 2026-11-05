@@ -90,7 +90,7 @@ Yksittäisillä kentillä voi etsiä myös osoitteessa https://analyysi.kirjasam
 
 ## Yhteenveto
 1. Tarkista onko vastaavaa asiasanaa jo olemassa. Mutta ei hätää, virheen voi korjata!
-2. Konkreettiset, laskettavat asiat monikossa, abstraktit, ei laskettavat yksikössä.
+2. Konkreettiset, laskettavat asiat monikossa, abstraktit, ei laskettavat yksikössä. Tämä ei koske aligenrejä, tyylejä tai asioita joita on luonnostaan vain yksi (maa, aurinko ym).
 3. Korvaa Kirjasampon yhdistelmäasiasanat ("etsintä : käsikirjoitukset") yhdellä termillä ("käsikirjoituksen etsintä").
 4. Henkilön nimestä ja kuvitteellisista paikoista asiasana vain poikkeustapauksissa.
 5. Tapahtuma-aika joko ajanjakson nimenä tai vuosikymmenenä (1900- ja 2000-luvut) tai vuosisatana (muut ajat). Ei yksittäisiä vuosilukuja.
