@@ -434,13 +434,36 @@ Paras vastaavuus on ilmoituksella, joka on samaa painosta ja jonka kunto on sama
 
 ## Oma profiili
 
+Omalle profiilisivullesi pääset päävalikon käyttäjävalikosta: **Omat tiedot**. Sivun yläosan painikkeista valitaan, mitä sivulla näytetään.
+
+![Profiilisivun painikkeet](images/ohje/profiili.png)
+
+**Huomaa:** kirjahyllysi tiedot eivät ole yksityisiä. Profiilisivusi omistetut kirjat, muistilista, luetut kirjat ja arviot sekä niiden muistiinpanot näkyvät myös muille sivuston käyttäjille.
+
 ### Omistetut, Muistilista ja Luetut
+
+* **Omistetut:** omistamasi painokset taulukkona: tekijä, nimi, vuosi, laitos, painos, kunto ja lisätiedot. Taulukon yläreunassa on kirjojen määrä, ja *Näytettävät sarakkeet* -valinnalla voi lisätä tai piilottaa sarakkeita, esim. kustantajan. Sarakkeen otsikosta taulukon voi järjestää, ja tekijällä ja nimellä voi rajata.
+* **Muistilista:** muistilistallasi olevat painokset samanlaisena taulukkona.
+* **Luetut:** luetuiksi merkitsemäsi teokset: tekijä, nimi, vuosi, arvio ja muistiinpano. Listaa voi rajata hakusanalla.
 
 ### Tilastoja
 
+**Tilastoja** näyttää kaavioita omistamistasi (*Omistetut teokset*) ja lukemistasi (*Luetut teokset*) kirjoista: genret, teostyypit, alkukielet ja kustantajat sekä lukuja, kuten sivuja yhteensä, novellien määrä kokoelmissa ja kirjojen viemä hyllytila metreinä (*Hyllynleveys*).
+
 ### Kokoelman arvo
 
+**Kokoelman arvo** arvioi omistamiesi kirjojen arvon antikvariaattien hintojen perusteella (ks. [Painosten hinnat](#painosten-hinnat)). Ikkunassa ovat:
+
+* kirjojen määrä, montako niistä on hinnoiteltu ja monelleko hintaa ei löydy
+* arvioitu kokonaisarvo
+* kaaviot hintojen jakaumasta ja siitä, kuinka hyvin hinnat vastaavat kirjojasi (*osuvuus*)
+* taulukko kirjoista: tekijä, teos, painos, kunto, hinta, myyjä ja osuvuus
+
+Arvio on suuntaa antava: se perustuu myynti-ilmoitusten hintoihin, ei toteutuneisiin kauppoihin.
+
 ### Muut käyttäjät
+
+Käyttäjävalikon **Käyttäjät** listaa sivuston käyttäjät. Taulukossa ovat käyttäjän nimi ja rooli sekä omistettujen painosten, muistilistalla olevien painosten ja luettujen teosten määrät. Listaa voi rajata nimellä ja järjestää sarakkeiden otsikoista. Nimestä pääsee käyttäjän profiilisivulle, jolla näkyvät samat tiedot kuin omassa profiilissa.
 
 ## Tilastot
 
