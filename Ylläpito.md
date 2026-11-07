@@ -568,6 +568,18 @@ Kuvien alkuperästä: kansikuvat on koottu useilta sivustoilta, ja osa on itse s
 
 ## Muutoshistoria
 
+Järjestelmä kirjaa lisäykset, muutokset ja poistot muutoshistoriaan: mitä muutettiin, milloin, kuka muutti ja mikä oli vanha arvo.
+
+**Teoksen muutoshistoria.** Teossivun välilehdellä *Muutoshistoria* näkyvät teoksen muutokset päivän, kohteen (teos, painos ym.), toiminnon ja muokkaajan mukaan ryhmiteltyinä. Päivitysrivin nuolesta aukeavat muuttuneet kentät ja niiden vanhat arvot.
+
+![Teoksen muutoshistoria](images/yllapito/muutoshistoria.png)
+
+Ylläpitäjälle näkyy lisäksi *Poista*-sarake. Se poistaa yksittäisen rivin muutoshistoriasta, esim. turhan tai virheellisen merkinnän. Poisto tapahtuu heti ilman vahvistusta, eikä sitä voi perua.
+
+**Poisto ei peru muutosta.** Muutoshistoriasta ei voi palauttaa vanhaa arvoa. Jos muutos pitää perua, kirjoita vanha arvo takaisin lomakkeelle.
+
+**Kaikki muutokset.** Sivulla `/changes` (etusivun alalaidan linkki *Muutokset*) ovat kaikkien kohteiden viimeisimmät muutokset. Listaa voi rajata kohteen nimen ja taulun (esim. teos, henkilö) mukaan.
+
 ## Tilastot
 ### Kävijät
 ### Käynnit
