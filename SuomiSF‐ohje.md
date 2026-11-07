@@ -503,4 +503,25 @@ Yksittäisen teoksen ja sen painosten muutokset näkyvät myös teossivun *Muuto
 
 ## Usein kysytyt kysymykset (UKK)
 
+Sivuston oma UKK-sivu löytyy etusivun alalaidan linkistä *Tietoja sivustosta*. Tässä ovat sen keskeiset vastaukset.
+
+**Mistä sivuston tiedot tulevat?**
+Suurin osa kirjoista on peräisin alkuperäisestä kirjaluettelosta. Tietoja on laajennettu ja uusia kirjoja lisätty omien kokoelmien sekä erityisesti Kansalliskirjaston (perustiedot, kuten ISBN), Risingshadow'n (kuvaukset) ja Kirjasammon (asiasanat) avulla. Kansikuvat ovat pääosin Antikvaarista, Kansalliskirjastosta ja Risingshadow'sta, ja paljon kansia on skannattu omista kirjoista. Henkilöiden kuvat ovat Wikipediasta, Wikimedia Commonsista ja Wikidatasta, ja niistä käytetään vain sellaisia, joiden lisenssi sallii uudelleenkäytön.
+
+**Mitä eroa on sidotulla ja nidotulla kirjalla?**
+Yleisesti ottaen sidottu tarkoittaa kovakantista ja nidottu pehmeäkantista kirjaa.
+
+**Mitä ovat ylivetokansi ja kansipaperi?**
+Ylivetokansi on kovakantisen kirjan kanteen painettu kuva. Pehmeäkantisissa kirjoissa se on niin yleinen, ettei sitä mainita erikseen. Kansipaperi on kovakantisen kirjan erillinen, irrallinen suojakansi. Näistä tiedoista bibliografia on varsin puutteellinen, koska tietoa ei aina ole saatavilla.
+
+**Mitä eroa on laitoksella ja painoksella?**
+Painos on perinteisesti yksi kerralla painettu erä kirjoja. Laitos vaihtuu, kun kirjan sisältö muuttuu: tyypillisesti kun kustantaja tai kääntäjä vaihtuu tai kirjaan lisätään kuvitus. Kirjoissa olevia laitos- ja painostietoja noudatetaan aina, ja Kansalliskirjaston tietoja lähes aina. Koska kustantajat jättävät painostiedon yhä useammin pois ja numerointikäytännöt vaihtelevat, painoksen numero on toisinaan jouduttu arvaamaan. Ks. myös [Teos, painos ja laitos](#teos-painos-ja-laitos).
+
+**Millä sivusto on tehty?**
+Käyttöliittymä on tehty TypeScriptillä ja Reactilla (komponenttikirjasto PrimeReact) ja taustajärjestelmä Pythonilla ja Flaskilla. Kaikki koodi on vapaata: käyttöliittymä on osoitteessa [github.com/Makistos/suomisf-ui](https://github.com/Makistos/suomisf-ui) ja taustajärjestelmä osoitteessa [github.com/Makistos/suomisf](https://github.com/Makistos/suomisf).
+
 ## Virheiden ilmoittaminen
+
+Bibliografiassa on varmasti virheitä ja puutteita. Tietoja on koottu monista lähteistä, ja jopa Kansalliskirjaston tiedoissa on virheitä ja siitä puuttuu paljon painoksia.
+
+Sekä sisällöllisistä virheistä että sivuston toimintaan liittyvistä ongelmista voi ilmoittaa sähköpostilla osoitteeseen **yp (at) sf-bibliografia.fi**. Kerro ilmoituksessa, mitä sivua tai kirjaa asia koskee (esim. sivun osoite) ja mikä tieto on väärin tai puuttuu. Jos tiedät oikean tiedon lähteen, mainitse sekin. Myös puuttuvien kirjojen ja kansikuvien tiedot ovat tervetulleita.
