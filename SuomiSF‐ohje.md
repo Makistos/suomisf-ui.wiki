@@ -363,11 +363,29 @@ Jos valinnoilla ei löydy yhtään kirjaa, sivu näyttää edelliset ehdotukset 
 
 ## Käyttäjätili
 
+Sivustoa voi selata ja hakea ilman tunnusta. Tunnus tarvitaan omiin toimintoihin: omien kirjojen, muistilistan ja luettujen kirjojen merkitsemiseen, omaan profiiliin, kirjaehdotusten *Vain omistamani* ja *Piilota luetut* -valintoihin, painosten hintatietoihin sekä [tilastoihin](#tilastot).
+
 ### Rekisteröityminen
+
+Valitse päävalikon käyttäjävalikosta (henkilökuvake) **Rekisteröidy** tai kirjautumisikkunan linkki *Luo tunnus!*. Anna käyttäjätunnus ja salasana kahteen kertaan ja paina *Luo tunnus*. Olet heti kirjautuneena.
+
+Sähköpostiosoite ei ole pakollinen, mutta ilman sitä unohtunutta salasanaa ei voi vaihtaa itse. Osoitetta ei voi lisätä jälkikäteen. Samaa käyttäjätunnusta tai sähköpostiosoitetta ei voi käyttää kahteen tunnukseen.
+
+![Rekisteröityminen](images/ohje/rekisteroityminen.png)
 
 ### Kirjautuminen
 
+Valitse käyttäjävalikosta **Kirjaudu**, anna käyttäjätunnus ja salasana ja paina *Kirjaudu*. Kirjautuneena käyttäjänimesi näkyy päävalikossa, ja sen takaa löytyvät *Käyttäjät*, *Omat tiedot* ja *Kirjaudu ulos*.
+
+![Kirjautuminen](images/ohje/kirjautuminen.png)
+
 ### Unohtunut salasana
+
+1. Valitse kirjautumisikkunasta **Unohtuiko salasana?**.
+2. Anna tunnukseesi liitetty sähköpostiosoite ja paina *Lähetä palautuslinkki*. Jos osoitteella on tunnus, siihen lähetetään linkki salasanan vaihtamiseen.
+3. Avaa linkki, kirjoita uusi salasana kahteen kertaan (vähintään kuusi merkkiä) ja paina *Vaihda salasana*. Kirjaudu sitten sisään uudella salasanalla.
+
+Linkki on voimassa vain rajoitetun ajan. Jos se on vanhentunut, pyydä uusi linkki. Jos tunnukseesi ei ole liitetty sähköpostiosoitetta, ota yhteyttä ylläpitoon (ks. [Virheiden ilmoittaminen](#virheiden-ilmoittaminen)).
 
 ## Oma kirjahylly
 
