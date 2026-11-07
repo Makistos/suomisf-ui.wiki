@@ -492,6 +492,15 @@ Valittu välilehti näkyy sivun osoitteessa, joten linkki vie suoraan oikealle v
 
 ## Uusimmat lisäykset ja muutokset
 
+**Viimeisimmät lisäykset** -sivulle pääsee etusivun *Viimeisimmät lisäykset* -osion linkistä *Katso kaikki*. Sivulla ovat viimeksi tietokantaan lisätyt kohteet. Yläreunan valinnoista valitaan:
+
+* **Näytettävät lisäykset:** Teokset (oletus), Painokset, Novellit, Henkilöt tai Kannet
+* **Lukumäärä:** 10, 20, 50 tai 100
+
+**Muutokset**-sivulla (etusivun alalaidan linkki *Muutokset*) ovat kaikki viimeisen 30 päivän aikana tehdyt lisäykset, muutokset ja poistot. Taulukossa ovat muutetun kohteen nimi, taulu (esim. Teos, Painos, Henkilö), muuttunut kenttä, vanha ja uusi arvo, muutosaika ja toiminto (*Uusi*, *Päivitys* tai *Poisto*). Nimestä pääsee kohteen sivulle. Listaa voi rajata nimellä, taululla ja toiminnolla, ja se näytetään 50 rivin sivuina.
+
+Yksittäisen teoksen ja sen painosten muutokset näkyvät myös teossivun *Muutoshistoria*-välilehdellä (ks. [Muutoshistoria](#muutoshistoria)).
+
 ## Usein kysytyt kysymykset (UKK)
 
 ## Virheiden ilmoittaminen
