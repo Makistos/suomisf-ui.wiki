@@ -93,17 +93,99 @@ Etusivulla ovat:
 
 ### Kirjatietokanta
 
+Päävalikon **Kirjat** avaa Kirjatietokannan, jossa kirjoja voi selata kirjoittajan sukunimen alkukirjaimen mukaan tai hakea tarkemmin ehdoin.
+
+* **Alkukirjaimet:** sivun yläosan kirjaimesta saat kaikki kirjat, joiden kirjoittajan sukunimi alkaa sillä kirjaimella.
+* **Hakuehdot:** *Hakuehdot*-otsikosta aukeaa hakulomake. Täytä haluamasi kentät ja paina *Hae*. Tyhjiä kenttiä ei huomioida, ja täytettyjen kenttien ehtojen pitää täyttyä kaikkien.
+
+![Kirjatietokanta hakuehdot avattuna](images/ohje/kirjatietokanta.png)
+
+| Hakuehto | Hakee |
+|---|---|
+| Kirjoittaja | kirjoittajan nimen alulla, joko muodossa *Sukunimi, Etunimi* tai *Etunimi Sukunimi* |
+| Nimi | suomenkielisen nimen jonkin sanan alulla |
+| Alkukielinen nimi | alkuteoksen nimen jonkin sanan alulla |
+| Julkaistu aikaisintaan / viimeistään | alkuteoksen ilmestymisvuodella |
+| Painettu aikaisintaan / viimeistään | ensimmäisen suomenkielisen painoksen vuodella |
+| Genret | yhdellä tai useammalla genrellä |
+| Kansallisuus | kirjoittajan kansallisuudella |
+| Tyyppi | teoksen tyypillä (romaani, kokoelma, antologia jne.) |
+
+**Tuloslista.** Tulokset näytetään kirjoittajittain ryhmiteltyinä. Listan yläpuolella olevilla valinnoilla voi muuttaa näkymää:
+
+* **Lista / Kannet:** kirjat tekstilistana tai kansikuvina.
+* **Ryhmittele tekijän mukaan:** kun valinta otetaan pois, kirjat ovat yhtenä listana.
+* **Järjestys:** nimen, alkuperäisen nimen, ensipainoksen vuoden tai alkuperäisen vuoden mukaan.
+* **Tilastoja** näyttää kaavioita hakutuloksen kirjoista.
+* Oikean reunan painikkeista valitaan, näytetäänkö kustakin kirjasta vain ensimmäinen painos vai myös myöhemmät painokset.
+
+Listassa kirjan nimen perässä ovat alkuperäinen nimi ja vuosi, ja seuraavalla rivillä kirjasarja, suomentaja, kustantaja, vuosi ja genrejen lyhenteet (esim. *[SF]*). Kirjautuneelle tähti kirjan edessä kertoo, että kirja on omassa kokoelmassa, ja kirjanmerkki, että se on muistilistalla (ks. [Oma kirjahylly](#oma-kirjahylly)).
+
+![Hakutulokset haulla Kirjoittaja: Lem](images/ohje/kirjahaku-tulokset.png)
+
 ### Teossivu
+
+Kirjan nimestä pääsee teossivulle. Sivun yläosassa ovat teoksen tiedot:
+
+* kirjoittaja, nimi ja alaotsikko
+* alkuperäinen nimi, julkaisuvuosi ja kieli
+* toimittaja, jos teos on toimitettu
+* kirjasarja ja teoksen numero siinä. Sarjan nimen vieressä olevilla nuolilla pääsee sarjan edelliseen ja seuraavaan kirjaan.
+* kuvaus. Pitkästä kuvauksesta näytetään alku, ja *Näytä koko kuvaus* avaa sen kokonaan. Kuvauksen lähde näkyy sen alla.
+* *Muuta*-kohdassa muut tiedot
+* kokoomateoksella *Sisältää teokset*, ja teoksella, joka on julkaistu myös osana kokoomateosta, *Myös teoksessa*
+* alareunassa linkit muille sivustoille, esim. Kansalliskirjastoon, Risingshadow'hun ja Kirjasampoon
+
+Oikeassa reunassa ovat teoksen tyyppi, genret ja asiasanat. Asiasanan väri kertoo sen tyypin (ks. [Asiasanat](Asiasanat)). Jos asiasanoja on paljon, osa on piilotettu **+**-painikkeen taakse. Genrestä ja asiasanasta pääsee niiden sivulle. Kirjautuneelle oikeassa reunassa ovat myös luetuksi merkitsemisen painikkeet (ks. [Luetut kirjat ja arviot](#luetut-kirjat-ja-arviot)).
+
+![Teossivun yläosa](images/ohje/teossivu.png)
+
+Sivun alaosassa ovat välilehdet *Painokset*, *Palkinnot*, *Novellit ja artikkelit* ja *Muutoshistoria*. Palkinnot ja novellit näkyvät vain, jos teoksella niitä on.
 
 #### Painokset-näkymät: Lyhyt, Tiivistetty ja Kaikki
 
+*Painokset*-välilehdellä ovat teoksen kaikki painokset kansikuvineen. Oikean yläkulman painikkeilla valitaan, miten painokset näytetään:
+
+* **Lyhyt:** saman laitoksen painokset yhdistetään yhdeksi riviksi.
+* **Tiivistetty** (oletus): yhdistetään painokset, joilla on sama laitos, nimi ja sivumäärä. Tämä kokoaa yleensä yhteen uusintapainokset, joissa ei ole muuttunut muu kuin vuosi.
+* **Kaikki:** jokainen painos näytetään erikseen.
+
+Yhdistetyllä rivillä näkyvät painosnumerot ja vuodet välinä, esim. *1 - 8.painos 2011 - 2013*. Jos yhdistetyillä painoksilla on eri ISBN-tunnukset, ne kaikki luetellaan. Kun haluat nähdä yksittäisen painoksen tiedot tai merkitä sen omaksi, valitse *Kaikki*.
+
+![Painokset Tiivistetty-näkymässä](images/ohje/teossivu-painokset.png)
+
 #### Painoksen tiedot
+
+Kunkin painoksen kohdalla on se, mitä painoksesta tiedetään:
+
+* painos ja vuosi (ks. [Teos, painos ja laitos](#teos-painos-ja-laitos))
+* nimi, jos se poikkeaa teoksen nimestä
+* kustantaja ja kustantajan sarja
+* suomentaja ja muut painoksen tekijät, kuten kansikuvan tekijä ja kuvittaja
+* sivumäärä ja korkeus senttimetreinä
+* ISBN ja sidonta
+* tieto kansipaperista ja ylivetokansista, jos se tiedetään
+* muut tiedot
+
+Oikealla on kansikuva. Jos painoksella on useampi kuva (esim. takakansi), kuvien välillä liikutaan kuvan reunojen nuolilla.
+
+Kirjautuneelle painoksen alla ovat painikkeet, joilla painoksen merkitään muistilistalle tai omaksi ja joilla näkee painoksen hintatiedot, ks. [Oma kirjahylly](#oma-kirjahylly).
 
 #### Palkinnot ja novellit
 
+**Palkinnot**-välilehdellä ovat teokselle myönnetyt palkinnot: vuosi, palkinto ja kategoria. Palkinnon nimestä pääsee palkinnon sivulle, jolla ovat sen kaikki voittajat.
+
+![Palkinnot-välilehti](images/ohje/teossivu-palkinnot.png)
+
+**Novellit ja artikkelit** -välilehti näkyy kokoelmilla ja antologioilla. Siinä ovat kirjan novellit ja muut tekstit järjestyksessä tekijöineen. Novellin nimestä pääsee novellin sivulle, josta näkee, missä muualla novelli on julkaistu (ks. [Novellin sivu](#novellin-sivu)).
+
 #### Muutoshistoria
 
+*Muutoshistoria*-välilehdellä näkyvät teokseen ja sen painoksiin tehdyt muutokset: mitä muutettiin (teos vai painos), milloin, millainen muutos oli (*Uusi*, *Päivitys* tai *Poisto*) ja kuka sen teki. Päivityksen rivin nuolesta aukeavat muuttuneet kentät ja niiden vanhat arvot.
+
 ### Tietokirjat
+
+**Tietokirjat** (valikossa *Hakemistot* tai *Muut*) listaa bibliografian tietokirjat, esim. kirjat spekulatiivisesta fiktiosta ja sen tekijöistä. Lista toimii samoin kuin Kirjatietokannan tuloslista.
 
 ## Novellit
 
