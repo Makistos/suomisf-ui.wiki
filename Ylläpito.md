@@ -243,10 +243,59 @@ Teoksille voi kerätä käytettyjen kirjojen hintoja antikvariaattien verkkokaup
 ![Painoksen hinnat ja käsin lisäys](images/yllapito/painoksen-hinnat.png)
 
 ## Henkilöt
+
+Henkilöitä ovat kaikki tekijät: kirjoittajat, kääntäjät, toimittajat, kansikuvien tekijät, kuvittajat jne. Henkilösivun toimintopainikkeessa ovat alhaalta ylöspäin *Uusi henkilö*, *Muokkaa*, *Poista*, *Palkinnot* ja *Kuva*.
+
+![Henkilösivun yläosa: kuva ja salanimet](images/yllapito/henkilosivu.png)
+
 ### Henkilön lisääminen ja muokkaaminen
+
+Uuden henkilön voi lisätä [Ylläpito-valikosta](#ylläpitovalikko) tai henkilösivun toimintopainikkeen *Uusi henkilö* -toiminnolla. Henkilö syntyy myös automaattisesti, kun teoksen, painoksen tai novellin lomakkeelle kirjoitetaan tekijä, jota ei löydy tietokannasta. Tällöin henkilöllä on pelkkä nimi, ja muut tiedot täydennetään henkilösivulta *Muokkaa*-toiminnolla.
+
+![Henkilön muokkauslomake](images/yllapito/henkilon-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimi (sukunimi, etunimi) | Pakollinen. Nimi, jolla henkilö järjestetään listoissa, esim. *Leinonen, Anne*. |
+| Vaihtoehtoinen nimi (etunimi sukunimi) | Pakollinen. Nimi luonnollisessa järjestyksessä, esim. *Anne Leinonen*. Tämä näytetään henkilösivun otsikkona. |
+| Koko nimi (etunimet sukunimet) | Henkilön täydellinen nimi, jos se poikkeaa edellisestä. |
+| Muita käytettyjä nimen muotoja | Muut kirjoitusasut vapaana tekstinä, esim. eri translitteroinnit. |
+| Aliakset | Henkilön salanimet. Kukin salanimi on oma henkilönsä tietokannassa, ja se valitaan tähän kirjoittamalla (vähintään kolme merkkiä). Rivejä lisätään ja poistetaan **+** ja **–** -painikkeilla. |
+| Syntymävuosi, Kuolinvuosi | Vuosiluvut. |
+| Kansallisuus | Valitaan listasta kirjoittamalla. |
+| Linkit | Linkit henkilöä käsitteleville sivuille. Kuvaus on linkin nimi henkilösivulla. |
+| Kuvaus | Henkilön esittely muotoiltuna tekstinä. |
+| Lähde | Kuvauksen lähde. |
+| Wikidata QID | Henkilön Wikidata-tunniste, esim. *Q11851673*. Sitä käytetään kuvan hakemiseen (ks. [Kuva](#kuva)). |
+
+**Salanimet.** Salanimellä julkaistut teokset merkitään salanimelle, ei oikealle henkilölle. Salanimi lisätään ensin omaksi henkilökseen ja liitetään sitten oikean henkilön lomakkeella kohtaan *Aliakset*. Oikean henkilön sivulla salanimet näkyvät rivillä *Myös*, ja salanimen sivulla on vastaavasti *Oikea henkilö*.
+
 ### Kuva
+
+Henkilön kuvat haetaan Wikimedia Commonsista ja Wikipediasta. Käytössä on vain kuvia, joiden lisenssi sallii uudelleenkäytön, ja kuvan alla näytetään linkki kuvan tietoihin.
+
+**Automaattinen haku.** Kun ylläpitäjä avaa sellaisen henkilön sivun, jolla ei ole kuvaa eikä Wikidata-tunnistetta, järjestelmä etsii kuvaa nimen perusteella ja **tallentaa parhaan osuman heti**, ilman vahvistusta. Kuvan mukana henkilölle lisätään linkki *Wikimedia Commons*. Haun päätyttyä näkyy ilmoitus *Kuva lisätty* tai *Kuvia ei löytynyt*. Jos kuva on väärä, vaihda se tai valitse *Ei kuvaa* alla kuvatulla tavalla.
+
+**Kuvan valinta käsin.** Toimintopainikkeen *Kuva* avaa ikkunan, jossa on:
+
+* **Ei kuvaa:** tallentaa tiedon, ettei henkilölle haluta kuvaa. Automaattinen haku ei tämän jälkeen enää yritä etsiä kuvaa.
+* **Tallennetut kuvat:** henkilön nykyinen kuva.
+* **Wikimedia-kuvat:** haun löytämät kuvat. Liukusäätimellä valitaan, montako kuvaa haetaan (1–100). Kuvat on järjestetty pisteiden mukaan. Pisteitä saa siitä, että kuvassa on tunnistettu kasvot (*face*), tiedostonimessä on henkilön nimi (*name*) ja kuva sopii henkilön elinaikaan (*year*).
+* **Kuvan URL, Tekijätiedot ja Lisenssi:** täyttyvät, kun kuvaa napsautetaan. Kuvan voi antaa myös käsin muualta, mutta silloin tekijä- ja lisenssitiedot pitää täyttää itse.
+
+Valinta tallentuu *Tallenna*-painikkeesta.
+
+![Henkilön kuvan valinta](images/yllapito/henkilon-kuva.png)
+
 ### Palkinnot
+
+Henkilön palkinnot lisätään toimintopainikkeen *Palkinnot*-toiminnolla samaan tapaan kuin [teoksen palkinnot](#palkinnot). Kategorialistassa ovat vain henkilöille myönnettävät kategoriat (esim. elämäntyöpalkinnot). Teokselle myönnetty palkinto merkitään teokselle, ei sen kirjoittajalle.
+
 ### Henkilön poistaminen
+
+Henkilön voi poistaa vain, jos häneen ei viittaa mikään: ei teoksia, käännöksiä, toimitustöitä, novelleja, artikkeleita, painoksia, lehtien numeroita, palkintoja, salanimiä tai oikeaa henkilöä. Muuten toimintopainikkeen *Poista* on harmaana. Poisto kysyy vahvistuksen, eikä sitä voi perua.
+
+Tavallisin syy poistaa henkilö on vahingossa syntynyt kaksoiskappale. Siirrä silloin ensin kaksoiskappaleen teokset ja muut tiedot oikealle henkilölle (muokkaamalla teoksia ja painoksia) ja poista sitten tyhjäksi jäänyt henkilö.
 
 ## Novellit
 ### Novellin muokkaaminen
