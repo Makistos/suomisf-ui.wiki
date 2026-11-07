@@ -8,6 +8,8 @@ Ylläpitäjä on tavallinen rekisteröitynyt käyttäjä, jolle on annettu yllä
 
 Oikeudet luetaan kirjautumisen yhteydessä. Jos oikeuksia muutetaan, muutos tulee voimaan vasta, kun kirjaudut ulos ja uudelleen sisään.
 
+Käyttäjätunnuksia ei hallita sivuston kautta. Rekisteröityminen luo aina tavallisen käyttäjän, eikä ylläpitäjäkään voi sivustolla luoda, muokata tai poistaa käyttäjiä. Unohtuneen salasanan käyttäjä vaihtaa itse kirjautumissivun linkistä *Unohtuiko salasana?*.
+
 Kun olet kirjautunut ylläpitäjänä, sivustolla näkyy tavalliseen käyttäjään verrattuna seuraavat lisäykset:
 
 * **Ylläpito-valikko** päävalikossa (ks. [Ylläpitovalikko](#ylläpitovalikko)).
