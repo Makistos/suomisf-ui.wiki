@@ -101,15 +101,146 @@ Teosten linkeillä on lähde, esimerkiksi *Kirjasampo* tai *Wikipedia*. Lähde o
 Lähde *(ei lähdettä)* tarkoittaa linkkejä, joiden kuvaus on tyhjä. Ne kannattaa nimetä, koska muuten linkillä ei ole teossivulla näkyvää nimeä.
 
 ## Teokset
+
+Teos on kirjallinen teos riippumatta siitä, monessako painoksessa se on julkaistu. Teokseen kuuluvat mm. nimeke, alkuperäinen nimeke, kirjoittaja, genret ja asiasanat. Painoksella taas on omat tietonsa, kuten kustantaja, vuosi, kääntäjä, sivumäärä ja kansikuva (ks. [Painokset](#painokset)).
+
+Teoksen toiminnot löytyvät teossivun [toimintopainikkeesta](#ylläpitäjän-oikeudet) oikeasta alakulmasta. Toiminnot ovat alhaalta ylöspäin: *Uusi teos*, *Muokkaa*, *Poista*, *Palkinnot*, *Uusi painos*, *Muokkaa novelleja*, *Muokkaa kokoomateosta* ja *Hinnat*.
+
 ### Teoksen lisääminen
+
+Uuden teoksen voi lisätä joko [Ylläpito-valikosta](#ylläpitovalikko) tai minkä tahansa teossivun toimintopainikkeen *Uusi teos* -toiminnolla. Molemmat avaavat saman, tyhjän teoslomakkeen kuin muokkaus (ks. seuraava kohta).
+
+Pakollisia tietoja ovat **nimeke**, **julkaisuvuosi** ja **tyyppi** (romaani, kokoelma jne.). Julkaisuvuosi on teoksen ensimmäisen julkaisun vuosi, eli käännöksen kohdalla alkuteoksen ilmestymisvuosi.
+
+Kun teos tallennetaan, sille luodaan automaattisesti **ensimmäinen painos**, jolle kopioidaan teoksen nimeke, alaotsikko ja julkaisuvuosi. Siirry tallennuksen jälkeen teossivulle ja täydennä painoksen tiedot, kuten kustantaja ja kääntäjä (ks. [Painoksen muokkaaminen ja kopioiminen](#painoksen-muokkaaminen-ja-kopioiminen)). Huomaa, että käännöksen painosvuosi on yleensä eri kuin teoksen julkaisuvuosi.
+
+Ennen lisäämistä kannattaa tarkistaa haulla, ettei teosta ole jo tietokannassa.
+
 ### Teoksen muokkaaminen
+
+Toimintopainikkeen *Muokkaa* avaa teoslomakkeen.
+
+![Teoksen muokkauslomake](images/yllapito/teoksen-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimeke | Teoksen suomenkielinen nimi. |
+| Alaotsikko | Mahdollinen alaotsikko. |
+| Alkuperäinen nimeke | Alkuteoksen nimi. Jätetään tyhjäksi kotimaisilla teoksilla. |
+| Julkaisuvuosi | Teoksen ensimmäinen julkaisuvuosi millä tahansa kielellä. |
+| Kieli | Alkuteoksen kieli. |
+| Kirjasarja | Sarja, johon teos kuuluu (esim. *Jules Vernen romaanit*). Kirjasarja kuvaa teosten yhteyttä, kustantajan sarja on painoksen tieto. |
+| Kirjasarjan numero | Teoksen numero sarjassa sellaisena kuin se näytetään, esim. *8* tai *1A*. |
+| Kirjasarjan järjestys | Numero, jonka mukaan sarjan teokset järjestetään. Tarvitaan, jos numero ei itsessään järjesty oikein. |
+| Tyyppi | Romaani, kokoelma, antologia jne. |
+| Tekijät | Teoksen tekijät rooleineen: kirjoittaja, toimittaja tai esiintyy (kun henkilö esiintyy teoksessa, esim. elämäkerrat). Kuvaus-kenttään voi kirjoittaa lisätietoa. Rivejä lisätään ja poistetaan **+** ja **–** -painikkeilla. |
+| Genret | Yksi tai useampi järjestelmän genreistä. |
+| Asiasanat | Asiasanat valitaan kirjoittamalla. Uuden asiasanan voi luoda **+**-painikkeella. Katso asiasanojen periaatteet sivulta [Asiasanat](Asiasanat). |
+| Linkit | Linkit teosta käsitteleville sivuille, esim. Kirjasampoon tai Wikipediaan. Kuvaus on linkin lähde, ja se näytetään linkin nimenä (ks. [Teosten linkkien lähteet](#teosten-linkkien-lähteet)). |
+| Kuvaus | Teoksen kuvaus muotoiltuna tekstinä. |
+| Kuvauksen lähde | Mistä kuvaus on peräisin, jos se ei ole itse kirjoitettu. |
+| Muuta | Muut teosta koskevat tiedot. |
+
+Tekijän nimeä kirjoitettaessa lomake ehdottaa tietokannassa olevia henkilöitä. Jos kirjoitat nimen, jota ei löydy, tallennus luo samalla uuden henkilön. Tarkista siis ensin, ettei henkilö ole kannassa eri kirjoitusasulla. Nimet kirjoitetaan muodossa *Sukunimi, Etunimi*.
+
+Painosten tekijät (kääntäjä, kansikuvan tekijä, kuvittaja, päätoimittaja) lisätään painoksen lomakkeella, ei tässä.
+
+### Teoksen poistaminen
+
+Toimintopainikkeen *Poista* poistaa teoksen vahvistuksen jälkeen. Poisto vie mukanaan **kaikki teoksen painokset** ja muut teokseen liittyvät tiedot, eikä sitä voi perua. Jos tarkoitus on poistaa vain yksi painos, käytä painoksen poistoa (ks. [Painokset](#painokset)).
+
 ### Kokoomateoksen ja novellien muokkaaminen
+
+**Novellit.** Kokoelmalle ja antologialle lisätään novellit toiminnolla *Muokkaa novelleja*. Valitse ensin henkilö, jolloin *Novellit*-valikkoon tulevat hänen novellinsa, valitse novelli ja paina *Lisää*. Jos novellia ei vielä ole tietokannassa, *Uusi* avaa novellilomakkeen. Novellien järjestystä muutetaan vasemman reunan nuolilla, ja rivin **×** poistaa novellin kokoelmasta (itse novelli jää tietokantaan). Lopuksi paina *Tallenna*.
+
+![Kokoelman novellien muokkaus](images/yllapito/novellien-muokkaus.png)
+
+Novellit liitetään teokseen, jolloin ne näkyvät kaikissa sen painoksissa. Jos jonkin painoksen sisältö poikkeaa muista, painoksen omat novellit ja artikkelit voi määrittää painoksen *Novellit ja artikkelit* -kuvakkeesta (näkyy vain, jos teoksella on novelleja).
+
+**Kokoomateos.** Kokoomateos on teos, joka koostuu kokonaisista muista teoksista, esim. kaikki Narnia-kirjat yhdessä niteessä. Sen osat valitaan toiminnolla *Muokkaa kokoomateosta* samaan tapaan kuin novellit: valitse henkilö ja teos ja paina *Lisää*. Osien järjestystä voi muuttaa nuolilla tai vetämällä. Kunkin osan *Selitys*-kenttään voi kirjoittaa, miten teos kokoomateoksessa esiintyy (esim. lyhennettynä). Lopuksi paina *Tallenna*.
+
+![Kokoomateoksen osien muokkaus](images/yllapito/kokoomateos.png)
+
+Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kunkin osan sivulla on vastaavasti *Myös teoksessa* -linkki kokoomateokseen.
+
 ### Painokset
+
+Teossivun *Painokset*-välilehdellä ovat teoksen kaikki painokset. Ylläpitäjän painoskohtaiset kuvakkeet (muokkaa, kopioi, poista) näkyvät vain, kun painos näytetään yksinään. Näkymissä *Lyhyt* ja *Tiivistetty* samankaltaiset painokset yhdistetään yhdeksi riviksi, eikä niitä voi muokata. Valitse siksi näkymä **Kaikki**, kun haluat muokata painoksia.
+
+![Painoksen ylläpitokuvakkeet: muokkaa, kopioi ja poista](images/yllapito/painoksen-kuvakkeet.png)
+
 #### Uusi painos
+
+Toimintopainikkeen *Uusi painos* avaa tyhjän painoslomakkeen, jossa nimeksi ja vuodeksi on valmiiksi täytetty teoksen tiedot. Lomake on sama kuin muokkauksessa (ks. alla).
+
+Jos uusi painos on lähes samanlainen kuin jokin olemassa oleva, kopiointi on yleensä nopeampaa.
+
 #### Painoksen muokkaaminen ja kopioiminen
+
+Kynäkuvake avaa painoslomakkeen.
+
+![Painoksen muokkauslomake](images/yllapito/painoksen-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimi, Alaotsikko | Painoksen nimi, jos se poikkeaa teoksen nimestä. |
+| Kustantaja | Valitaan tietokannan kustantajista. |
+| Vuosi | Painoksen julkaisuvuosi. |
+| Painopaikka | Painotalo tai -paikka. |
+| Painos, Laitos | Painoksen ja laitoksen numero. Laitos muuttuu, kun tekstiä tai käännöstä muutetaan, esim. uusi suomennos. Saman laitoksen uusintapainokset ovat painoksia 1, 2, 3 jne. |
+| Kustantajan sarja, Numero | Kustantajan sarja (esim. *Kariston nuorisonkirjoja*) ja numero siinä. |
+| ISBN | Painoksen ISBN. |
+| Tekijät | Painoksen tekijät: kääntäjä, kansikuvan tekijä, kuvittaja tai päätoimittaja. |
+| Sivuja, Korkeus cm | Sivumäärä ja kirjan korkeus senttimetreinä. |
+| Sidonta | Esim. nidottu tai sidottu. |
+| Kansipaperi, Ylivetokannet | Kolmitilainen valinta: tyhjä = ei tietoa, ruksi = on, risti = ei ole. |
+| Muuta | Muut tiedot. |
+| Lähde | Tiedon lähde. Vanhoissa painoksissa tähän on tallennettu alkuperäisen bibliografian rivi. |
+| Tarkastettu | Merkitään, kun painoksen tiedot on tarkistettu kirjasta. Tarkastettu painos näytetään ylläpitäjälle merkinnällä *Tarkastettu*. |
+
+**Kopioi painos** (kaksi paperia -kuvake) luo painoksesta tarkan kopion heti, ilman lomaketta. Kopioon tulevat kaikki painoksen tiedot, tekijät, novellit, kansikuvat, linkit ja hinnat. Muokkaa sen jälkeen jompaakumpaa painosta ja muuta ainakin painoksen numero ja vuosi.
+
+**Poisto** (roskakori) poistaa painoksen vahvistuksen jälkeen. Teoksen viimeistä painosta ei voi poistaa; poista silloin koko teos.
+
 #### Kansikuvat
+
+Jos painoksella ei ole kansikuvaa, painoksen kohdalla on ylläpitäjälle *Lisää kuva* -painike, josta valitaan kuvatiedosto koneelta. Kuva tallentuu heti valinnan jälkeen.
+
+Olemassa olevan kuvan toiminnot saa auki napsauttamalla kuvaa hiiren oikealla painikkeella:
+
+* **Lisää kuva** lisää painokselle toisen kuvan, esim. takakannen. Kuvien välillä liikutaan kuvan reunojen nuolilla. Toiminto näkyy vain, kun kaikki näytetyt kuvat kuuluvat samaan painokseen.
+* **Poista kuva** poistaa näkyvissä olevan kuvan heti, ilman vahvistusta.
+* **Kopioi osoite** kopioi kuvan osoitteen leikepöydälle.
+
+![Kansikuvan valikko](images/yllapito/kansikuvan-valikko.png)
+
 ### Palkinnot
+
+Toimintopainikkeen *Palkinnot* avaa teoksen palkintojen listan. Kullakin rivillä on vuosi, palkinto ja kategoria. Palkinto valitaan kirjoittamalla, ja kategorialistassa ovat vain ne valitun palkinnon kategoriat, jotka koskevat teoksia. *Lisää palkinto* lisää uuden rivin ja roskakori poistaa rivin. Muutokset tallentuvat vasta *Tallenna*-painikkeesta.
+
+![Teoksen palkinnot](images/yllapito/teoksen-palkinnot.png)
+
+Palkinnon voittajat voi tuoda myös kerralla palkinnon sivulta, ks. [Voittajien tuonti](#voittajien-tuonti).
+
 ### Hinnat
+
+Teoksille voi kerätä käytettyjen kirjojen hintoja antikvariaattien verkkokaupoista. Hinnat tallennetaan painoksille, ja painoksen €-kuvake näyttää ne kaikille kirjautuneille käyttäjille.
+
+**Hintojen haku teokselle.** Toimintopainikkeen *Hinnat* avaa hakuikkunan:
+
+1. Valitse ylhäältä lähde (Antikvaari, Antikka, Antikvariaatti, Lukuhetki tai Kampin kirjakauppa).
+2. Etsi ikkunan alaosan haulla lähteen tuotteita, jotka vastaavat teosta, ja liitä ne teokseen *Lisää*-painikkeella. Liitetyt tuotteet näkyvät kohdassa *Linkitetyt tuotteet*. *Lisätty*-painikkeesta liitoksen voi poistaa.
+3. Paina *Hae hinnat*. Järjestelmä hakee linkitettyjen tuotteiden myynti-ilmoitukset ja yrittää tunnistaa, mihin painokseen kukin kuuluu.
+4. Tarkista rivit. Jokaisella rivillä on hinta, kunto (K1–K5), myyjä ja tunnistettu painos. Painoksen ja laitoksen voi korjata käsin, ja *Sisällytä*-valinnasta rivin voi jättää pois.
+5. Paina *Tallenna*. Rivit, joille ei löytynyt painosta tai joiden tunnistus on liian epävarma, ohitetaan.
+
+![Haetut hinnat ennen tallennusta](images/yllapito/hinnat-haettu.png)
+
+*Hylätyt*-kohdassa ovat tuotteet, jotka on merkitty kuulumattomiksi teokseen. Niitä ei käytetä hintahaussa, mutta *Palauta*-painikkeella ne saa takaisin.
+
+**Painoksen hinnat.** Painoksen €-kuvake avaa painoksen tallennetut hinnat. Värit kertovat, kuinka varmasti ilmoitus on tunnistettu juuri tähän painokseen. Ylläpitäjä voi muokata ja poistaa rivejä sekä lisätä hinnan käsin *Lisää hinta* -painikkeella. Käsin lisätessä voi liittää ilmoituksen osoitteen ja painaa *Hae*, jolloin tiedot täytetään sivulta. Muuten lähde, kunto ja hinta täytetään itse.
+
+![Painoksen hinnat ja käsin lisäys](images/yllapito/painoksen-hinnat.png)
 
 ## Henkilöt
 ### Henkilön lisääminen ja muokkaaminen
