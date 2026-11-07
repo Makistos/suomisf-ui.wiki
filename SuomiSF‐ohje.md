@@ -524,4 +524,4 @@ Käyttöliittymä on tehty TypeScriptillä ja Reactilla (komponenttikirjasto Pri
 
 Bibliografiassa on varmasti virheitä ja puutteita. Tietoja on koottu monista lähteistä, ja jopa Kansalliskirjaston tiedoissa on virheitä ja siitä puuttuu paljon painoksia.
 
-Sekä sisällöllisistä virheistä että sivuston toimintaan liittyvistä ongelmista voi ilmoittaa sähköpostilla osoitteeseen **yp (at) sf-bibliografia.fi**. Kerro ilmoituksessa, mitä sivua tai kirjaa asia koskee (esim. sivun osoite) ja mikä tieto on väärin tai puuttuu. Jos tiedät oikean tiedon lähteen, mainitse sekin. Myös puuttuvien kirjojen ja kansikuvien tiedot ovat tervetulleita.
+Sekä sisällöllisistä virheistä että sivuston toimintaan liittyvistä ongelmista voi ilmoittaa sähköpostilla osoitteeseen **yp (at) sf-bibliografia.fi**. Kerro ilmoituksessa, mitä sivua tai kirjaa asia koskee (esim. sivun osoite) ja mikä tieto on väärin tai puuttuu. Jos tiedät oikean tiedon lähteen, mainitse sekin.
