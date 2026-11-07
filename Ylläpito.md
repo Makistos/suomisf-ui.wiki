@@ -514,7 +514,7 @@ Jos teokselle on lisätty linkki Kirjasammon teossivulle, teossivulla on ylläpi
 | Ohita tästä | Asiasanaa ei tuoda tähän teokseen. |
 | Ohita aina | Asiasanaa ei tuoda mihinkään teokseen, nyt eikä myöhemmin. Hyödyllinen termeille, jotka eivät sovi asiasanoiksi, kuten genreinä jo olevat *kauhukirjallisuus*. |
 
-*Lisää asiasana* lisää tuontiin minkä tahansa olemassa olevan tai uuden asiasanan. Jos Kirjasampo mainitsee teoksesta tehdyn elokuvan, Kirjasammon Elokuvat-osio tuodaan yhtenä asiasanana *elokuva*. Kirjasammon tekijä-, päähenkilö-, alkukieli- ja palkintotietoja ei tuoda asiasanoina.
+*Lisää asiasana* lisää tuontiin minkä tahansa olemassa olevan tai uuden asiasanan. Jos Kirjasammossa on teoksesta tehtyjä elokuvia, niiden osio tuodaan yhtenä asiasanana *elokuva*. Kirjasammon tekijä-, päähenkilö-, alkukieli- ja palkintotietoja ei tuoda asiasanoina.
 
 *Tallenna* lisää asiasanat teokselle ja kirjaa tuontipäivän. Jos tuotavaa ei ole, painikkeessa lukee *Merkitse tuoduksi*, joka pelkästään kirjaa päivän. Teoksen olemassa olevia asiasanoja ei koskaan poisteta tuonnissa. Teokset, joille tuontia ei ole vielä tehty, löytää [Kirjasampo-asiasanat tuomatta](#kirjasampo-asiasanat-tuomatta) -kortilta.
 
