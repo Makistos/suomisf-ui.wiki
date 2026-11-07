@@ -64,7 +64,7 @@ Valitse puuttuvat tiedot, hakujen lukumäärä (1–100) ja paina *Hae teoksia*.
 | Novellit | teos on kokoelma, mutta siihen ei ole liitetty novelleja |
 | Sivumäärä | jostain painoksesta puuttuu sivumäärä |
 | Koko | jostain painoksesta puuttuu koko |
-| Sidonta | jostain painoksesta puuttuu sidonta |
+| Sidonta | jostain painoksesta puuttuu sidonta tai se on *Ei tietoa/muu* |
 | Kuva | yhdelläkään painoksella ei ole kansikuvaa |
 
 Kun valitaan useampi tieto, teokselta pitää puuttua ne kaikki. Painosten sivumäärä, koko ja sidonta ovat poikkeus: niistä riittää, että jostain painoksesta puuttuu jokin valituista. Jos mitään ei valita, haku palauttaa ihan mitä tahansa teoksia.
