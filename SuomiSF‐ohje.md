@@ -189,9 +189,37 @@ Kirjautuneelle painoksen alla ovat painikkeet, joilla painoksen merkitään muis
 
 ## Novellit
 
+Novelleiksi on tallennettu kaikki lyhyet tekstit, jotka on julkaistu kokoelmissa, antologioissa tai lehdissä: novellit, pienoisromaanit, runot, raapaleet ja myös artikkelit, esipuheet ja jälkisanat. Sama novelli voi olla julkaistu useassa kirjassa ja lehdessä, ja sen tiedot ovat kaikille yhteiset.
+
 ### Novellitietokanta
 
+Päävalikon **Novellit** avaa Novellitietokannan, jossa novelleja haetaan lomakkeella. Täytä haluamasi kentät ja paina *Hae*. Tyhjiä kenttiä ei huomioida.
+
+| Hakuehto | Hakee |
+|---|---|
+| Henkilö | kenen tahansa novellin tekijän nimellä tai sen osalla, myös suomentajan |
+| Nimi | suomenkielisellä nimellä tai sen osalla |
+| Alkukielinen nimi | alkuperäisellä nimellä tai sen osalla |
+| Tyyppi | novelli, pienoisromaani, runo, raapale, artikkeli jne. |
+| Julkaistu aikaisintaan / viimeistään | novellin alkuperäisellä julkaisuvuodella |
+| Lehti | novellit, jotka on julkaistu valitun lehden jossain numerossa |
+| Vain palkitut | vain palkintoja saaneet novellit |
+
+Tuloksissa kunkin novellin kohdalla ovat tekijä, nimi, alkuperäinen nimi ja vuosi, suomentaja ja genren lyhenne. Alla on lueteltu kirjat ja lehtien numerot, joissa novelli on julkaistu.
+
+![Novellitietokanta haulla Henkilö: Bradbury](images/ohje/novellitietokanta.png)
+
 ### Novellin sivu
+
+Novellin nimestä pääsee novellin sivulle. Yläosassa ovat tekijä, nimi, alkuperäinen nimi, julkaisuvuosi ja kieli sekä oikeassa reunassa tyyppi, genret ja asiasanat.
+
+Välilehdet:
+
+* **Julkaisut:** kirjat (*Kirjat*) ja lehtien numerot (*Lehdet*), joissa novelli on julkaistu.
+* **Palkinnot:** novellille myönnetyt palkinnot.
+* **Muut käännökset:** saman tekijän novellit, joilla on sama alkuperäinen nimi, eli saman tekstin muut suomennokset. Välilehti näkyy vain, jos niitä on.
+
+![Novellin sivu](images/ohje/novellisivu.png)
 
 ## Lehdet
 
