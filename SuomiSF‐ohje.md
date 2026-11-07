@@ -250,19 +250,90 @@ Numeron sivulla ovat numeron nimi (esim. *Alienisti 1/2017*) ja mahdollinen oma 
 
 ## Hakemistot
 
+Hakemistot ovat valikossa **Hakemistot** (kirjautuneena **Muut**). Henkilöiden, kustantajien ja sarjojen luettelot ovat taulukoita, joita voi järjestää sarakkeen otsikosta ja rajata otsikon suodatinkuvakkeesta tai otsikon alla olevista kentistä. Taulukon yläpuolella on kohteiden kokonaismäärä.
+
 ### Henkilöt
+
+**Henkilöluettelossa** ovat kaikki tekijät: kirjailijat, suomentajat, toimittajat, kuvittajat, kansikuvien tekijät jne. Sarakkeissa ovat nimi, syntymä- ja kuolinvuosi, kansallisuus, teosten ja novellien määrä sekä roolit. Nimellä, vuosilla ja kansallisuudella voi rajata listaa.
+
+![Henkilöluettelo](images/ohje/henkiloluettelo.png)
+
+Henkilön sivun yläosassa ovat:
+
+* kuva, jos sellainen on löytynyt. Kun hiiren vie kuvan päälle, näkyvät kuvan tekijä ja lisenssi, ja kuvan alla oleva *Wikimedia*-linkki vie kuvan tietoihin.
+* nimi ja koko nimi, kansallisuus sekä syntymä- ja kuolinvuosi
+* salanimet ja muut nimen muodot (ks. [Salanimet](#salanimet))
+* esittely ja sen lähde
+* oikeassa reunassa henkilön roolit (esim. *Kirjailija, Novellisti*) sekä hänen teostensa genret ja asiasanat määrineen
+* alareunassa linkit muille sivustoille
+
+![Henkilön sivun yläosa](images/ohje/henkilosivu.png)
+
+Alaosan välilehdet näkyvät sen mukaan, mitä henkilöstä on tietokannassa:
+
+* **Teokset** ja **Tietokirjat:** kirjat, joissa henkilö on ollut mukana. Välilehden sisällä on oma välilehti kullekin roolille: *Kirjoittanut*, *Toimittanut*, *Kääntänyt*, *Kansi*, *Kuvitus* ja *Esiintyy*. Kunkin kirjan kohdalla ovat sen painokset, genret, asiasanat ja kansikuvat, ja *Näytä kaikki kuvat* näyttää kaikkien kirjojen kannet. *Kirjoittanut*-välilehdellä *Asiasanat*-painike näyttää kaikkien henkilön kirjojen asiasanat yhdessä.
+* **Novellit ja artikkelit:** henkilön novellit ja muut lyhyet tekstit julkaisuineen.
+* **Sarjat:** kirjasarjat, joihin henkilön kirjoja kuuluu.
+* **Lehdet:** lehtien numerot, joissa henkilö on ollut mukana, esim. päätoimittajana tai kansikuvan tekijänä.
+* **Palkinnot:** henkilölle itselleen sekä hänen kirjoittamilleen teoksille ja novelleille myönnetyt palkinnot.
+* **Muu tuotanto:** kirjat ja novellit, jotka eivät ole spekulatiivista fiktiota, jos niitä on tietokannassa.
+
+![Henkilön Teokset-välilehti](images/ohje/henkilosivu-teokset.png)
 
 #### Salanimet
 
+Salanimellä julkaistut teokset on merkitty salanimelle, ja jokainen salanimi on tietokannassa oma henkilönsä. Henkilön sivulla rivillä **Myös** ovat hänen salanimensä ja muut nimen muodot, ja salanimen sivulla rivillä **Oikea henkilö** on henkilö, jonka salanimi se on. Jos usea henkilö on kirjoittanut saman salanimen takana, teossivulla näkyy rivi *Kirjoittanut*, jossa ovat teoksen todelliset kirjoittajat.
+
+![Henkilö, jolla on salanimi](images/ohje/henkilo-salanimet.png)
+
 ### Kustantajat
+
+**Kustantajat**-luettelossa ovat kustantajan nimi, julkaisujen määrä sekä vanhimman ja uusimman julkaisun vuosi.
+
+Kustantajan sivulla ovat kustantajan nimi ja koko nimi, linkki kotisivulle sekä julkaisujen ja sarjojen määrä. Välilehdet:
+
+* **Julkaisut:** kustantajan julkaisemat painokset. Lista voidaan näyttää tekstinä tai kansikuvina, ja sen voi järjestää tekijän, julkaisuvuoden tai nimen mukaan.
+* **Sarjat:** kustantajan sarjat.
+
+![Kustantajan sivu](images/ohje/kustantaja.png)
 
 ### Kirjasarjat
 
+Kirjasarja kokoaa yhteen kirjat, jotka kuuluvat samaan tarinaan tai maailmaan riippumatta kustantajasta, esim. *Kvanttivaras*-trilogia. Kirjasarja on teoksen tieto.
+
+**Kirjasarjat**-luettelossa ovat sarjan nimi, alkukielinen nimi, kirjoittajat ja kirjojen määrä.
+
+Kirjasarjan sivulla ovat sarjan nimi ja alkukielinen nimi sekä sarjan kirjojen genret. Jos sarja kuuluu laajempaan sarjaan, se näkyy kohdassa *Kuuluu sarjaan*, ja laajemman sarjan sivulla sen osat ovat kohdassa *Alasarjat*. Merkittävä sarja on merkitty tähdellä. *Kirjat*-välilehdellä ovat sarjan kirjat, ja lista toimii samoin kuin [Kirjatietokannan](#kirjatietokanta) tuloslista.
+
+Teossivulla sarjan nimen vieressä olevilla nuolilla pääsee sarjan edelliseen ja seuraavaan kirjaan.
+
 ### Kustantajan sarjat
+
+Kustantajan sarja on kustantajan julkaisusarja, esim. *Kariston nuorisonkirjoja*. Se on painoksen tieto, koska saman teoksen painokset voivat kuulua eri sarjoihin.
+
+**Kustantajan sarjat** -luettelossa ovat sarjan nimi, kustantaja ja kirjojen määrä. Sarjan sivulla ovat sarjan nimi, kustantaja, julkaisujen määrä ja genret sekä *Kirjat*-välilehdellä sarjan painokset.
 
 ### Asiasanat
 
+Asiasanat kuvaavat teosten ja novellien aiheita, tyylejä, tapahtumapaikkoja ja -aikoja. Asiasanojen periaatteet on kuvattu sivulla [Asiasanat](Asiasanat).
+
+**Asiasanat**-sivulla kaikki asiasanat on ryhmitelty tyypin mukaan: Alagenret, Tyylit, Aihe, Toimijat, Paikat, Tapahtuma-aika ja Listat. Asiasanan perässä on sitä käyttävien teosten määrä.
+
+![Asiasanat-sivun alku](images/ohje/asiasanat.png)
+
+Asiasanan sivulla ovat asiasanan nimi ja tyyppi, kuvaus ja sen lähde sekä oikeassa reunassa asiasanaa käyttävien teosten, novellien ja artikkelien määrät. Kohdassa **Samankaltaiset asiasanat** ovat asiasanat, jotka tarkoittavat lähes samaa tai liittyvät siihen läheisesti.
+
+Alaosan välilehdillä ovat asiasanaa käyttävät teokset, novellit ja artikkelit. Valinta **Näytä myös samankaltaisten asiasanojen teokset** lisää listaan myös samankaltaisilla asiasanoilla merkityt teokset. Silloin kunkin teoksen kohdalla näkyy, mikä asiasanoista siihen liittyy.
+
+![Asiasanan sivu](images/ohje/asiasana.png)
+
 ### Palkinnot
+
+**Palkinnot**-sivulla ovat kotimaiset ja ulkomaiset palkinnot kuvauksineen. Palkinnoista on lueteltu vain ne voittajat, jotka löytyvät tietokannasta: teoksista vain suomennetut, ja henkilöpalkinnoista vain henkilöt, joilta on suomennettu ainakin yksi teos.
+
+Palkinnon sivulla ovat kuvaus ja linkit sekä **Voittajat**-välilehdellä voittajat kategorioittain (esim. *Paras romaani*): vuosi, tekijä, suomenkielinen nimi ja alkuperäinen nimi.
+
+![Palkinnon sivu](images/ohje/palkinto.png)
 
 ## Kirjaehdotukset
 
