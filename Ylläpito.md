@@ -331,11 +331,65 @@ Lomakkeen *Poista*-painike poistaa novellin samoin kuin toimintopainikkeen *Pois
 Novellin palkinnot lisätään toimintopainikkeen *Palkinnot*-toiminnolla samaan tapaan kuin [teoksen palkinnot](#palkinnot). Kategorialistassa ovat vain novelleille myönnettävät kategoriat, kuten *Paras novelli* tai *Paras pienoisromaani*.
 
 ## Lehdet
+
+Lehdet (fanzinet, SF-lehdet ym.) koostuvat numeroista, ja kunkin numeron sisältönä on novelleja ja artikkeleita. Lehden sivun toimintopainikkeessa ovat *Uusi lehti*, *Uusi numero*, *Muokkaa* ja *Poista*. Numeron sivulla ovat *Muokkaa*, *Artikkelit ja novellit* ja *Poista numero*.
+
 ### Lehden lisääminen ja muokkaaminen
+
+Uusi lehti lisätään minkä tahansa lehden sivun toiminnolla *Uusi lehti*, ja *Muokkaa* avaa saman lomakkeen lehden tiedoilla.
+
+![Lehden muokkauslomake](images/yllapito/lehden-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimi | Pakollinen. Lehden nimi. |
+| Kustantaja | Lehden julkaisija, esim. yhdistys. Valitaan kustantajista kirjoittamalla. |
+| Tyyppi | Pakollinen. Fanzine, SF-lehti, kauhulehti tai muu lehti. |
+| Linkki | Lehden kotisivu. |
+| ISSN | Lehden ISSN. |
+| (tekstikenttä) | Lehden kuvaus. |
+| Asiasanat | Lehteä kuvaavat asiasanat. |
+
 ### Numeron lisääminen ja muokkaaminen
+
+Uusi numero lisätään lehden sivun toiminnolla *Uusi numero*. Olemassa olevaa numeroa muokataan numeron sivulla toiminnolla *Muokkaa*.
+
+![Lehden numeron sivu](images/yllapito/numerosivu.png)
+
+![Numeron muokkauslomake](images/yllapito/numeron-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Otsikko | Numeron oma otsikko, jos sillä on sellainen. |
+| Numero | Numero vuoden sisällä, esim. *2*. |
+| Numeron tarkenne | Lisämerkintä numeroon. |
+| Numero kannessa | Numero sellaisena kuin se on painettu kanteen, esim. *2/2025*. Tämä näytetään numeron nimenä. |
+| Juokseva numero | Lehden kaikkien numeroiden juokseva numerointi. |
+| Vuosi | Ilmestymisvuosi. |
+| Tekijät | Päätoimittaja ja kansikuvan tekijä. Muut tekijät merkitään numeron novelleille ja artikkeleille. |
+| Sivuja, Koko | Sivumäärä ja koko (esim. A4, B5). |
+| Linkki | Linkki numeroon verkossa. |
+| Kommentit | Vapaamuotoiset lisätiedot. |
+
 ### Artikkelit ja novellit
+
+Numeron sisältöä muokataan numeron sivun toiminnolla *Artikkelit ja novellit*. Ikkuna toimii samoin kuin kokoelman novellien muokkaus (ks. [Kokoomateoksen ja novellien muokkaaminen](#kokoomateoksen-ja-novellien-muokkaaminen)): valitse henkilö ja hänen novellinsa ja paina *Lisää*, tai luo uusi novelli tai artikkeli *Uusi*-painikkeella. Järjestystä muutetaan vasemman reunan nuolilla, ja **×** irrottaa tekstin numerosta. Lopuksi paina *Tallenna*.
+
+![Numeron sisällön muokkaus](images/yllapito/numeron-sisalto.png)
+
+Artikkelit tallennetaan novelleina, joiden tyyppi on *Artikkeli* (ks. [Novellin muokkaaminen](#novellin-muokkaaminen)). Ne näkyvät numeron sisällysluettelossa merkinnällä *(Artikkeli)*.
+
 ### Kansikuvat
+
+Numeron kansikuva lisätään numeron sivulta *Lisää kuva* -painikkeella, joka näkyy ylläpitäjälle, kun numerolla ei ole kuvaa. Olemassa olevan kuvan toiminnot (*Lisää kuva*, *Poista kuva*, *Kopioi osoite*) saa auki napsauttamalla kuvaa hiiren oikealla painikkeella, kuten painosten [kansikuvissa](#kansikuvat).
+
 ### Lehden ja numeron poistaminen
+
+**Numero** poistetaan numeron sivun toiminnolla *Poista numero*. Numeron sisältämät novellit ja artikkelit irrotetaan numerosta, mutta ne jäävät tietokantaan. Poista ne tarvittaessa erikseen novellisivulta.
+
+**Lehden** voi poistaa toiminnolla *Poista* vasta, kun sen kaikki numerot on poistettu. Jos lehdellä on vielä numeroita, poisto epäonnistuu.
+
+Molemmat poistot kysyvät vahvistuksen, eikä niitä voi perua.
 
 ## Kustantajat ja sarjat
 ### Kustantajat
