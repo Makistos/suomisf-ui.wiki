@@ -519,8 +519,33 @@ Jos teokselle on lisätty linkki Kirjasammon teossivulle, teossivulla on ylläpi
 *Tallenna* lisää asiasanat teokselle ja kirjaa tuontipäivän. Jos tuotavaa ei ole, painikkeessa lukee *Merkitse tuoduksi*, joka pelkästään kirjaa päivän. Teoksen olemassa olevia asiasanoja ei koskaan poisteta tuonnissa. Teokset, joille tuontia ei ole vielä tehty, löytää [Kirjasampo-asiasanat tuomatta](#kirjasampo-asiasanat-tuomatta) -kortilta.
 
 ## Palkinnot
+
+Palkinto (esim. *Hugo*, *Atorox*) jakautuu kategorioihin (esim. *Paras romaani*, *Paras novelli*). Kullakin kategorialla on tyyppi: teoksille, novelleille tai henkilöille myönnettävä. Yksittäiset palkinnot merkitään teoksen, novellin tai henkilön sivulla (ks. teosten [Palkinnot](#palkinnot)), tai tuodaan kerralla palkinnon sivulta.
+
 ### Palkinnon lisääminen ja muokkaaminen
+
+Uusi palkinto lisätään palkintolistan (`/awards`) *Lisää palkinto* -painikkeella. Olemassa olevaa muokataan palkinnon sivun toimintopainikkeen *Muokkaa*-toiminnolla. Lomakkeella ovat **nimi**, **kuvaus** ja valinta **Kotimainen**, joka erottaa suomalaiset palkinnot ulkomaisista palkintolistalla.
+
+Palkinnon kategorioita ei voi lisätä tai muokata käyttöliittymästä. Uudet kategoriat lisätään tietokantaan.
+
 ### Voittajien tuonti
+
+Joidenkin palkintojen voittajat voi tuoda ulkoisesta lähteestä: ulkomaisten palkintojen osalta [sfadb.com](https://www.sfadb.com/)-sivustolta ja osan muista Wikipediasta. Jos palkinnolle on lähde, sen sivun toimintopainikkeessa on *Tuo voittajat*.
+
+Toiminto hakee lähteestä kaikki voittajat ja yrittää löytää kullekin vastaavan teoksen tai novellin tietokannasta alkuperäisen nimen ja tekijän perusteella. Kokonaan henkilöille myönnettävissä palkinnoissa (esim. SFWA:n Grand Master) haetaan vastaava henkilö. Mitään ei tallenneta ennen kuin valitset rivit ja painat *Tallenna valitut*.
+
+![Voittajien tuonnin esikatselu](images/yllapito/voittajien-tuonti.png)
+
+| Tila | Merkitys |
+|---|---|
+| Uusi | Vastaava teos tai novelli löytyi, eikä sillä vielä ole tätä palkintoa. Vain nämä rivit voi valita. |
+| Jo tietokannassa | Palkinto on jo merkitty. Riviä ei muuteta. |
+| Ei löydy | Voittajaa ei ole tietokannassa (tai sitä ei ole suomennettu). |
+| Monta osumaa | Nimi ja tekijä sopivat useaan teokseen tai novelliin. Merkitse palkinto käsin oikealle. |
+
+*Vastaavuus*-sarakkeessa näkyy löydetty suomenkielinen nimi ja *Kategoria*-sarakkeessa kategoria, jolle palkinto tallennetaan. Ikkunan alareunassa on yhteenveto tilojen määristä.
+
+Tuonti vain lisää uusia rivejä. Olemassa olevia palkintomerkintöjä ei koskaan muuteta eikä poisteta. Sekapalkintojen (esim. World Fantasy) henkilöpalkintoja ei tuoda, vaan ne merkitään käsin. Tarkista silti *Uusi*-rivit ennen tallennusta: jos sama nimi on usealla tekijällä tai teoksella, osuma voi olla väärä.
 
 ## Kuvat
 
