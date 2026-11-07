@@ -581,5 +581,22 @@ Ylläpitäjälle näkyy lisäksi *Poista*-sarake. Se poistaa yksittäisen rivin 
 **Kaikki muutokset.** Sivulla `/changes` (etusivun alalaidan linkki *Muutokset*) ovat kaikkien kohteiden viimeisimmät muutokset. Listaa voi rajata kohteen nimen ja taulun (esim. teos, henkilö) mukaan.
 
 ## Tilastot
+
+Tilastot-sivulla (`/stats`, päävalikko *Muut → Tilastot*) on kaikille näkyvien sisältötilastojen lisäksi kaksi vain ylläpitäjille näkyvää välilehteä: **Kävijät** ja **Käynnit**.
+
+Ne perustuvat sivuston omaan kävijäseurantaan. Jokaisesta sivun avauksesta tallennetaan aika, sivu, IP-osoite ja selaimen tiedot. Sijainti (kaupunki, maa) ja operaattori haetaan IP-osoitteen perusteella [ip-api.com](https://ip-api.com/)-palvelusta. Tunnetut hakukoneet ja muut botit jätetään pois. Myös ylläpitäjien omat käynnit lasketaan mukaan.
+
 ### Kävijät
+
+Koonti kävijöistä valitulta ajanjaksolta (30, 60 tai 90 päivää):
+
+* kävijöiden (eri IP-osoitteiden) ja sivulatausten määrä
+* *Kävijät päivittäin*: kävijät ja sivulataukset päiväkohtaisesti
+* *Sijainnit*, *Selaimet* ja *Operaattorit* viimeisen 90 päivän ajalta
+* *Laitetyyppi* ja *Käyttöjärjestelmä*
+
 ### Käynnit
+
+Yksittäisten sivulatausten loki uusimmasta alkaen: aika, IP-osoite, sivu, kaupunki, maa, selain, käyttöjärjestelmä, laitetyyppi ja operaattori. Kunkin sarakkeen otsikon alla on suodatinkenttä, ja sivulla näytettävien rivien määrän voi valita (25, 50 tai 100).
+
+Lokissa on henkilötietoja (IP-osoitteet), joten siitä ei pidä jakaa kuvakaappauksia tai otteita julkisesti.
