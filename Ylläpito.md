@@ -298,8 +298,37 @@ Henkilön voi poistaa vain, jos häneen ei viittaa mikään: ei teoksia, käänn
 Tavallisin syy poistaa henkilö on vahingossa syntynyt kaksoiskappale. Siirrä silloin ensin kaksoiskappaleen teokset ja muut tiedot oikealle henkilölle (muokkaamalla teoksia ja painoksia) ja poista sitten tyhjäksi jäänyt henkilö.
 
 ## Novellit
+
+Novelleiksi tallennetaan kaikki lyhyet tekstit, jotka julkaistaan kokoelmissa, antologioissa tai lehdissä: novellit, pienoisromaanit, runot, raapaleet, artikkelit, esipuheet jne. Sama novelli voi kuulua useaan kirjaan ja lehteen, ja sen tiedot ovat yhteiset kaikille.
+
+Uusia novelleja ei lisätä novellisivulta, vaan sen kautta, mihin novelli kuuluu: kokoelman *Muokkaa novelleja* -toiminnolla (ks. [Kokoomateoksen ja novellien muokkaaminen](#kokoomateoksen-ja-novellien-muokkaaminen)) tai lehden numeron sisällön kautta (ks. [Artikkelit ja novellit](#artikkelit-ja-novellit)). Kummassakin on *Uusi*-painike, joka avaa novellilomakkeen.
+
+Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
+
 ### Novellin muokkaaminen
+
+*Muokkaa* avaa novellilomakkeen.
+
+![Novellin muokkauslomake](images/yllapito/novellin-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimi | Novellin suomenkielinen nimi. |
+| Alkuperäinen nimi | Alkuperäinen nimi käännetyillä novelleilla. |
+| Muistiinpanot | Vapaamuotoiset lisätiedot. |
+| Alkuperäinen julkaisuvuosi | Vuosi, jona novelli julkaistiin ensimmäisen kerran millä tahansa kielellä. |
+| Tyyppi | Novelli, pitkä novelli, pienoisromaani, runo, raapale, filk-laulu, artikkeli, esipuhe tai jälkisanat. |
+| Kieli | Alkukieli. |
+| Genret, Asiasanat | Kuten teoksilla. |
+| Tekijät | Kirjoittaja, kääntäjä tai esiintyy (kun henkilö esiintyy tekstissä). Kääntäjä merkitään novellille, koska käännös kulkee novellin mukana kirjasta toiseen. |
+
+Lomakkeen *Poista*-painike poistaa novellin samoin kuin toimintopainikkeen *Poista*.
+
+**Poistaminen.** Novellin poisto poistaa sen myös kaikista kirjoista ja lehtien numeroista, joihin se kuuluu. Palkittua novellia ei voi poistaa ennen kuin palkinnot on poistettu. Poisto kysyy vahvistuksen, eikä sitä voi perua. Jos haluat vain irrottaa novellin yhdestä kirjasta, tee se kirjan *Muokkaa novelleja* -toiminnolla.
+
 ### Palkinnot
+
+Novellin palkinnot lisätään toimintopainikkeen *Palkinnot*-toiminnolla samaan tapaan kuin [teoksen palkinnot](#palkinnot). Kategorialistassa ovat vain novelleille myönnettävät kategoriat, kuten *Paras novelli* tai *Paras pienoisromaani*.
 
 ## Lehdet
 ### Lehden lisääminen ja muokkaaminen
