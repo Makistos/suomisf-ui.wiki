@@ -549,6 +549,23 @@ Tuonti vain lisää uusia rivejä. Olemassa olevia palkintomerkintöjä ei koska
 
 ## Kuvat
 
+Sivustolla on kolmenlaisia kuvia, ja kukin hallitaan sen kohteen sivulla, johon kuva kuuluu:
+
+| Kuva | Missä hallitaan | Lähde |
+|---|---|---|
+| Painoksen kansikuva | Teossivun painoksen kohdalla, ks. [Kansikuvat](#kansikuvat) | Ladataan omalta koneelta palvelimelle. |
+| Lehden numeron kansikuva | Numeron sivulla, ks. [Lehtien kansikuvat](#kansikuvat-1) | Ladataan omalta koneelta palvelimelle. |
+| Henkilön kuva | Henkilösivun toiminto *Kuva*, ks. [Kuva](#kuva) | Linkki Wikimedia Commonsin tai Wikipedian kuvaan. Kuvaa ei kopioida palvelimelle. |
+
+Yhteistä kansikuville:
+
+* Kun kohteella ei ole kuvaa, ylläpitäjälle näkyy *Lisää kuva* -painike. Kuva tallentuu heti, kun tiedosto on valittu.
+* Kuvan oikean painikkeen valikossa ovat *Lisää kuva* (esim. takakansi), *Poista kuva* ja *Kopioi osoite*. Jos kuvia on useita, niiden välillä liikutaan kuvan reunojen nuolilla.
+* **Poista kuva** poistaa näkyvissä olevan kuvan heti, ilman vahvistusta.
+* Kun painos kopioidaan, kopio viittaa samaan kuvatiedostoon kuin alkuperäinen.
+
+Kuvien alkuperästä: kansikuvat on koottu useilta sivustoilta, ja osa on itse skannattuja. Henkilökuviksi valitaan vain kuvia, joiden lisenssi sallii uudelleenkäytön, ja kuvan tekijä ja lisenssi tallennetaan kuvan mukana.
+
 ## Muutoshistoria
 
 ## Tilastot
