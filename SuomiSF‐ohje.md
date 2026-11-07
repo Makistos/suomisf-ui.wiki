@@ -223,9 +223,30 @@ Välilehdet:
 
 ## Lehdet
 
+Bibliografiassa on suomalaisia SF-lehtiä ja fanzineja. Lehdistä on luetteloitu novellit ja artikkelit, myös artikkelimuotoiset arvostelut. Sarjakuvia ei vielä ole mukana. Vakiopalstoja, kuten pääkirjoituksia ja uutis-, arvostelu- ja elokuvapalstoja, ei yleensä ole luetteloitu, elleivät ne ole sisältäneet pidempää artikkelia.
+
 ### Lehtiluettelo
 
+Päävalikon **Lehdet** avaa aakkosellisen luettelon lehdistä. Kunkin lehden kohdalla ovat sen ilmestymisvuodet ja tietokannassa olevien numeroiden määrä.
+
+![Lehtiluettelo](images/ohje/lehdet.png)
+
+Lehden nimestä pääsee lehden sivulle. Siinä ovat julkaisija, lehden nimi, tyyppi (esim. fanzine), ISSN ja numeroiden määrä sekä mahdollinen kuvaus ja linkki lehden kotisivulle. Alla ovat välilehdet:
+
+* **Lehdet:** lehden numerot vuosittain. Numerosta pääsee numeron sivulle.
+* **Kannet:** numeroiden kansikuvat.
+
+![Lehden sivu](images/ohje/lehtisivu.png)
+
 ### Lehden numero
+
+Numeron sivulla ovat numeron nimi (esim. *Alienisti 1/2017*) ja mahdollinen oma otsikko, päätoimittaja, kansikuvan tekijä, sivumäärä ja koko sekä muut tiedot ja kansikuva.
+
+* **Edellinen** ja **Seuraava** vievät lehden edelliseen ja seuraavaan numeroon.
+* **Takaisin** palaa lehden sivulle.
+* **Sisältö**-välilehdellä ovat numeron novellit ja artikkelit järjestyksessä tekijöineen. Muut kuin novellit on merkitty tyypillään, esim. *(Artikkeli)* tai *(Raapale)*. Tekstin nimestä pääsee sen sivulle (ks. [Novellin sivu](#novellin-sivu)).
+
+![Lehden numeron sivu](images/ohje/lehden-numero.png)
 
 ## Hakemistot
 
