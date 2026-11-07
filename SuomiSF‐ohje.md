@@ -337,6 +337,30 @@ Palkinnon sivulla ovat kuvaus ja linkit sekä **Voittajat**-välilehdellä voitt
 
 ## Kirjaehdotukset
 
+**Kirjaehdotukset** (valikossa *Hakemistot* tai *Muut*) auttaa löytämään luettavaa. Valitse mieltymyksesi vaihe vaiheelta, niin sivu ehdottaa kymmentä satunnaista kirjaa, jotka sopivat valintoihisi.
+
+![Kirjaehdotukset, genreksi valittu Science Fiction](images/ohje/kirjaehdotukset.png)
+
+Vaiheet:
+
+1. **Genre:** yksi tai useampi genre. Kirjautuneena tässä vaiheessa ovat myös valinnat *Vain omistamani teokset* ja *Piilota jo lukemani teokset* (ks. [Oma kirjahylly](#oma-kirjahylly)).
+2. **Alagenre & tyyli:** esim. *avaruusooppera* tai *dystopia* ja *satiiri*.
+3. **Kirjailijan kotimaa.**
+4. **Alkuperäinen julkaisuaika:** vuosikymmenet, sekä *ennen 1900*.
+5. **Pituus:** lyhyt (alle 200 sivua), keskipitkä (200–500 sivua) tai pitkä (yli 500 sivua).
+6. **Tarkennukset:** *Vain palkitut teokset* sekä aihe, tapahtumapaikka, tapahtuma-aika, toimija ja lista.
+
+Vaiheissa 2 ja 6 vaihtoehdot ovat asiasanoja (ks. [Asiasanat](#asiasanat)), ja niiden perässä on sopivien kirjojen määrä.
+
+Ehdotukset päivittyvät heti jokaisen valinnan jälkeen. Jokaisessa vaiheessa voi valita useita vaihtoehtoja, jolloin kirjan pitää sopia johonkin niistä. Eri vaiheiden valintojen pitää täyttyä kaikkien. Vaihtoehdoissa näytetään vain ne, joilla löytyy kirjoja aiemmin tehdyillä valinnoilla.
+
+* **Seuraava** siirtyy seuraavaan vaiheeseen ja **Ohita** ohittaa vaiheen. *Takaisin* palaa edelliseen vaiheeseen, ja vaiheen nimestä pääsee suoraan mihin tahansa vaiheeseen.
+* **Valinnat**-rivillä näkyy, mitä on valittu.
+* **Sekoita** arpoo uudet kymmenen ehdotusta samoilla valinnoilla.
+* **Aloita alusta** tyhjentää kaikki valinnat.
+
+Jos valinnoilla ei löydy yhtään kirjaa, sivu näyttää edelliset ehdotukset ja kehottaa löysäämään jotain valintaa. Ehdotuksen kortti avaa kirjan teossivun uuteen välilehteen.
+
 ## Käyttäjätili
 
 ### Rekisteröityminen
