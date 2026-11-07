@@ -363,7 +363,7 @@ Jos valinnoilla ei löydy yhtään kirjaa, sivu näyttää edelliset ehdotukset 
 
 ## Käyttäjätili
 
-Sivustoa voi selata ja hakea ilman tunnusta. Tunnus tarvitaan omiin toimintoihin: omien kirjojen, muistilistan ja luettujen kirjojen merkitsemiseen, omaan profiiliin, kirjaehdotusten *Vain omistamani* ja *Piilota luetut* -valintoihin, painosten hintatietoihin sekä [tilastoihin](#tilastot).
+Sivustoa voi selata ja hakea ilman tunnusta. Tunnus tarvitaan omiin toimintoihin: omien kirjojen, muistilistan ja luettujen kirjojen merkitsemiseen, omaan profiiliin, kirjaehdotusten *Vain omistamani* ja *Piilota luetut* -valintoihin sekä omistamiesi painosten hintatietoihin.
 
 ### Rekisteröityminen
 
