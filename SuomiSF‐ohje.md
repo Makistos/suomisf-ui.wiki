@@ -467,6 +467,29 @@ Käyttäjävalikon **Käyttäjät** listaa sivuston käyttäjät. Taulukossa ova
 
 ## Tilastot
 
+**Tilastot**-sivulla on lukuja ja kaavioita bibliografian sisällöstä. Sivulle pääsee kirjautuneena päävalikon *Muut*-valikosta ja kaikille etusivun alalaidan *Tilastot*-linkistä. Bibliografiasta puuttuu vielä paljon painoksia, joten luvut kuvaavat bibliografian nykyistä sisältöä eivätkä koko suomenkielistä spekulatiivista fiktiota.
+
+Välilehdet:
+
+| Välilehti | Sisältö |
+|---|---|
+| Yleistä | teosten, painosten, novellien, henkilöiden, kustantajien, lehtien ja palkintojen määrät, ensipainosten sivumäärä yhteensä sekä kova- ja pehmeäkantisten osuudet |
+| Julkaisut ajallisesti | ensipainokset ja kaikki painokset vuosittain, alkuteokset vuosittain, suomennosviive (kuinka kauan alkuteoksesta kului suomennokseen), kotimaisten teosten osuus ja kustantajat vuosikymmenittäin |
+| Sisältö | teokset genreittäin ja teostyypeittäin, eniten painetut teokset, uudelleen suomennetut teokset, yleisimmät asiasanat sekä pisimmät kirjasarjat |
+| Henkilöt | tekijöiden kansallisuudet ja syntymävuosikymmenet sekä kääntäjät lähdekielittäin |
+| Kustantajat | suurimmat kustantajat, aktiiviset kustantajat vuosittain, kustantajien toiminta-ajat ja kustantajien sarjat |
+| Novellit | novellit vuosittain, julkaisukanavat (lehti, kokoelma vai antologia) ja tekstityypit |
+| Lehdet | lehtien numerot ja sisältö vuosittain, lehtien ilmestymisajat ja tekstit lehdittäin |
+| Kirjat esineinä | sivumäärät, kirjojen korkeudet, sidosasut ja paksuimmat kirjat |
+| Palkinnot | palkitut palkinnoittain, viive palkinnosta suomennokseen ja palkituimmat kirjailijat |
+| Kattavuus | kuinka suuresta osasta painoksia, teoksia, henkilöitä ja novelleja kukin tieto (esim. kansikuva, ISBN, kuvaus, syntymävuosi) on tallennettu |
+
+Osassa välilehtiä on yläreunassa rajaukset, esim. genre, alku- ja loppuvuosi sekä *Vuosittain* / *Vuosikymmenittäin*. Monessa kaaviossa voi lisäksi valita, mitä kaavio näyttää (esim. kielet, kustantajat tai genret) ja näytetäänkö määrät vai osuudet. Kaavion alla oleva **Näytä data** avaa kaavion luvut taulukkona.
+
+![Julkaisut ajallisesti -välilehti](images/ohje/tilastot.png)
+
+Valittu välilehti näkyy sivun osoitteessa, joten linkki vie suoraan oikealle välilehdelle.
+
 ## Uusimmat lisäykset ja muutokset
 
 ## Usein kysytyt kysymykset (UKK)
