@@ -438,11 +438,85 @@ Kustantajan sarjan sivun toimintopainikkeessa ovat *Muokkaa* ja *Poista*. Lomakk
 Sarjan voi poistaa vain, jos siinä ei ole painoksia. Muuten *Poista* on harmaana. Poisto kysyy vahvistuksen, eikä sitä voi perua.
 
 ## Asiasanat
+
+Asiasanojen periaatteet (ryhmät, yksikkö ja monikko, tapahtuma-aika jne.) on kuvattu sivulla [Asiasanat](Asiasanat). Tässä osiossa kuvataan ylläpidon toiminnot.
+
+Asiasanoja lisätään teoksille, novelleille ja lehdille niiden lomakkeilla. Uusi asiasana syntyy, kun lomakkeelle kirjoitetaan nimi, jota ei vielä ole. Asiasanan sivun toimintopainikkeessa ovat *Muokkaa*, *Yhdistä* ja *Poista*.
+
 ### Asiasanan muokkaaminen
+
+*Muokkaa* avaa lomakkeen, jossa ovat asiasanan **nimi**, **tyyppi** (aihe, alagenre, tyyli, toimija, paikka, aika tai lista) ja **kuvaus**. Muutokset tallentuvat *Vaihda*-painikkeesta.
+
+Lomakkeen alaosassa on asiasanan **samankaltaiset asiasanat**: kunkin kohdalla näkyy, onko kyse kaksoiskappaleesta vai liittyvästä asiasanasta ja millä perusteella se on löytynyt. Nämä muutokset tallentuvat heti:
+
+* **×** poistaa samankaltaisen asiasanan. Vertailun ehdottamaa paria ei ehdoteta enää uudelleen, ja käsin lisätty linkki poistetaan.
+* **Lisää asiasana** liittää minkä tahansa asiasanan tähän liittyväksi. Käsin lisätyn parin perusteena näkyy *Lisätty käsin*.
+
+Samankaltaiset asiasanat näkyvät myös asiasanan sivulla kuvauksen alla.
+
+![Asiasanan muokkaus ja samankaltaiset asiasanat](images/yllapito/asiasanan-muokkaus.png)
+
 ### Asiasanojen yhdistäminen
+
+*Yhdistä* yhdistää toisen asiasanan siihen asiasanaan, jonka sivulla ollaan. Kirjoita yhdistettävän asiasanan nimi, valitse se listasta ja paina *Yhdistä*. Yhdistettävän asiasanan teokset, novellit ja artikkelit siirtyvät tälle asiasanalle, ja yhdistettävä asiasana poistetaan.
+
+![Yhdistettävän asiasanan valinta](images/yllapito/asiasanojen-yhdistaminen.png)
+
+Yhdistämisen suunta on tärkeä: **säilytettävän asiasanan sivulta yhdistetään poistettava**. Yhdistämistä ei voi perua.
+
+Poistuneen asiasanan nimi tallentuu säilytettävän asiasanan Kirjasampo-nimeksi. Jos Kirjasammosta myöhemmin tuodaan poistuneen nimistä asiasanaa, tuonti ehdottaa sen tilalle säilytettyä asiasanaa.
+
+Kaksoiskappaleita voi yhdistää myös [Samankaltaiset asiasanat](#samankaltaiset-asiasanat-1) -kortilta, jossa suunnan voi valita.
+
 ### Asiasanan poistaminen
+
+*Poista* poistaa asiasanan. Jos asiasana on liitetty teoksiin, novelleihin tai artikkeleihin, avautuu vahvistus, joka kertoo kohteiden määrän, ja poisto irrottaa asiasanan niistä kaikista. Jos asiasanaa ei ole käytetty missään, se poistetaan heti ilman vahvistusta. Poistoa ei voi perua.
+
+Väärin kirjoitettua asiasanaa ei kannata poistaa, vaan yhdistää oikeaan, jolloin sen teokset säilyttävät asiasanan.
+
 ### Samankaltaiset asiasanat
+
+[Ylläpitotyökalut-sivun](#ylläpitotyökalut-sivu) kortti *Samankaltaiset asiasanat* listaa asiasanapareja, jotka ovat todennäköisesti kaksoiskappaleita tai liittyvät toisiinsa. Ehdotukset tuottaa erillinen vertailuajo, joka ajetaan ylläpitäjän koneelta. Kortti kertoo, milloin ehdotukset on viimeksi päivitetty.
+
+Ylärivin näkymät:
+
+* **Kaksoiskappaleet:** parit, jotka ovat luultavasti sama asiasana (esim. *tv-sarja* ja *tv-sarjat*).
+* **Liittyvät:** parit, jotka eivät ole sama asiasana mutta liittyvät toisiinsa (esim. maanosa ja sen maat).
+* **Hylätyt:** parit, jotka ylläpitäjä on merkinnyt eri asiasanoiksi.
+
+*Piilota tarkistetut* piilottaa tarkistetuiksi merkityt parit, ja hakukentällä listaa voi rajata asiasanan nimellä.
+
+**Peruste** kertoo, miten pari löytyi: *Sama perusmuoto* (sanat taipuvat samaan perusmuotoon), *Kirjoitusasu* (lähes sama kirjoitusasu), *Samankaltainen nimi*, *Käytetään yhdessä* (esiintyvät usein samoissa teoksissa), *Paikka* (paikkojen sijainti toistensa sisällä), *Sama käsite* tai *Liittyvä käsite* (Finton KOKO-ontologian mukaan) tai *Lisätty käsin*. **Pisteet** kertovat ehdotuksen varmuuden: mitä lähempänä yhtä, sitä varmempi.
+
+Rivin lopun painikkeet:
+
+| Painike | Toiminto |
+|---|---|
+| ✓ | Merkitsee parin tarkistetuksi, eli ehdotus on oikea. Uusi napsautus poistaa merkinnän. |
+| Linkki | Yhdistää asiasanat. Ikkunassa näkyy, kumpi poistetaan ja kumpi säilytetään, ja suunnan voi vaihtaa nuolipainikkeella. Poistettavan teokset, novellit ja artikkelit siirtyvät säilytettävälle. |
+| → | (Kaksoiskappaleet) Ei kaksoiskappale vaan liittyvä: pari siirtyy Liittyvät-näkymään. |
+| ← | (Liittyvät) Merkitsee parin kaksoiskappaleeksi. |
+| × | Eri asiasanat / eivät liity toisiinsa: pari siirtyy Hylätyt-näkymään, eikä vertailu ehdota sitä uudelleen. |
+| ↶ | (Hylätyt) Palauttaa parin ehdotuksiin. |
+
 ### Kirjasampo-asiasanojen tuonti
+
+Jos teokselle on lisätty linkki Kirjasammon teossivulle, teossivulla on ylläpitäjälle *Tuo Kirjasampo-asiasanat* -painike. Se avaa ikkunan, jossa *Hae asiasanat* hakee teoksen asiasanat Kirjasammosta Kirjasammon ryhmiin jaoteltuina.
+
+![Kirjasampo-asiasanojen tuonti](images/yllapito/kirjasampo-tuonti.png)
+
+| Sarake | Sisältö |
+|---|---|
+| Kirjasampo-asiasana | Asiasana sellaisena kuin se on Kirjasammossa. |
+| Teoksessa | ✓, jos teoksella on jo tämä asiasana. |
+| Asiasana tietokannassa | Asiasana, jona Kirjasammon asiasana tuodaan. Kenttään voi hakea olemassa olevan asiasanan tai kirjoittaa uuden nimen, esim. Kirjasammon yhdistelmäasiasanan *etsintä : käsikirjoitukset* tilalle *käsikirjoituksen etsintä*. Järjestelmä muistaa valinnan seuraavia tuonteja varten. |
+| Tyyppi | Asiasanan tyyppi. Uudelle asiasanalle (merkintä *Uusi*) tyypin voi valita. |
+| Ohita tästä | Asiasanaa ei tuoda tähän teokseen. |
+| Ohita aina | Asiasanaa ei tuoda mihinkään teokseen, nyt eikä myöhemmin. Hyödyllinen termeille, jotka eivät sovi asiasanoiksi, kuten genreinä jo olevat *kauhukirjallisuus*. |
+
+*Lisää asiasana* lisää tuontiin minkä tahansa olemassa olevan tai uuden asiasanan. Jos Kirjasampo mainitsee teoksesta tehdyn elokuvan, Kirjasammon Elokuvat-osio tuodaan yhtenä asiasanana *elokuva*. Kirjasammon tekijä-, päähenkilö-, alkukieli- ja palkintotietoja ei tuoda asiasanoina.
+
+*Tallenna* lisää asiasanat teokselle ja kirjaa tuontipäivän. Jos tuotavaa ei ole, painikkeessa lukee *Merkitse tuoduksi*, joka pelkästään kirjaa päivän. Teoksen olemassa olevia asiasanoja ei koskaan poisteta tuonnissa. Teokset, joille tuontia ei ole vielä tehty, löytää [Kirjasampo-asiasanat tuomatta](#kirjasampo-asiasanat-tuomatta) -kortilta.
 
 ## Palkinnot
 ### Palkinnon lisääminen ja muokkaaminen
