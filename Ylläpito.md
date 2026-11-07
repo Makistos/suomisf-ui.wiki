@@ -392,9 +392,50 @@ Numeron kansikuva lisätään numeron sivulta *Lisää kuva* -painikkeella, joka
 Molemmat poistot kysyvät vahvistuksen, eikä niitä voi perua.
 
 ## Kustantajat ja sarjat
+
+Sarjoja on kahdenlaisia:
+
+* **Kirjasarja** kokoaa yhteen teokset, jotka kuuluvat samaan tarinaan tai maailmaan riippumatta kustantajasta, esim. *Jules Vernen romaanit* tai *5. aalto*. Kirjasarja merkitään teokselle.
+* **Kustantajan sarja** on kustantajan julkaisusarja, esim. *Kariston nuorisonkirjoja*. Se merkitään painokselle, koska saman teoksen eri painokset voivat kuulua eri sarjoihin.
+
+Kustantajia ja sarjoja ei yleensä tarvitse lisätä erikseen. Ne syntyvät, kun lomakkeelle kirjoitetaan nimi, jota ei vielä löydy:
+
+* uusi **kustantaja** painoksen tai lehden lomakkeen *Kustantaja*-kentästä
+* uusi **kustantajan sarja** painoksen lomakkeen *Kustantajan sarja* -kentästä. Sarja liitetään painoksen kustantajaan.
+* uusi **kirjasarja** teoksen lomakkeen *Kirjasarja*-kentästä tai kirjasarjan sivun toiminnolla *Uusi kirjasarja*.
+
+Tarkista siis ennen tallennusta, ettei nimeä ole jo eri kirjoitusasulla, koska muuten syntyy kaksoiskappale.
+
 ### Kustantajat
+
+Kustantajan sivun toimintopainikkeessa ovat *Muokkaa* ja *Poista*. Lomakkeella ovat kentät **Nimi** (lyhyt nimi, joka näytetään painosten tiedoissa, esim. *Karisto*), **Koko nimi** (esim. *Karisto Oy*), **Linkit** ja **Kuvaus**.
+
+Kustantajan voi poistaa vain, jos sillä ei ole painoksia, lehtiä eikä sarjoja. Muuten *Poista* on harmaana. Kaksoiskappale poistetaan siirtämällä ensin sen painokset oikealle kustantajalle painosten lomakkeilla.
+
 ### Kirjasarjat
+
+Kirjasarjan sivun toimintopainikkeessa ovat *Uusi kirjasarja*, *Muokkaa* ja *Poista*.
+
+![Kirjasarjan muokkauslomake](images/yllapito/kirjasarjan-muokkaus.png)
+
+| Kenttä | Sisältö |
+|---|---|
+| Nimi | Sarjan suomenkielinen nimi. |
+| Alkukielinen nimi | Sarjan nimi alkukielellä. |
+| Kuuluu sarjaan | Yläsarja, jos sarja on osa laajempaa sarjaa. Yläsarjan sivulla alasarjat näkyvät omana listanaan. |
+| Linkit | Linkit sarjaa käsitteleville sivuille. |
+| Kuvaus | Sarjan kuvaus. |
+| Tärkeä | Merkitsee sarjan merkittäväksi. Sarjan sivulla näkyy silloin tähti ja teksti *Merkittävä sarja*. |
+
+Teokset liitetään kirjasarjaan teoksen lomakkeella (*Kirjasarja*, *Kirjasarjan numero* ja *Kirjasarjan järjestys*, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen)).
+
+Kirjasarjan voi poistaa vain, jos siinä ei ole teoksia. Muuten *Poista* on harmaana. Poisto kysyy vahvistuksen, eikä sitä voi perua.
+
 ### Kustantajan sarjat
+
+Kustantajan sarjan sivun toimintopainikkeessa ovat *Muokkaa* ja *Poista*. Lomakkeella ovat kentät **Nimi**, **Kustantaja**, **Linkit** ja **Kuvaus**. Painokset liitetään sarjaan painoksen lomakkeella (*Kustantajan sarja* ja *Numero*, ks. [Painoksen muokkaaminen ja kopioiminen](#painoksen-muokkaaminen-ja-kopioiminen)).
+
+Sarjan voi poistaa vain, jos siinä ei ole painoksia. Muuten *Poista* on harmaana. Poisto kysyy vahvistuksen, eikä sitä voi perua.
 
 ## Asiasanat
 ### Asiasanan muokkaaminen
