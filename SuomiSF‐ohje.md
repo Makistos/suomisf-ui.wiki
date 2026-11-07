@@ -389,13 +389,48 @@ Linkki on voimassa vain rajoitetun ajan. Jos se on vanhentunut, pyydä uusi link
 
 ## Oma kirjahylly
 
+Kirjautunut käyttäjä voi pitää sivustolla kirjaa omista kirjoistaan, hankittavista kirjoista ja lukemistaan kirjoista. Merkinnät näkyvät omassa profiilissa (ks. [Oma profiili](#oma-profiili)) ja kirjalistoissa, ja niitä voi käyttää [kirjaehdotuksissa](#kirjaehdotukset).
+
+Omistus ja muistilista koskevat yksittäistä painosta, joten ne merkitään teossivun painoksen kohdalla. Valitse painosnäkymäksi **Kaikki**, jotta jokainen painos näkyy erikseen (ks. [Painokset-näkymät](#painokset-näkymät-lyhyt-tiivistetty-ja-kaikki)). Painoksen tietojen alla on kirjanmerkki ja tähtirivi.
+
+![Painoksen muistilista- ja omistuspainikkeet](images/ohje/painos-omat-painikkeet.png)
+
 ### Omistetut kirjat
+
+Kun omistat painoksen, valitse sen tähtiriviltä kirjasi kunto:
+
+| Tähtiä | Kunto |
+|---|---|
+| 5 | Uusi |
+| 4 | Erinomainen |
+| 3 | Hyvä |
+| 2 | Tyydyttävä |
+| 1 | Kehno |
+
+Kun valitset kunnon, aukeaa ikkuna, johon voit kirjoittaa kirjasta lisätietoja. Paina *Tallenna*. Tähtirivin alussa oleva kieltomerkki poistaa painoksen omistetuista.
+
+Kirjalistoissa omistamasi kirjan edessä on tähti. Jos painoksella on muitakin omistajia, sen kohdalla on *Muut omistajat* -painike (henkilökuvake), josta näkee, ketkä muut käyttäjät omistavat painoksen ja missä kunnossa.
 
 ### Muistilista
 
+Kirjanmerkki lisää painoksen muistilistalle, esim. kirjoista, jotka haluat hankkia. Uusi napsautus poistaa sen listalta. Kirjalistoissa muistilistalla olevan kirjan edessä on kirjanmerkki.
+
 ### Luetut kirjat ja arviot
 
+Lukeminen merkitään teokselle, ei painokselle. Teossivun oikeassa reunassa on kolme painiketta: **En pitänyt** (peukalo alas), **Ihan ok** ja **Pidin** (peukalo ylös). Mikä tahansa niistä merkitsee teoksen luetuksi ja tallentaa samalla arviosi. Valitun painikkeen napsauttaminen uudelleen poistaa luettu-merkinnän.
+
+![Luettu-painikkeet](images/ohje/luettu-painikkeet.png)
+
+Kun teos on merkitty luetuksi, painikkeiden viereen tulee kynä, josta voit lisätä teokseen omia muistiinpanoja. Muistiinpano näkyy, kun hiiren vie painikkeen päälle.
+
 ### Painosten hinnat
+
+Sivustolle kerätään käytettyjen kirjojen hintoja antikvariaattien verkkokaupoista. Hintatiedot näkyvät omistamiesi ja muistilistallasi olevien painosten kohdalla:
+
+* **Arvio** suluissa, esim. *(12.00 €)*, on hinta, joka vastaa parhaiten juuri sinun painostasi ja sen kuntoa. Väri kertoo, kuinka hyvin vertailukohta vastaa painostasi: täydellisesti, hyvin, kohtalaisesti vai heikosti. Värin selitys näkyy, kun hiiren vie hinnan päälle.
+* **€-painike** (vain omistamillasi painoksilla) avaa painoksen kaikki tallennetut hinnat: lähde, myyjä, kunto, hinta, linkki ilmoitukseen sekä milloin hinta on päivitetty ja haettu. Yläreunassa ovat hintojen määrä, hintahaarukka, oman kirjasi kunto ja paras osuma. *Lisää hinta* -painikkeella voit lisätä hinnan itse, esim. liittämällä myynti-ilmoituksen osoitteen, ja muokata tai poistaa lisäämiäsi hintoja.
+
+Paras vastaavuus on ilmoituksella, joka on samaa painosta ja jonka kunto on sama kuin kirjasi kunto. Jos kuntoa ei ole merkitty, verrataan vain painosta. Painoksen hinnoista lasketaan myös [kokoelman arvo](#kokoelman-arvo).
 
 ## Oma profiili
 
