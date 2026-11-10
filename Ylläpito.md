@@ -16,7 +16,7 @@ Kun olet kirjautunut ylläpitäjänä, sivustolla näkyy tavalliseen käyttäjä
 * **Toimintopainike** sivun oikeassa alakulmassa niillä sivuilla, joiden tietoja voi muokata: teokset, henkilöt, novellit, lehdet ja numerot, kustantajat, kirjasarjat, kustantajan sarjat, asiasanat ja palkinnot. Painikkeesta (**+**) aukeaa pystyrivi toimintoja, ja kunkin toiminnon nimi näkyy, kun hiiren vie kuvakkeen päälle. Alla olevassa kuvassa on teossivun toiminnot.
 * **Muokkauskuvakkeet** sivujen sisällä, esimerkiksi painosten tiedoissa (muokkaa, kopioi ja poista painos).
 * Teossivulla **Kirjasampo-asiasanojen tuonti** ja tieto siitä, milloin asiasanat on viimeksi tuotu (ks. [Asiasanat](Asiasanat)).
-* Muutoshistoriassa **Poista**-sarake ja Tilastot-sivulla välilehdet **Kävijät** ja **Käynnit**.
+* Muutoshistoriassa **Poista**-sarake (ja *Avaa muutoshistoria* -ikkunassa rivikohtainen roskakori, joka kysyy vahvistuksen) ja Tilastot-sivulla välilehdet **Kävijät** ja **Käynnit**.
 
 ![Teossivun toimintopainike avattuna, Muokkaa-toiminnon nimi näkyvissä](images/yllapito/toimintopainike.png)
 

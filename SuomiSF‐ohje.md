@@ -183,6 +183,20 @@ Kirjautuneelle painoksen alla ovat painikkeet, joilla painoksen merkitään muis
 
 *Muutoshistoria*-välilehdellä näkyvät teokseen ja sen painoksiin tehdyt muutokset: mitä muutettiin (teos vai painos), milloin, millainen muutos oli (*Uusi*, *Päivitys* tai *Poisto*) ja kuka sen teki. Päivityksen rivin nuolesta aukeavat muuttuneet kentät ja niiden vanhat arvot.
 
+**Avaa muutoshistoria** avaa ikkunan, josta muutosten tarkistaminen on helpompaa. Kukin tallennus on oma korttinsa, jossa ovat tallennuksen aika minuutin tarkkuudella, muokkaaja, kohde (teos tai painos, esim. *1. painos (1990)*) ja muuttuneet kentät. Kentän kohdalla näkyy, mistä arvosta mihin se muuttui:
+
+* lyhyet arvot muodossa *vanha → uusi*
+* listat (asiasanat, genret, linkit, tekijät, novellit) lisättyinä (+, vihreä) ja poistettuina (−, punainen, yliviivattu); ennallaan pysyneiden määrä näkyy erikseen
+* pitkät tekstit (kuvaus, muut tiedot) sanatasolla: poistetut sanat yliviivattuina punaisella ja lisätyt vihreällä pohjalla.
+
+Ikkunan yläosan suodattimilla voi rajata muutoksia kohteen, kentän, muokkaajan, muutoksen tyypin ja aikavälin mukaan sekä hakea arvoista tekstiä. *Piilota muuttumattomat* (oletuksena päällä) piilottaa rivit, joissa arvo ei todellisuudessa muuttunut. Puhelimessa suodattimet aukeavat *Suodattimet*-painikkeesta.
+
+*Kentän historia* -näkymässä valitaan kohde ja kenttä, ja näkyviin tulevat kentän kaikki muutokset aikajärjestyksessä: kuka muutti ja mistä mihin.
+
+Lokiin on tallennettu vain kentän vanha arvo. Uusi arvo päätellään seuraavasta saman kentän muutoksesta tai, viimeisimmässä muutoksessa, kentän nykyisestä arvosta. Jos uutta arvoa ei voi päätellä (esim. kenttää ei enää ole), sen kohdalla lukee *ei tiedossa*.
+
+![Muutoshistoria-ikkuna](images/ohje/muutoshistoria.png)
+
 ### Tietokirjat
 
 **Tietokirjat** (valikossa *Hakemistot* tai *Muut*) listaa bibliografian tietokirjat, esim. kirjat spekulatiivisesta fiktiosta ja sen tekijöistä. Lista toimii samoin kuin Kirjatietokannan tuloslista.
