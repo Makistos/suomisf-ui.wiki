@@ -507,7 +507,11 @@ Rivin lopun painikkeet:
 
 ### Kirjasampo-asiasanojen tuonti
 
-Jos teokselle on lisätty linkki Kirjasammon teossivulle, teossivulla on ylläpitäjälle *Tuo Kirjasampo-asiasanat* -painike. Se avaa ikkunan, jossa *Hae asiasanat* hakee teoksen asiasanat Kirjasammosta Kirjasammon ryhmiin jaoteltuina.
+Teossivulla on ylläpitäjälle *Tuo Kirjasampo-asiasanat* -painike. Se avaa ikkunan, jossa *Hae asiasanat* hakee teoksen asiasanat Kirjasammosta Kirjasammon ryhmiin jaoteltuina.
+
+Haku tehdään teoksen Kirjasampo-linkin osoitteesta. Jos teokselta puuttuu Kirjasampo-linkki, ikkunassa on *Kirjasampo-linkki*-kenttä: etsi teos Kirjasammosta, kopioi sen sivun osoite (alkaa `https://www.kirjasampo.fi/`) kenttään ja paina *Hae asiasanat*. Osoite lisätään teoksen linkkeihin lähteellä *Kirjasampo*, ja asiasanat haetaan sen jälkeen tavalliseen tapaan. Muunlainen osoite hylätään virheilmoituksella, eikä mitään tallenneta.
+
+![Kirjasampo-linkin lisääminen tuonnissa](images/yllapito/kirjasampo-linkki.png)
 
 ![Kirjasampo-asiasanojen tuonti](images/yllapito/kirjasampo-tuonti.png)
 

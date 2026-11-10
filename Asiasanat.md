@@ -29,7 +29,7 @@ Käsin lisääminen mahdollistaa myös uusien asiasanojen lisäämisen ja asiasa
 
 <img width="1113" height="189" alt="asiasanan_lisääminen" src="https://github.com/user-attachments/assets/51ab62c6-1638-4c73-a08d-1908c89dbbc9" />
 
-Kirjasampo-haku vaatii, että teokselle on lisätty linkki Kirjasammon vastaavan teoksen sivulle. Tällöin oikeaan sarakkeeseen tulee "Tuo Kirjasampo-asiasanat"-nappi. Tämän valitseminen avaa ensin näkymän, josta haku tehdään ja sen jälkeen varsinaisen asiasanojen haun.
+Kirjasampo-haku tehdään teoksen Kirjasampo-linkin osoitteesta. Oikeassa sarakkeessa on aina "Tuo Kirjasampo-asiasanat"-nappi. Tämän valitseminen avaa ensin näkymän, josta haku tehdään ja sen jälkeen varsinaisen asiasanojen haun. Jos teokselta puuttuu linkki Kirjasampoon, näkymässä on kenttä, johon kopioidaan teoksen sivun osoite Kirjasammosta; osoite lisätään teoksen linkiksi ja asiasanat haetaan samalla (ks. [Ylläpito](Ylläpito#kirjasampo-asiasanojen-tuonti)).
 
 Alla olevassa kuvassa on haettu asiasanat Kirjasammosta Dan Simmonsin Kalin laulu-kirjalle. 
 
