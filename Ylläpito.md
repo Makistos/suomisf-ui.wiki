@@ -16,6 +16,7 @@ Kun olet kirjautunut ylläpitäjänä, sivustolla näkyy tavalliseen käyttäjä
 * **Toimintopainike** sivun oikeassa alakulmassa niillä sivuilla, joiden tietoja voi muokata: teokset, henkilöt, novellit, lehdet ja numerot, kustantajat, kirjasarjat, kustantajan sarjat, asiasanat ja palkinnot. Painikkeesta (**+**) aukeaa pystyrivi toimintoja, ja kunkin toiminnon nimi näkyy, kun hiiren vie kuvakkeen päälle. Alla olevassa kuvassa on teossivun toiminnot.
 * **Muokkauskuvakkeet** sivujen sisällä, esimerkiksi painosten tiedoissa (muokkaa, kopioi ja poista painos).
 * Teossivulla **Kirjasampo-asiasanojen tuonti** ja tieto siitä, milloin asiasanat on viimeksi tuotu (ks. [Asiasanat](Asiasanat)).
+* Teossivulla painike **Samankaltaisia teoksia** (ks. [Samankaltaiset teokset](#samankaltaiset-teokset)). Se on toistaiseksi vain ylläpitäjien testikäytössä.
 * Muutoshistoriassa **Poista**-sarake (ja *Avaa muutoshistoria* -ikkunassa rivikohtainen roskakori, joka kysyy vahvistuksen) ja Tilastot-sivulla välilehdet **Kävijät** ja **Käynnit**.
 
 ![Teossivun toimintopainike avattuna, Muokkaa-toiminnon nimi näkyvissä](images/yllapito/toimintopainike.png)
@@ -164,6 +165,22 @@ Novellit liitetään teokseen, jolloin ne näkyvät kaikissa sen painoksissa. Jo
 ![Kokoomateoksen osien muokkaus](images/yllapito/kokoomateos.png)
 
 Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kunkin osan sivulla on vastaavasti *Myös teoksessa* -linkki kokoomateokseen.
+
+### Samankaltaiset teokset
+
+Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja, julkaisuvuosi ja enintään kaksi syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Painike näkyy toistaiseksi vain ylläpitäjille, jotta tuloksia voi arvioida ennen kuin ne avataan kaikille. Jos teokselle ei ole laskettu samankaltaisia teoksia, painiketta ei näy.
+
+![Samankaltaisia teoksia -ikkuna](images/yllapito/samankaltaiset-teokset.png)
+
+Samankaltaisuus lasketaan vain teoksille, joilla on vähintään 20 sanan kuvaus ja vähintään kolme asiasanaa (Lista-tyyppisiä asiasanoja ei lasketa). Vain nämä teokset saavat suosituksia, ja vain niitä suositellaan. Kun teokselle lisätään kuvaus tai kolmas asiasana, se tulee mukaan seuraavassa laskennassa. Vertailussa painavat:
+
+* **asiasanat** tyypeittäin: eniten alagenre ja tyyli, sitten aihe, vähiten aika, toimija ja paikka. Harvinainen yhteinen asiasana painaa enemmän kuin yleinen.
+* **kuvaus**: kuvausten merkitysten samankaltaisuus (monikielinen kielimalli).
+* **genre** ja **julkaisuvuosi** vähemmän.
+
+Lisäksi samaan kirjasarjaan kuuluvia teoksia näytetään vain yksi ja muista sarjoista enintään yksi kustakin, samalta kirjailijalta enintään kaksi. Lastenkirjoja suositellaan vain lastenkirjoille ja tietokirjoja vain tietokirjoille, ja nuorten kirjan ja aikuisten kirjan samankaltaisuus puolitetaan. Kirjailija tai nimeke ei itsessään lisää samankaltaisuutta.
+
+Listoja ei lasketa sivua avattaessa. Ne laskee taustalla ajettava ohjelma `scripts/work_similarity.py`, joka ajetaan tarvittaessa, esimerkiksi asiasanoitusten jälkeen. Jos tiedot eivät ole muuttuneet edellisestä ajosta, ohjelma ei tee mitään. Muokattu teos näkyy siis listoilla vasta seuraavan ajon jälkeen.
 
 ### Painokset
 
