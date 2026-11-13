@@ -170,20 +170,21 @@ Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kun
 
 Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja, julkaisuvuosi ja kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
 
-Syiden alla on kaksi riviä lukuja (0–1), joiden avulla tuloksia voi arvioida:
+Syiden alla on kolme riviä lukuja, joiden avulla tuloksia voi arvioida:
 
-* **Pisteet** järjestävät listan.
-* **Asiasanat**, **Kuvaus**, **Genre** ja **Vuosi** ovat pisteiden osatekijät. Asiasanat ja kuvaus on skaalattu niin, että keskimääräinen teospari saa 0 ja samankaltaisimmat 1; asiasanojen skaalaamaton arvo on suluissa.
-* **Kattavuus** kertoo, kuinka suuri osa vertailusta oli käytettävissä. *Sama sarja* tarkoittaa, että pisteet on pudotettu neljännekseen.
-* Toisella rivillä ovat asiasanatyypit erikseen (Aihe, Alagenre, Tyyli, Aika, Toimija, Paikka) niiltä tyypeiltä, joita jommallakummalla teoksella on. 0,00 tarkoittaa, ettei tyypissä ole yhteisiä asiasanoja. Painike näkyy toistaiseksi vain ylläpitäjille, jotta tuloksia voi arvioida ennen kuin ne avataan kaikille. Jos teokselle ei ole laskettu samankaltaisia teoksia, painiketta ei näy.
+1. **Asiasanat**, **Kuvaus**, **Genre** ja **Vuosi**: kunkin tekijän painotettu osuus ja suluissa sen oma arvo (0–1). Osuudet laskevat yhteen, ja summa on rivin lopussa. Esimerkiksi *Vuosi 0,01 (0,52)* tarkoittaa, että vuodet ovat melko lähellä toisiaan, mutta vuosi vaikuttaa tulokseen vain vähän. Asiasanat ja kuvaus on skaalattu niin, että keskimääräinen teospari saa 0 ja samankaltaisimmat 1.
+2. Asiasanojen osuus jaettuna tyypeittäin (Aihe, Alagenre, Tyyli, Aika, Toimija, Paikka), samoin osuus ja suluissa tyypin oma arvo. Mukana ovat vain tyypit, joissa on yhteisiä asiasanoja.
+3. **Pisteet**, jotka järjestävät listan: summa kerrottuna kattavuudella (kuinka suuri osa vertailusta oli käytettävissä) sekä tarvittaessa kertoimella *sama sarja* (0,25) tai *ikäryhmä* (0,50, nuorten ja aikuisten kirja).
+
+Painike näkyy toistaiseksi vain ylläpitäjille, jotta tuloksia voi arvioida ennen kuin ne avataan kaikille. Jos teokselle ei ole laskettu samankaltaisia teoksia, painiketta ei näy.
 
 ![Samankaltaisia teoksia -ikkuna](images/yllapito/samankaltaiset-teokset.png)
 
 Samankaltaisuus lasketaan vain teoksille, joilla on vähintään 20 sanan kuvaus ja vähintään kolme asiasanaa (Lista-tyyppisiä asiasanoja ei lasketa). Vain nämä teokset saavat suosituksia, ja vain niitä suositellaan. Kun teokselle lisätään kuvaus tai kolmas asiasana, se tulee mukaan seuraavassa laskennassa. Vertailussa painavat:
 
-* **asiasanat** tyypeittäin: eniten aihe ja alagenre, sitten tyyli, vähiten aika, toimija ja paikka. Harvinainen yhteinen asiasana painaa selvästi enemmän kuin yleinen (esim. kahden teoksen yhteinen aihe noin kolme kertaa enemmän kuin *seikkailu*). Runsaasti asiasanoitettu teos ei häviä vertailussa, ja vain yhdellä teoksella olevat asiasanat jätetään pois, koska niitä ei voi olla yhteisiä.
+* **asiasanat** tyypeittäin: eniten aihe ja alagenre, sitten tyyli, vähiten aika, toimija ja paikka. Harvinainen yhteinen asiasana painaa selvästi enemmän kuin yleinen (esim. kahden teoksen yhteinen aihe noin kolme kertaa enemmän kuin *seikkailu*). Myös yhteinen alagenre ja tyyli painavat harvinaisuutensa mukaan: yleinen *dystopia* tai *seikkailu* noin kolmanneksen siitä, mitä harvinainen. Runsaasti asiasanoitettu teos ei häviä vertailussa, ja vain yhdellä teoksella olevat asiasanat jätetään pois, koska niitä ei voi olla yhteisiä.
 * **kuvaus**: kuvausten merkitysten samankaltaisuus (monikielinen kielimalli).
-* **genre** ja **julkaisuvuosi** vähemmän.
+* **genre** vähemmän ja **julkaisuvuosi** vain vähän: se ratkaisee lähinnä lähes tasaväkiset.
 
 Lisäksi samaan kirjasarjaan kuuluvia teoksia näytetään vain yksi ja muista sarjoista enintään yksi kustakin, samalta kirjailijalta enintään kaksi. Lastenkirjoja suositellaan vain lastenkirjoille ja tietokirjoja vain tietokirjoille, ja nuorten kirjan ja aikuisten kirjan samankaltaisuus puolitetaan. Kirjailija tai nimeke ei itsessään lisää samankaltaisuutta.
 
