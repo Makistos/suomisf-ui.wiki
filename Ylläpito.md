@@ -168,13 +168,20 @@ Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kun
 
 ### Samankaltaiset teokset
 
-Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja, julkaisuvuosi ja enintään kaksi syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Painike näkyy toistaiseksi vain ylläpitäjille, jotta tuloksia voi arvioida ennen kuin ne avataan kaikille. Jos teokselle ei ole laskettu samankaltaisia teoksia, painiketta ei näy.
+Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja, julkaisuvuosi ja kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
+
+Syiden alla on kaksi riviä lukuja (0–1), joiden avulla tuloksia voi arvioida:
+
+* **Pisteet** järjestävät listan.
+* **Asiasanat**, **Kuvaus**, **Genre** ja **Vuosi** ovat pisteiden osatekijät. Asiasanat ja kuvaus on skaalattu niin, että keskimääräinen teospari saa 0 ja samankaltaisimmat 1; asiasanojen skaalaamaton arvo on suluissa.
+* **Kattavuus** kertoo, kuinka suuri osa vertailusta oli käytettävissä. *Sama sarja* tarkoittaa, että pisteet on pudotettu neljännekseen.
+* Toisella rivillä ovat asiasanatyypit erikseen (Aihe, Alagenre, Tyyli, Aika, Toimija, Paikka) niiltä tyypeiltä, joita jommallakummalla teoksella on. 0,00 tarkoittaa, ettei tyypissä ole yhteisiä asiasanoja. Painike näkyy toistaiseksi vain ylläpitäjille, jotta tuloksia voi arvioida ennen kuin ne avataan kaikille. Jos teokselle ei ole laskettu samankaltaisia teoksia, painiketta ei näy.
 
 ![Samankaltaisia teoksia -ikkuna](images/yllapito/samankaltaiset-teokset.png)
 
 Samankaltaisuus lasketaan vain teoksille, joilla on vähintään 20 sanan kuvaus ja vähintään kolme asiasanaa (Lista-tyyppisiä asiasanoja ei lasketa). Vain nämä teokset saavat suosituksia, ja vain niitä suositellaan. Kun teokselle lisätään kuvaus tai kolmas asiasana, se tulee mukaan seuraavassa laskennassa. Vertailussa painavat:
 
-* **asiasanat** tyypeittäin: eniten alagenre ja tyyli, sitten aihe, vähiten aika, toimija ja paikka. Harvinainen yhteinen asiasana painaa enemmän kuin yleinen.
+* **asiasanat** tyypeittäin: eniten aihe ja alagenre, sitten tyyli, vähiten aika, toimija ja paikka. Harvinainen yhteinen asiasana painaa selvästi enemmän kuin yleinen (esim. kahden teoksen yhteinen aihe noin kolme kertaa enemmän kuin *seikkailu*). Runsaasti asiasanoitettu teos ei häviä vertailussa, ja vain yhdellä teoksella olevat asiasanat jätetään pois, koska niitä ei voi olla yhteisiä.
 * **kuvaus**: kuvausten merkitysten samankaltaisuus (monikielinen kielimalli).
 * **genre** ja **julkaisuvuosi** vähemmän.
 
