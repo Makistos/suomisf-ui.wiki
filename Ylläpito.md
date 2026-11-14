@@ -76,7 +76,14 @@ Tuloslistan otsikossa näkyy, montako teosta näytetään ja montako ehdot täyt
 
 ### Kirjasampo-asiasanat tuomatta
 
-Hakee satunnaisia teoksia, joille on lisätty linkki Kirjasampoon, mutta joille ei ole vielä kertaakaan tuotu Kirjasampo-asiasanoja. Valitse lukumäärä ja paina *Hae teoksia*. Teossivulla asiasanat tuodaan *Tuo Kirjasampo-asiasanat* -napilla, ks. [Asiasanat](Asiasanat#asiasanojen-lisääminen-teokselle).
+Hakee satunnaisia teoksia, joiden Kirjasampo-tiedoissa on tekemistä. Valitse ensin haku:
+
+* **Asiasanat tuomatta**: teokset, joille on lisätty linkki Kirjasampoon, mutta joille ei ole vielä kertaakaan tuotu Kirjasampo-asiasanoja.
+* **Ei Kirjasampo-linkkiä**: teokset, joilla ei ole linkkiä Kirjasampoon. Pois jätetään teokset, joilla on asiasana *puuttuu_kirjasammosta*; lisää se teokselle, jota ei löydy Kirjasammosta, niin teos ei tule enää tässä haussa vastaan. Asiasanan voi nimetä uudelleen, haku tunnistaa sen silti.
+
+Valitse lukumäärä ja paina *Hae teoksia*. Teossivulla asiasanat tuodaan *Tuo Kirjasampo-asiasanat* -napilla, ks. [Asiasanat](Asiasanat#asiasanojen-lisääminen-teokselle). Jos teokselta puuttuu Kirjasampo-linkki, sen voi lisätä samassa ikkunassa, ks. [Kirjasampo-asiasanojen tuonti](#kirjasampo-asiasanojen-tuonti).
+
+![Kirjasampo-asiasanat tuomatta -kortti, haku Ei Kirjasampo-linkkiä](images/yllapito/kirjasampo-ei-linkkia.png)
 
 Kun asiasanat on tuotu, teos ei enää näy tässä haussa, vaikka tuonti ei olisi lisännyt yhtään uutta asiasanaa. Jos kaikki teokset on käyty läpi, haku vastaa "Teoksia ei löytynyt".
 
