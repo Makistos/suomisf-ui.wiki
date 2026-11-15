@@ -128,7 +128,7 @@ Ennen lisäämistä kannattaa tarkistaa haulla, ettei teosta ole jo tietokannass
 
 ### Teoksen muokkaaminen
 
-Toimintopainikkeen *Muokkaa* avaa teoslomakkeen.
+Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Saman lomakkeen saa auki myös henkilösivun teoslistasta, ks. [Teosten muokkaaminen henkilösivulta](#teosten-muokkaaminen-henkilösivulta).
 
 ![Teoksen muokkauslomake](images/yllapito/teoksen-muokkaus.png)
 
@@ -285,6 +285,12 @@ Teoksille voi kerätä käytettyjen kirjojen hintoja antikvariaattien verkkokaup
 Henkilöitä ovat kaikki tekijät: kirjoittajat, kääntäjät, toimittajat, kansikuvien tekijät, kuvittajat jne. Henkilösivun toimintopainikkeessa ovat alhaalta ylöspäin *Uusi henkilö*, *Muokkaa*, *Poista*, *Palkinnot* ja *Kuva*.
 
 ![Henkilösivun yläosa: kuva ja salanimet](images/yllapito/henkilosivu.png)
+
+### Teosten muokkaaminen henkilösivulta
+
+Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
+
+![Teos henkilösivun teoslistassa, nimen perässä kynäpainike](images/yllapito/henkilon-teoksen-muokkaus.png)
 
 ### Henkilön lisääminen ja muokkaaminen
 
