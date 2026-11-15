@@ -175,9 +175,9 @@ Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kun
 
 ### Samankaltaiset teokset
 
-Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja, julkaisuvuosi ja kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
+Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja ja julkaisuvuosi. Linkki **Miksi samankaltainen?** avaa teoksen perustelut ja **Piilota perustelut** sulkee ne; oletuksena ne ovat piilossa. Perusteluissa on ensin kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
 
-Syiden alla oleva linkki **Miksi samankaltainen?** avaa teoksen pisteet: kolme riviä lukuja, joiden avulla tuloksia voi arvioida (ja ikkunan yläreunaan niiden selityksen). **Piilota pisteet** sulkee ne. Pisteet ovat oletuksena piilossa.
+Syiden alla on kolme riviä lukuja, joiden avulla tuloksia voi arvioida. Niiden selitys näkyy ikkunan yläreunassa, kun jonkin teoksen perustelut ovat auki:
 
 1. **Asiasanat**, **Kuvaus**, **Genre** ja **Vuosi**: kunkin tekijän painotettu osuus ja suluissa sen oma arvo (0–1). Osuudet laskevat yhteen, ja summa on rivin lopussa. Esimerkiksi *Vuosi 0,01 (0,52)* tarkoittaa, että vuodet ovat melko lähellä toisiaan, mutta vuosi vaikuttaa tulokseen vain vähän. Asiasanat ja kuvaus on skaalattu niin, että keskimääräinen teospari saa 0 ja samankaltaisimmat 1.
 2. Asiasanojen osuus jaettuna tyypeittäin (Aihe, Alagenre, Tyyli, Aika, Toimija, Paikka), samoin osuus ja suluissa tyypin oma arvo. Lopussa *ei yhteisiä* luettelee tyypit, joita on ainakin toisella teoksella mutta joissa teoksilla ei ole yhteisiä asiasanoja: ne eivät tuo osuutta, mutta laskevat asiasanojen arvoa. Siksi tyyppien omat arvot voivat olla pienempiä kuin ensimmäisen rivin asiasanojen arvo, joka on lisäksi skaalattu.
