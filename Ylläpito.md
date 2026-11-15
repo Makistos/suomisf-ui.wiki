@@ -175,7 +175,7 @@ Kokoomateoksen sivulla osat näkyvät otsikon *Sisältää teokset* alla, ja kun
 
 ### Samankaltaiset teokset
 
-Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja ja julkaisuvuosi. Linkki **Miksi samankaltainen?** avaa teoksen perustelut ja **Piilota perustelut** sulkee ne; oletuksena ne ovat piilossa. Perusteluissa on ensin kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
+Teossivun oikeassa sarakkeessa on painike **Samankaltaisia teoksia**, joka avaa listan teoksen kahdeksasta samankaltaisimmasta teoksesta. Kunkin kohdalla on kansikuva, nimeke, kirjoittaja ja julkaisuvuosi. Nimekkeen perässä oleva kysymysmerkki (*Miksi samankaltainen?*) avaa teoksen perustelut, ja samassa kohdassa oleva rasti sulkee ne; oletuksena ne ovat piilossa. Perusteluissa on ensin kaksi vahvinta syytä, esimerkiksi *Yhteinen alagenre: korkea fantasia · Samankaltainen kuvaus*. Jos teoksilla on vähintään kaksi yhteistä aihetta, ne näytetään aina (enintään neljä).
 
 Syiden alla on kolme riviä lukuja, joiden avulla tuloksia voi arvioida. Niiden selitys näkyy ikkunan yläreunassa, kun jonkin teoksen perustelut ovat auki:
 
