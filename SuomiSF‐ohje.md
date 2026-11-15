@@ -285,7 +285,7 @@ Henkilön sivun yläosassa ovat:
 
 Alaosan välilehdet näkyvät sen mukaan, mitä henkilöstä on tietokannassa:
 
-* **Teokset** ja **Tietokirjat:** kirjat, joissa henkilö on ollut mukana. Välilehden sisällä on oma välilehti kullekin roolille: *Kirjoittanut*, *Toimittanut*, *Kääntänyt*, *Kansi*, *Kuvitus* ja *Esiintyy*. Kunkin kirjan kohdalla ovat sen painokset, genret, asiasanat ja kansikuvat, ja *Näytä kaikki kuvat* näyttää kaikkien kirjojen kannet. *Kirjoittanut*-välilehdellä *Asiasanat*-painike näyttää kaikkien henkilön kirjojen asiasanat yhdessä.
+* **Teokset** ja **Tietokirjat:** kirjat, joissa henkilö on ollut mukana. Välilehden sisällä on oma välilehti kullekin roolille: *Kirjoittanut*, *Toimittanut*, *Kääntänyt*, *Kansi*, *Kuvitus* ja *Esiintyy*. Kunkin kirjan kohdalla ovat sen alaotsikko, painokset, genret, asiasanat ja kansikuvat, ja *Näytä kaikki kuvat* näyttää kaikkien kirjojen kannet. *Kirjoittanut*-välilehdellä *Asiasanat*-painike näyttää kaikkien henkilön kirjojen asiasanat yhdessä.
 * **Novellit ja artikkelit:** henkilön novellit ja muut lyhyet tekstit julkaisuineen.
 * **Sarjat:** kirjasarjat, joihin henkilön kirjoja kuuluu.
 * **Lehdet:** lehtien numerot, joissa henkilö on ollut mukana, esim. päätoimittajana tai kansikuvan tekijänä.
