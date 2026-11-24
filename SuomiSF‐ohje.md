@@ -130,7 +130,7 @@ Kirjan nimestä pääsee teossivulle. Sivun yläosassa ovat teoksen tiedot:
 * kirjoittaja, nimi ja alaotsikko
 * alkuperäinen nimi, julkaisuvuosi ja kieli
 * toimittaja, jos teos on toimitettu
-* kirjasarja ja teoksen numero siinä. Sarjan nimen vieressä olevilla nuolilla pääsee sarjan edelliseen ja seuraavaan kirjaan.
+* kirjasarja ja teoksen numero siinä. Sarjan nimen vieressä olevilla nuolilla pääsee sarjan edelliseen ja seuraavaan kirjaan sarjan omassa järjestyksessä (sama kuin sarjan sivulla: sarjan järjestys tai numerot, muuten alkuteosten ilmestymisvuodet).
 * kuvaus. Pitkästä kuvauksesta näytetään alku, ja *Näytä koko kuvaus* avaa sen kokonaan. Kuvauksen lähde näkyy sen alla.
 * *Muuta*-kohdassa muut tiedot
 * kokoomateoksella *Sisältää teokset*, ja teoksella, joka on julkaistu myös osana kokoomateosta, *Myös teoksessa*
@@ -278,7 +278,7 @@ Henkilön sivun yläosassa ovat:
 * nimi ja koko nimi, kansallisuus sekä syntymä- ja kuolinvuosi
 * salanimet ja muut nimen muodot (ks. [Salanimet](#salanimet))
 * esittely ja sen lähde
-* oikeassa reunassa henkilön roolit (esim. *Kirjailija, Novellisti*) sekä hänen teostensa genret ja asiasanat määrineen
+* oikeassa reunassa henkilön roolit (esim. *Kirjailija, Novellisti*) sekä hänen teostensa genret ja asiasanat määrineen. Roolit tulevat henkilön omista tekijyyksistä: kirja tai artikkeli, jossa henkilö vain esiintyy tai jonka aiheena hän on, ei anna roolia.
 * alareunassa linkit muille sivustoille
 
 ![Henkilön sivun yläosa](images/ohje/henkilosivu.png)
@@ -286,7 +286,7 @@ Henkilön sivun yläosassa ovat:
 Alaosan välilehdet näkyvät sen mukaan, mitä henkilöstä on tietokannassa:
 
 * **Teokset** ja **Tietokirjat:** kirjat, joissa henkilö on ollut mukana. Välilehden sisällä on oma välilehti kullekin roolille: *Kirjoittanut*, *Toimittanut*, *Kääntänyt*, *Kansi*, *Kuvitus* ja *Esiintyy*. Kunkin kirjan kohdalla ovat sen alaotsikko, painokset, genret, asiasanat ja kansikuvat, ja *Näytä kaikki kuvat* näyttää kaikkien kirjojen kannet. *Kirjoittanut*-välilehdellä *Asiasanat*-painike näyttää kaikkien henkilön kirjojen asiasanat yhdessä.
-* **Novellit ja artikkelit:** henkilön novellit ja muut lyhyet tekstit julkaisuineen.
+* **Novellit ja artikkelit:** henkilön novellit ja muut lyhyet tekstit julkaisuineen. Ne on ryhmitelty henkilön roolin mukaan; teksti, jonka henkilö on kirjoittanut ja jossa hän myös esiintyy, on *Kirjoittaja*-ryhmässä.
 * **Sarjat:** kirjasarjat, joihin henkilön kirjoja kuuluu.
 * **Lehdet:** lehtien numerot, joissa henkilö on ollut mukana, esim. päätoimittajana tai kansikuvan tekijänä.
 * **Palkinnot:** henkilölle itselleen sekä hänen kirjoittamilleen teoksille ja novelleille myönnetyt palkinnot.

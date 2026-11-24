@@ -286,6 +286,22 @@ Henkilöitä ovat kaikki tekijät: kirjoittajat, kääntäjät, toimittajat, kan
 
 ![Henkilösivun yläosa: kuva ja salanimet](images/yllapito/henkilosivu.png)
 
+### Uusi henkilösivu (kokeilu)
+
+Henkilösivusta on tekeillä uusi versio, jonka näkevät vain ylläpitäjät; muut käyttäjät näkevät nykyisen sivun. Henkilösivun vasemmassa alakulmassa on painike *Uusi henkilösivu*, ja pikanäppäin **Vaihto+U** vaihtaa sivua samoin (ei silloin, kun kirjoitat tekstikenttään). Valinta säilyy selaimessa, kunnes vaihdat takaisin painikkeella *Nykyinen henkilösivu* tai samalla pikanäppäimellä.
+
+Uudella sivulla on samat tiedot ja ylläpitotoiminnot (toimintopainike, kynäpainike teosten perässä) kuin nykyisellä, mutta eri ulkoasu: yläosassa nimi, tiedot ja *Tuotanto*-rivi (kirjat, painokset, novellit ja artikkelit sekä palkinnot), painokset vuosittain pylväinä, välilehdet määrineen ja välilehden sisällä rajaimet. Jos henkilö on julkaissut kirjoja salanimellä, rivi *Nimellä* rajaa listan yhden nimen kirjoihin. Omistamasi kirjan nimen edessä on tähti, muistilistalla olevan kirjanmerkki. Välilehti *Henkilöstä* kokoaa kirjat ja artikkelit, joissa henkilö esiintyy tai joiden aiheena hän on. Valinnat (välilehti, rooli, rajaimet, järjestys, näkymä) ovat osoitteessa, joten linkki avaa saman näkymän.
+
+![Uusi henkilösivu ja vasemmassa alakulmassa painike Nykyinen henkilösivu](images/yllapito/uusi-henkilosivu.png)
+
+### Uusi teossivu (kokeilu)
+
+Myös teossivusta on uusi versio vain ylläpitäjille. Teossivun vasemmassa alakulmassa on painike *Uusi teossivu*, ja sama pikanäppäin **Vaihto+U** vaihtaa sivua. Teossivun ja henkilösivun valinnat ovat erillään: voit katsoa uutta teossivua ja nykyistä henkilösivua yhtä aikaa. Myös painoslinkit (*/editions/…*) avautuvat valitulla sivulla.
+
+Uudella sivulla on samat tiedot ja ylläpitotoiminnot kuin nykyisellä. Yläosassa ovat kansi, nimi, alkuteos ja tiedot (tyyppi, genre, palkinnot, sarja edellisine ja seuraavine teoksineen), sivupalkissa lukumerkintä, linkit, Kirjasampo-asiasanojen tuonti ja muutoshistoria. *Painokset*-osassa painokset ovat hyllyssä selkäminä mittasuhteissaan (korkeus senttimetreistä ja paksuus sivumäärästä samassa mittakaavassa, 10 sivua on noin millimetri; kysymysmerkki kertoo, että mitta puuttuu ja on piirretty teoksen muiden painosten mukaan). Selkämyksen valinta näyttää painoksen kannen ylhäällä ja korostaa sen rivin taulukossa. Taulukossa on rivi laitosta tai samanlaisia painoksia kohden; nuolesta rivi avautuu painoksiksi, joilla kullakin on omat omistus- ja ylläpitopainikkeet (kapealla näytöllä ⋯-valikossa). Ryhmittely ja valittu painos ovat osoitteessa.
+
+![Uuden teossivun painokset hyllyssä ja taulukossa](images/yllapito/uusi-teossivu.png)
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
