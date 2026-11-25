@@ -306,6 +306,10 @@ Uudella sivulla on samat tiedot ja ylläpitotoiminnot kuin nykyisellä. Yläosas
 
 Myös etusivusta on uusi versio vain ylläpitäjille: painike *Uusi etusivu* vasemmassa alakulmassa tai **Vaihto+U** etusivulla. Valinta on erillään henkilö- ja teossivun valinnoista. Uudella etusivulla on haku (sama *Vain nimet* -asetus kuin valikon haussa), bibliografian laajuus yhtenä lauseena linkkeineen, *Bibliografiasta löytyy* -kortti, jossa pikkukansista valitaan näytettävä kirja ja *Arvo uudet* hakee uudet, viimeisimmät lisäykset hyllyssä nimineen ja tekijöineen sekä *Selaa*-hakemisto kaikkiin osiin.
 
+### Uusi novellisivu (kokeilu)
+
+Myös novellisivusta on uusi versio vain ylläpitäjille: painike *Uusi novellisivu* vasemmassa alakulmassa tai **Vaihto+U** novellisivulla. Valinta on erillään muiden sivujen valinnoista. Uudella sivulla on samat ylläpitotoiminnot (toimintopainike: *Muokkaa*, *Palkinnot*, *Poista*) kuin nykyisellä. Yläosassa ovat kirjoittaja, nimi, alkuteos ja tiedot (tyyppi, genre, suomentaja, palkinnot, asiasanat). *Julkaistu*-osa luettelee kirjat ja lehdet vanhimmasta alkaen, yksi rivi kirjaa kohden: painosten vuodet ovat linkkejä painoksiin, ja omistamasi painoksen vuoden edessä on tähti. *Suomennokset*-taulukko näyttää kaikki saman novellin suomennokset rinnakkain (suomentaja, ensimmäinen julkaisuvuosi ja julkaisut). Jos suomennoksilla on eri alkuteoksen vuosi, taulukon yläpuolella on ylläpitäjille huomautus tarkistettavaksi.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
