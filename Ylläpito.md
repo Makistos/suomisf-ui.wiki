@@ -309,6 +309,10 @@ Myös etusivusta on uusi versio vain ylläpitäjille: painike *Uusi etusivu* vas
 
 Myös novellisivusta on uusi versio vain ylläpitäjille: painike *Uusi novellisivu* vasemmassa alakulmassa tai **Vaihto+U** novellisivulla. Valinta on erillään muiden sivujen valinnoista. Uudella sivulla on samat ylläpitotoiminnot (toimintopainike: *Muokkaa*, *Palkinnot*, *Poista*) kuin nykyisellä. Yläosassa ovat kirjoittaja, nimi, alkuteos ja tiedot (tyyppi, genre, suomentaja, palkinnot, asiasanat). *Julkaistu*-osa luettelee kirjat ja lehdet vanhimmasta alkaen, yksi rivi kirjaa kohden: painosten vuodet ovat linkkejä painoksiin, ja omistamasi painoksen vuoden edessä on tähti. *Suomennokset*-taulukko näyttää kaikki saman novellin suomennokset rinnakkain (suomentaja, ensimmäinen julkaisuvuosi ja julkaisut). Jos suomennoksilla on eri alkuteoksen vuosi, taulukon yläpuolella on ylläpitäjille huomautus tarkistettavaksi.
 
+### Uusi kirjasivu (kokeilu)
+
+Myös kirjahakemistosta (*Kirjat*, `/bookindex`) on uusi versio vain ylläpitäjille: painike *Uusi kirjasivu* vasemmassa alakulmassa tai **Vaihto+U** sivulla. Valinta on erillään muiden sivujen valinnoista. Uusi sivu näyttää heti kaikki teokset tekijöittäin ryhmiteltyinä, 200 kerrallaan (50 tai 100 valittavissa). Rivillä on ensin tekijä ja nimi, sitten alkuteos, sarja, suomentaja, kustantaja ja kaikki painokset; omistamasi painoksen vuoden edessä on tähti, muistilistallasi olevan kirjanmerkki. Rajaukset ovat aina näkyvissä: tekijä, nimi, alkuperäinen nimi, alkuteoksen julkaisuvuodet, painovuodet (mikä tahansa painos), kansallisuus, tyypit, genret ja tekijän sukunimen alkukirjain. Tekstikentät haetaan Enterillä tai *Hae*-painikkeella; tyypit, genret, kansallisuus ja kirjaimet päivittävät tulokset heti. Tulokset voi järjestää, näyttää ilman tekijäryhmittelyä ja näyttää kansina. Kaikki valinnat ovat osoitteessa, joten linkki avaa saman haun. *Tilastot tästä hausta* ei vielä ole uudella sivulla, eikä tietokirjasivu (`/nonfiction`) ole vielä muuttunut.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
@@ -336,6 +340,16 @@ Uuden henkilön voi lisätä [Ylläpito-valikosta](#ylläpitovalikko) tai henkil
 | Wikidata QID | Henkilön Wikidata-tunniste, esim. *Q11851673*. Sitä käytetään kuvan hakemiseen (ks. [Kuva](#kuva)). |
 
 **Salanimet.** Salanimellä julkaistut teokset merkitään salanimelle, ei oikealle henkilölle. Salanimi lisätään ensin omaksi henkilökseen ja liitetään sitten oikean henkilön lomakkeella kohtaan *Aliakset*. Oikean henkilön sivulla salanimet näkyvät rivillä *Myös*, ja salanimen sivulla on vastaavasti *Oikea henkilö*.
+
+**Toinen oikea henkilö salanimelle.** Salanimeä, jolla on vain yksi oikea henkilö, ei saa auki omana sivunaan: sen osoite näyttää suoraan oikean henkilön sivun. Siksi voi näyttää siltä, ettei salanimeen voi lisätä muita käyttäjiä. Voi, mutta toinen oikea henkilö liitetään hänen omalta sivultaan:
+
+1. Avaa sen henkilön sivu, joka on myös käyttänyt salanimeä (lisää hänet ensin, jos häntä ei vielä ole tietokannassa), ja valitse toimintopainikkeesta *Muokkaa*.
+2. Lisää kohtaan *Aliakset* rivi **+**-painikkeella, kirjoita salanimestä vähintään kolme merkkiä ja valitse se listasta.
+3. Tallenna.
+
+Nyt salanimellä on kaksi oikeaa henkilöä, ja sen sivu aukeaa omana sivunaan: siinä näkyvät oikeat henkilöt ja kaikki salanimellä julkaistut teokset. Lisää muut käyttäjät samalla tavalla.
+
+4. Merkitse lopuksi jokaiseen salanimellä julkaistuun teokseen, kuka sen oikeasti kirjoitti: teoksen *Muokkaa*-lomakkeella kirjoittajarivin salanimen viereen tulee valikko *Oikea henkilö*, kun salanimellä on oikeita henkilöitä. Teos, jonka kirjoittajariviltä oikea henkilö puuttuu, lasketaan kaikille salanimen käyttäjille ja näkyy siksi jokaisen heidän sivullaan. Kun salanimellä oli vain yksi oikea henkilö, lomake täytti kentän itse vasta teosta tallennettaessa, joten vanhoista teoksista se voi puuttua.
 
 ### Kuva
 
