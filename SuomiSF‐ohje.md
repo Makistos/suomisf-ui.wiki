@@ -381,7 +381,7 @@ Sivustoa voi selata ja hakea ilman tunnusta. Tunnus tarvitaan omiin toimintoihin
 
 ### Rekisteröityminen
 
-Valitse päävalikon käyttäjävalikosta (henkilökuvake) **Rekisteröidy** tai kirjautumisikkunan linkki *Luo tunnus!*. Anna käyttäjätunnus ja salasana (8–128 merkkiä) kahteen kertaan ja paina *Luo tunnus*. Olet heti kirjautuneena.
+Valitse päävalikon käyttäjävalikosta (henkilökuvake) **Rekisteröidy** tai kirjautumissivun linkki *Luo tunnus* (sivu `/register`). Anna käyttäjätunnus ja salasana (8–128 merkkiä) kahteen kertaan ja paina *Luo tunnus*. Kenttien alla kerrotaan, mihin tietoa käytetään: käyttäjätunnus näkyy muille käyttäjille, sähköposti ei. Olet heti kirjautuneena, ja palaat sivulle, jolta tulit. Merkitsemäsi kokoelma, luetut ja muistilista näkyvät kaikille profiilissasi.
 
 Sähköpostiosoite ei ole pakollinen, mutta ilman sitä unohtunutta salasanaa ei voi vaihtaa itse. Osoitetta ei voi lisätä jälkikäteen. Samaa käyttäjätunnusta tai sähköpostiosoitetta ei voi käyttää kahteen tunnukseen.
 
@@ -389,17 +389,17 @@ Sähköpostiosoite ei ole pakollinen, mutta ilman sitä unohtunutta salasanaa ei
 
 ### Kirjautuminen
 
-Valitse käyttäjävalikosta **Kirjaudu**, anna käyttäjätunnus ja salasana ja paina *Kirjaudu*. Kirjautuneena käyttäjänimesi näkyy päävalikossa, ja sen takaa löytyvät *Käyttäjät*, *Omat tiedot* ja *Kirjaudu ulos*.
+Valitse käyttäjävalikosta **Kirjaudu**, anna käyttäjätunnus ja salasana ja paina *Kirjaudu*. Salasanan saa näkyviin kentän *Näytä*-painikkeesta. Kirjautumisen jälkeen palaat sivulle, jolta tulit; sivu kertoo, mille. Kirjautuneena käyttäjänimesi näkyy päävalikossa, ja sen takaa löytyvät *Käyttäjät*, *Omat tiedot* ja *Kirjaudu ulos*.
 
 ![Kirjautuminen](images/ohje/kirjautuminen.png)
 
 ### Unohtunut salasana
 
-1. Valitse kirjautumisikkunasta **Unohtuiko salasana?**.
+1. Valitse kirjautumissivulta **Unohtuiko salasana?**.
 2. Anna tunnukseesi liitetty sähköpostiosoite ja paina *Lähetä palautuslinkki*. Jos osoitteella on tunnus, siihen lähetetään linkki salasanan vaihtamiseen.
 3. Avaa linkki, kirjoita uusi salasana kahteen kertaan (8–128 merkkiä) ja paina *Vaihda salasana*. Kirjaudu sitten sisään uudella salasanalla.
 
-Linkki on voimassa vain rajoitetun ajan. Jos se on vanhentunut, pyydä uusi linkki. Jos tunnukseesi ei ole liitetty sähköpostiosoitetta, ota yhteyttä ylläpitoon (ks. [Virheiden ilmoittaminen](#virheiden-ilmoittaminen)).
+Linkki on voimassa tunnin. Jos se on vanhentunut, pyydä uusi linkki. Jos tunnukseesi ei ole liitetty sähköpostiosoitetta, ota yhteyttä ylläpitoon (ks. [Virheiden ilmoittaminen](#virheiden-ilmoittaminen)).
 
 ## Oma kirjahylly
 
