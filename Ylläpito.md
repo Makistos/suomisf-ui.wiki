@@ -379,6 +379,10 @@ Päävalikon uusi hakukenttä on käytössä kaikilla. Hakutulossivusta (`/searc
 
 Tietoja sivustosta -sivusta (`/faq`) on uusi versio vain ylläpitäjille: painike *Uusi tietosivu* tai **Vaihto+U**. Kysymykset ovat luettelona vastausten vieressä (puhelimella niiden yläpuolella), ja jokaisella vastauksella on oma osoitteensa, esim. `/faq#laitos`. Uudet kirjautumis-, rekisteröitymis- ja salasanasivut ovat käytössä kaikilla.
 
+### Uusi kirjaehdotussivu (kokeilu)
+
+Kirjaehdotuksista (`/suggestions`) on uusi versio vain ylläpitäjille: painike *Uusi ehdotussivu* tai **Vaihto+U**. Kaikki rajaukset ovat näkyvissä ehdotusten vieressä (puhelimella *Rajaukset*-painikkeen takana), ja ehdotukset päivittyvät heti. Sivu kertoo, montako teosta sopii valintoihin; valinnat näkyvät poistettavina siruina ja tallentuvat osoitteeseen, joten rajatun haun voi jakaa linkkinä. Kymmenen satunnaista ehdotusta näkyy heti, ja *Sekoita* hakee kymmenen muuta.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
