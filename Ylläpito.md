@@ -343,6 +343,10 @@ Palkintoluettelosta (`/awards`) ja palkintosivusta (`/awards/:id`) on uudet vers
 
 Palkintosivulla ovat voittajien määrä ja vuodet, kuvaus (pitkä avautuu painikkeesta *Näytä koko kuvaus*), linkit ja ulkomaisilla palkinnoilla huomautus siitä, että vain suomennetut teokset luetellaan. Luokkapalkista voi valita yhden luokan; voittajat ovat taulukossa vanhimmasta uusimpaan (*Vuosi*-otsikosta toisin päin), nimet etunimi ensin. Muokkaus ja voittajien tuonti ovat oikean alakulman valikossa kuten nykyisellä sivulla.
 
+### Uusi henkilöluettelo (kokeilu)
+
+Henkilöluettelosta (`/people`) on uusi versio vain ylläpitäjille: painike *Uusi henkilöluettelo* tai **Vaihto+U**. Rajaukset ovat taulukon yläpuolella: nimi (sanan alusta, Enter tai *Hae*), kansallisuus, syntymävuodet, rooli (Kirjoittajat, Kääntäjät, Toimittajat, Kansitaiteilijat, Kuvittajat) ja nimen alkukirjain. Taulukossa ovat nimi, elinvuodet, kansallisuus, määrät ja roolit; määräsarakkeet seuraavat roolia (esim. Kääntäjät: *Käännöksiä*, Kansitaiteilijat: *Kansia*). Jokainen sarake järjestää kumpaankin suuntaan, tyhjät arvot viimeisinä. Kaikki valinnat ovat osoitteessa. Nimetön henkilötietue näkyy vain ylläpitäjille merkinnällä ”nimetön henkilö (id …)”, jotta sen voi korjata. Määrät ovat henkilön omia tekijyyksiä; ”Esiintyy” ei ole rooli eikä määrä.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
