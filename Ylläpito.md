@@ -371,6 +371,10 @@ Uusimmista lisäyksistä (`/latest`) ja muutoksista (`/changes`) on uudet versio
 
 Tilastosivusta (`/stats`) on uusi versio vain ylläpitäjille: painike *Uusi tilastosivu* tai **Vaihto+U**. Sisältö on sama kuin nykyisellä sivulla (samat välilehdet ja kaaviot, avoin välilehti osoitteessa), uudessa ulkoasussa.
 
+### Uusi hakutulossivu (kokeilu)
+
+Päävalikon uusi hakukenttä on käytössä kaikilla. Hakutulossivusta (`/search`) on lisäksi uusi versio vain ylläpitäjille: painike *Uusi hakusivu* tai **Vaihto+U**. Sivulla on oma hakukenttä, *Parhaat osumat* (kunkin tyypin paras tulos kansikuvineen) ja välilehdet: *Kaikki* näyttää viisi parasta kustakin tyypistä, ja tyypin välilehdellä tulokset voi järjestää osuvuuden, nimen tai vuoden mukaan. Hakusana on korostettu, ja useassa tuloksessa toistuva kuvaus näytetään vain kerran. Jos tuloksia ei ole, sivu ehdottaa, mitä kokeilla.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).

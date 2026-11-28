@@ -58,7 +58,7 @@ Ylläpitäjille näkyy lisäksi Ylläpito-valikko, ks. [Ylläpito](Ylläpito).
 
 Päävalikon hakukenttä etsii kaikkialta sivustolta: teoksista, painoksista, novelleista ja artikkeleista, henkilöistä, lehdistä ja niiden numeroista, kustantajista, sarjoista, asiasanoista ja palkinnoista.
 
-Kun olet kirjoittanut vähintään kolme merkkiä ja pysähdyt hetkeksi, kentän alle aukeaa ehdotuslista. Kuvake kertoo, millainen tulos on (kirja, novelli, henkilö jne.), ja teosten ja novellien perässä näkyy tekijä. Ehdotusta napsauttamalla pääset suoraan sen sivulle. **Enter** avaa hakutulossivun, jolla ovat kaikki tulokset.
+Kun olet kirjoittanut vähintään kolme merkkiä ja pysähdyt hetkeksi, kentän alle aukeaa ehdotuslista. Ehdotukset on ryhmitelty tyypin mukaan (Teokset, Novellit ja artikkelit, Henkilöt jne.), kustakin enintään kolme parasta. Jokainen ehdotus on yhdellä rivillä: hakusanaa vastaava kohta on alleviivattu, ja perässä näkyvät tekijä (antologioista toimittaja), tyyppi ja vuosi, henkilöistä elinvuodet. Ehdotusta napsauttamalla pääset suoraan sen sivulle. Listan viimeinen rivi **Näytä kaikki … tulosta**, samoin kuin **Enter**, avaa hakutulossivun, jolla ovat kaikki tulokset.
 
 ![Hakuehdotukset haulla "lem"](images/ohje/haku-ehdotukset.png)
 
