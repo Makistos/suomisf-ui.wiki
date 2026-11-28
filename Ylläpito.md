@@ -337,6 +337,12 @@ Lehtiluettelosta (`/magazines`), lehden sivusta (`/magazines/:id`) ja numerosivu
 
 Lehden sivulla ovat julkaisija (linkkinä), numeroiden määrä ja vuodet, ISSN sekä päätoimittaja viimeisimmästä numerosta, jossa päätoimittaja on merkitty. Numerot näytetään vuosittain pelkkinä numeroina (*Lista*) tai kansikuvina (*Kannet*). Numerosivulla ovat kansikuva, lehti, päätoimittaja, kansikuvan tekijä, sivumäärä ja koko, edellinen ja seuraava numero nimeltä sekä sisältö tyypeittäin taulukkoina (nimi, kirjoittaja, suomentaja). Ylläpitäjän valikot ja kansikuvan lisäys ja poisto toimivat kuten nykyisillä sivuilla.
 
+### Uudet palkintosivut (kokeilu)
+
+Palkintoluettelosta (`/awards`) ja palkintosivusta (`/awards/:id`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi palkintoluettelo* ja *Uusi palkintosivu* tai **Vaihto+U**. Luettelossa kotimaiset ja ulkomaiset palkinnot ovat omina taulukkoinaan: nimi ja kuvauksen alku, vuodet, voittajien ja luokkien määrä; jokainen sarake järjestää. Palkintoja voi hakea nimellä ja rajata kotimaisiin tai ulkomaisiin. *Lisää palkinto* on luettelon yläosassa.
+
+Palkintosivulla ovat voittajien määrä ja vuodet, kuvaus (pitkä avautuu painikkeesta *Näytä koko kuvaus*), linkit ja ulkomaisilla palkinnoilla huomautus siitä, että vain suomennetut teokset luetellaan. Luokkapalkista voi valita yhden luokan; voittajat ovat taulukossa vanhimmasta uusimpaan (*Vuosi*-otsikosta toisin päin), nimet etunimi ensin. Muokkaus ja voittajien tuonti ovat oikean alakulman valikossa kuten nykyisellä sivulla.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
