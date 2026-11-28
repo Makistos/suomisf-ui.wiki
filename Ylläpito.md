@@ -331,6 +331,12 @@ Asiasanaluettelosta (`/tags`) ja asiasanan sivusta (`/tags/:id`) on uudet versio
 
 Asiasanan sivulla ovat nimi, ryhmä, teosten, novellien ja artikkelien määrät ja kuvaus; pitkä kuvaus avautuu kokonaan painikkeesta *Näytä koko kuvaus*. Samankaltaiset asiasanat ovat sivun reunassa. Välilehdet ovat Teokset, Novellit ja Artikkelit. Teokset näytetään samana listana kuin uudella kirjasivulla (järjestys, ryhmittely tekijöittäin, sivutus, *Tilastot tästä hausta*). Valinta *Myös samankaltaisten asiasanojen teokset* lisää listaan samankaltaisten asiasanojen teokset, ja teoksessa, jossa on vain samankaltainen asiasana, lukee mikä (”Samankaltainen asiasana: solarpunk”). Muokkaus, yhdistäminen ja poisto ovat oikean alakulman valikossa kuten nykyisellä sivulla.
 
+### Uudet lehtisivut (kokeilu)
+
+Lehtiluettelosta (`/magazines`), lehden sivusta (`/magazines/:id`) ja numerosivusta (`/issues/:id`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi lehtiluettelo*, *Uusi lehden sivu* ja *Uusi numerosivu* tai **Vaihto+U**; jokaisen valinta on erillään. Luettelossa ovat lehden nimi, tyyppi, vuodet ja numeroiden määrä taulukkona; jokaisen sarakkeen otsikko järjestää. Lehtiä voi hakea nimellä ja rajata tyypin ja *Vain luetteloidut* -valinnan mukaan. Lehti, jonka numeroita ei ole luetteloitu, sanoo sen.
+
+Lehden sivulla ovat julkaisija (linkkinä), numeroiden määrä ja vuodet, ISSN sekä päätoimittaja viimeisimmästä numerosta, jossa päätoimittaja on merkitty. Numerot näytetään vuosittain pelkkinä numeroina (*Lista*) tai kansikuvina (*Kannet*). Numerosivulla ovat kansikuva, lehti, päätoimittaja, kansikuvan tekijä, sivumäärä ja koko, edellinen ja seuraava numero nimeltä sekä sisältö tyypeittäin taulukkoina (nimi, kirjoittaja, suomentaja). Ylläpitäjän valikot ja kansikuvan lisäys ja poisto toimivat kuten nykyisillä sivuilla.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
