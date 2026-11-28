@@ -367,6 +367,10 @@ Käyttäjän sivusta (`/users/:id`), käyttäjäluettelosta (`/users`) ja ylläp
 
 Uusimmista lisäyksistä (`/latest`) ja muutoksista (`/changes`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi uusimpien sivu* ja *Uusi muutossivu* tai **Vaihto+U**. Sivut linkittävät toisiinsa yläreunassa. Uusimmissa lisäyksissä ovat välilehdet Teokset, Painokset, Novellit, Henkilöt ja Kannet, uusin ensin; *Näytä seuraavat 20* lisää listaan. Muutossivulla on palkki jokaiselle 30 päivästä (palkista pääsee sen päivän muutoksiin), rajaukset nimellä, tyypillä ja toiminnolla sekä ylläpitäjille käyttäjällä. Muutokset näytetään päivittäin: kohde, muutetut kentät, käyttäjä (vain ylläpitäjille) ja toiminto; *Historia* avaa teoksen muutoshistorian. *Vanhemmat muutokset* hakee aiemmat päivät. Muut kuin ylläpitäjät eivät näe uudessa syötteessä käyttäjien nimiä eivätkä vanhoja arvoja.
 
+### Uusi tilastosivu (kokeilu)
+
+Tilastosivusta (`/stats`) on uusi versio vain ylläpitäjille: painike *Uusi tilastosivu* tai **Vaihto+U**. Sisältö on sama kuin nykyisellä sivulla (samat välilehdet ja kaaviot, avoin välilehti osoitteessa), uudessa ulkoasussa.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
