@@ -325,6 +325,12 @@ Myös kirjahakemistosta (*Kirjat*, `/bookindex`) on uusi versio vain ylläpitäj
 
 Tietokirjasivusta (`/nonfiction`) on uusi versio vain ylläpitäjille: painike *Uusi tietokirjasivu* tai **Vaihto+U** sivulla, valinta erillään kirjasivun valinnasta. Se on sama sivu kuin uusi kirjasivu, mutta näyttää vain tietokirjat eikä siinä ole tyyppirajausta. Muut rajaukset, järjestys, ryhmittely, sivutus ja *Tilastot tästä hausta* toimivat samoin.
 
+### Uusi asiasanasivu ja asiasanan sivu (kokeilu)
+
+Asiasanaluettelosta (`/tags`) ja asiasanan sivusta (`/tags/:id`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi asiasanasivu* ja *Uusi asiasanan sivu* tai **Vaihto+U**; valinnat ovat erillään toisistaan. Luettelossa on välilehti kullekin ryhmälle (Alalajit, Tyylit, Aiheet, Hahmot ja olennot, Paikat, Aika, Listat ja sovitukset) määrineen; se avautuu Alalajeista. Isot ryhmät (Aiheet, Hahmot ja olennot, Paikat) näytetään kirjain kerrallaan, A:sta alkaen; *Kaikki* näyttää koko ryhmän ja *0–9* nimet, jotka alkavat numerolla. Haku nimellä (Enter) etsii koko ryhmästä ja päivittää välilehtien määrät. Järjestys on nimen mukaan tai *Yleisimmät ensin*; määrä on teokset, novellit ja artikkelit yhteensä, kuten nykyisessä luettelossa. Ylläpitäjä näkee myös käyttämättömät asiasanat harmaina, määränä 0, siivousta varten. Kaikki valinnat ovat osoitteessa.
+
+Asiasanan sivulla ovat nimi, ryhmä, teosten, novellien ja artikkelien määrät ja kuvaus; pitkä kuvaus avautuu kokonaan painikkeesta *Näytä koko kuvaus*. Samankaltaiset asiasanat ovat sivun reunassa. Välilehdet ovat Teokset, Novellit ja Artikkelit. Teokset näytetään samana listana kuin uudella kirjasivulla (järjestys, ryhmittely tekijöittäin, sivutus, *Tilastot tästä hausta*). Valinta *Myös samankaltaisten asiasanojen teokset* lisää listaan samankaltaisten asiasanojen teokset, ja teoksessa, jossa on vain samankaltainen asiasana, lukee mikä (”Samankaltainen asiasana: solarpunk”). Muokkaus, yhdistäminen ja poisto ovat oikean alakulman valikossa kuten nykyisellä sivulla.
+
 ### Teosten muokkaaminen henkilösivulta
 
 Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokset*, *Tietokirjat* ja *Muu tuotanto*) on jokaisen teoksen nimen perässä kynäpainike *Muokkaa teosta*. Se avaa teoslomakkeen ikkunaan henkilösivun päälle, joten esimerkiksi kirjailijan kaikkien teosten tietoja voi täydentää peräkkäin siirtymättä teossivuille. Tallennuksen jälkeen ikkuna sulkeutuu ja lista päivittyy. Lomake on sama kuin teossivulla, ks. [Teoksen muokkaaminen](#teoksen-muokkaaminen).
