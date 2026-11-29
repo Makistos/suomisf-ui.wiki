@@ -406,7 +406,7 @@ Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokse
 
 Uuden henkilön voi lisätä [Ylläpito-valikosta](#ylläpitovalikko) tai henkilösivun toimintopainikkeen *Uusi henkilö* -toiminnolla. Henkilö syntyy myös automaattisesti, kun teoksen, painoksen tai novellin lomakkeelle kirjoitetaan tekijä, jota ei löydy tietokannasta. Tällöin henkilöllä on pelkkä nimi, ja muut tiedot täydennetään henkilösivulta *Muokkaa*-toiminnolla.
 
-Lomake on jaettu osiin *Nimet*, *Elämä*, *Esittely* ja *Linkit*, ja ikkunan otsikossa näkyy henkilön nimi.
+Lomake on jaettu osiin *Nimet*, *Elämä*, *Linkit* ja *Esittely*, ja ikkunan otsikossa näkyy henkilön nimi.
 
 ![Henkilön muokkauslomake](images/yllapito/henkilon-muokkaus.png)
 
