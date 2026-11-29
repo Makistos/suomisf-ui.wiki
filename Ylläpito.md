@@ -23,6 +23,14 @@ Kun olet kirjautunut ylläpitäjänä, sivustolla näkyy tavalliseen käyttäjä
 
 Poistot kysyvät lähes aina vahvistuksen, mutta niitä **ei voi perua**. Poistettua tietoa ei saa takaisin sivuston kautta.
 
+### Muokkausikkunat
+
+Kaikki lisäys- ja muokkauslomakkeet (teos, painos, henkilö, novelli, palkinnot, kirjasarja, kustantajan sarja, kustantaja, lehti, numero, asiasana) toimivat samoin:
+
+* **Tallentamattomat muutokset eivät katoa huomaamatta.** Jos suljet ikkunan Esc-näppäimellä tai ruksista, kun lomakkeessa on tallentamattomia muutoksia, sivu kysyy *Hylätäänkö muutokset?* ja kertoo, mitä kenttiä muutit. *Jatka muokkausta* palaa lomakkeeseen, *Hylkää muutokset* sulkee ikkunan. Myös sivun uudelleenlataus tai välilehden sulkeminen kysyy ensin. (Selaimen Takaisin-painike ei vielä kysy.)
+* **Epäonnistunut tallennus ei sulje ikkunaa.** Syy näkyy ikkunan yläreunassa, ja kirjoittamasi tiedot ovat tallessa; korjaa ja tallenna uudelleen.
+* **Tallenna-painike on pois käytöstä tallennuksen ajan** (*Tallennetaan…*), joten yksi painallus tallentaa kerran.
+
 ## Ylläpitovalikko
 
 Ylläpito-valikko (ruuvitaltta- ja jakoavainkuvake) näkyy päävalikossa vain ylläpitäjille. Siinä on pikakomennot, joita tarvitsee usein riippumatta siitä, millä sivulla on.
@@ -473,7 +481,7 @@ Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
 | Genret, Asiasanat | Kuten teoksilla. |
 | Tekijät | Kirjoittaja, kääntäjä tai esiintyy (kun henkilö esiintyy tekstissä). Kääntäjä merkitään novellille, koska käännös kulkee novellin mukana kirjasta toiseen. |
 
-Lomakkeen *Poista*-painike poistaa novellin samoin kuin toimintopainikkeen *Poista*.
+Novelli poistetaan novellisivun toimintopainikkeen *Poista*-toiminnolla; lomakkeessa ei ole poistopainiketta.
 
 **Poistaminen.** Novellin poisto poistaa sen myös kaikista kirjoista ja lehtien numeroista, joihin se kuuluu. Palkittua novellia ei voi poistaa ennen kuin palkinnot on poistettu. Poisto kysyy vahvistuksen, eikä sitä voi perua. Jos haluat vain irrottaa novellin yhdestä kirjasta, tee se kirjan *Muokkaa novelleja* -toiminnolla.
 
