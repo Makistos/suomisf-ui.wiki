@@ -25,7 +25,7 @@ Poistot kysyvät lähes aina vahvistuksen, mutta niitä **ei voi perua**. Poiste
 
 ### Muokkausikkunat
 
-Kaikki lisäys- ja muokkauslomakkeet (teos, painos, henkilö, novelli, palkinnot, kirjasarja, kustantajan sarja, kustantaja, lehti, numero, asiasana) toimivat samoin:
+Kaikki lisäys- ja muokkauslomakkeet (teos, painos, henkilö, novelli, palkinnot, kirjasarja, kustantajan sarja, kustantaja, lehti, numero, asiasana) sekä novellien ja kokoomateoksen osien valinta ja painoksen hinnat toimivat samoin:
 
 * **Tallentamattomat muutokset eivät katoa huomaamatta.** Jos suljet ikkunan Esc-näppäimellä tai ruksista, kun lomakkeessa on tallentamattomia muutoksia, sivu kysyy *Hylätäänkö muutokset?* ja kertoo, mitä kenttiä muutit. *Jatka muokkausta* palaa lomakkeeseen, *Hylkää muutokset* sulkee ikkunan. Myös sivun uudelleenlataus tai välilehden sulkeminen kysyy ensin. (Selaimen Takaisin-painike ei vielä kysy.)
 * **Epäonnistunut tallennus ei sulje ikkunaa.** Syy näkyy ikkunan yläreunassa, ja kirjoittamasi tiedot ovat tallessa; korjaa ja tallenna uudelleen.
