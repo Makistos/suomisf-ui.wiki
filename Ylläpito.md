@@ -138,7 +138,7 @@ Ennen lisäämistä kannattaa tarkistaa haulla, ettei teosta ole jo tietokannass
 
 ### Teoksen muokkaaminen
 
-Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Saman lomakkeen saa auki myös henkilösivun teoslistasta, ks. [Teosten muokkaaminen henkilösivulta](#teosten-muokkaaminen-henkilösivulta).
+Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Ikkunan otsikossa näkyy teoksen nimi, ja lomake on jaettu osiin: *Perustiedot*, *Kirjasarja*, *Tekijät*, *Luokittelu*, *Kuvaus* ja *Linkit*. Saman lomakkeen saa auki myös henkilösivun teoslistasta, ks. [Teosten muokkaaminen henkilösivulta](#teosten-muokkaaminen-henkilösivulta).
 
 ![Teoksen muokkauslomake](images/yllapito/teoksen-muokkaus.png)
 
@@ -150,11 +150,11 @@ Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Saman lomakkeen saa auki myös 
 | Julkaisuvuosi | Teoksen ensimmäinen julkaisuvuosi millä tahansa kielellä. |
 | Kieli | Alkuteoksen kieli. |
 | Kirjasarja | Sarja, johon teos kuuluu (esim. *Jules Vernen romaanit*). Kirjasarja kuvaa teosten yhteyttä, kustantajan sarja on painoksen tieto. |
-| Kirjasarjan numero | Teoksen numero sarjassa sellaisena kuin se näytetään, esim. *8* tai *1A*. |
-| Kirjasarjan järjestys | Numero, jonka mukaan sarjan teokset järjestetään. Tarvitaan, jos numero ei itsessään järjesty oikein. |
-| Tyyppi | Romaani, kokoelma, antologia jne. |
+| Kirjasarjan numero (*Numero*) | Teoksen numero sarjassa sellaisena kuin se näytetään, esim. *8* tai *1A*. |
+| Kirjasarjan järjestys (*Järjestys*) | Numero, jonka mukaan sarjan teokset järjestetään. Tarvitaan vain, jos lukujärjestys poikkeaa numerosta; muuten tyhjä. Teoksella, joka ei kuulu sarjaan, kenttä on tyhjä, ja tallennus tyhjentää vanhan arvon 0. |
+| Tyyppi | Valinta: romaani, kokoelma, sarjakuva, tietokirja, vihko tai kokoomateos. |
 | Tekijät | Teoksen tekijät rooleineen: kirjoittaja, toimittaja tai esiintyy (kun henkilö esiintyy teoksessa, esim. elämäkerrat). *Lisätieto*-kenttään voi kirjoittaa lisätietoa. Rivi lisätään *Lisää tekijä* -painikkeella ja poistetaan rivin roskakorista. |
-| Genret | Yksi tai useampi järjestelmän genreistä. |
+| Genret | Yksi tai useampi järjestelmän genreistä; kaikki genret näkyvät valintoina, ja valinta tehdään napsauttamalla. |
 | Asiasanat | Asiasanat valitaan kirjoittamalla ja valitsemalla ehdotuksista. Uuden asiasanan saa kirjoittamalla sen nimen ja valitsemalla ehdotuksista *Lisää uusi: …*. Katso asiasanojen periaatteet sivulta [Asiasanat](Asiasanat). |
 | Linkit | Linkit teosta käsitteleville sivuille, esim. Kirjasampoon tai Wikipediaan: *Osoite* ja *Sivusto*. Sivusto on linkin lähde, ja se näytetään linkin nimenä (ks. [Teosten linkkien lähteet](#teosten-linkkien-lähteet)). Rivi lisätään *Lisää linkki* -painikkeella ja poistetaan rivin roskakorista. |
 | Kuvaus | Teoksen kuvaus muotoiltuna tekstinä. |
@@ -221,7 +221,7 @@ Jos uusi painos on lähes samanlainen kuin jokin olemassa oleva, kopiointi on yl
 
 #### Painoksen muokkaaminen ja kopioiminen
 
-Kynäkuvake avaa painoslomakkeen.
+Kynäkuvake avaa painoslomakkeen. Ikkunan otsikossa näkyy, mitä painosta muokataan (esim. *Muokkaa painosta: Vihreä matka, 1. painos 1979*), ja lomake on jaettu osiin: *Painos*, *Kustantaja ja sarja*, *Tekijät*, *Kirja esineenä* sekä *Lähde ja tila*.
 
 ![Painoksen muokkauslomake](images/yllapito/painoksen-muokkaus.png)
 
@@ -235,12 +235,12 @@ Kynäkuvake avaa painoslomakkeen.
 | Kustantajan sarja, Numero | Kustantajan sarja (esim. *Kariston nuorisonkirjoja*) ja numero siinä. |
 | ISBN | Painoksen ISBN. |
 | Tekijät | Painoksen tekijät: kääntäjä, kansikuvan tekijä, kuvittaja tai päätoimittaja. |
-| Sivuja, Korkeus cm | Sivumäärä ja kirjan korkeus senttimetreinä. |
-| Sidonta | Esim. nidottu tai sidottu. |
-| Kansipaperi, Ylivetokannet | Kolmitilainen valinta: tyhjä = ei tietoa, ruksi = on, risti = ei ole. |
+| Sivuja, Korkeus | Sivumäärä ja kirjan korkeus senttimetreinä. |
+| Sidonta | Valinta: *Ei tietoa/muu*, *Nidottu* tai *Sidottu*. |
+| Kansipaperi, Ylivetokannet | Valinta: *On*, *Ei* tai *Ei tiedossa*. |
 | Muuta | Muut tiedot. |
-| Lähde | Tiedon lähde. Vanhoissa painoksissa tähän on tallennettu alkuperäisen bibliografian rivi. |
-| Tarkastettu | Merkitään, kun painoksen tiedot on tarkistettu kirjasta. Tarkastettu painos näytetään ylläpitäjälle merkinnällä *Tarkastettu*. |
+| Lähde | Tiedon lähde. Vanhoissa painoksissa tähän on tallennettu alkuperäisen bibliografian rivi. Lähde näytetään sellaisena kuin se näkyy (nimi lihavoituna); *Muokkaa lähdettä* avaa tekstin, jossa muotoilu on HTML-merkintöinä, esim. `<b>nimi</b>`. |
+| Tarkastettu kirjasta | Merkitään, kun painoksen tiedot on tarkistettu kirjasta. Tarkastettu painos näytetään ylläpitäjälle merkinnällä *Tarkastettu*. |
 
 **Kopioi painos** (kaksi paperia -kuvake) luo painoksesta tarkan kopion heti, ilman lomaketta. Kopioon tulevat kaikki painoksen tiedot, tekijät, novellit, kansikuvat, linkit ja hinnat. Muokkaa sen jälkeen jompaakumpaa painosta ja muuta ainakin painoksen numero ja vuosi.
 
