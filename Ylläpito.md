@@ -316,7 +316,7 @@ Uudella sivulla on samat tiedot ja ylläpitotoiminnot kuin nykyisellä. Yläosas
 
 ### Uusi etusivu (kokeilu)
 
-Myös etusivusta on uusi versio vain ylläpitäjille: painike *Uusi etusivu* vasemmassa alakulmassa tai **Vaihto+U** etusivulla. Valinta on erillään henkilö- ja teossivun valinnoista. Uudella etusivulla on haku (sama *Vain nimet* -asetus kuin valikon haussa), bibliografian laajuus yhtenä lauseena linkkeineen, *Bibliografiasta löytyy* -kortti, jossa pikkukansista valitaan näytettävä kirja ja *Arvo uudet* hakee uudet, viimeisimmät lisäykset hyllyssä nimineen ja tekijöineen sekä *Selaa*-hakemisto kaikkiin osiin.
+Myös etusivusta on uusi versio vain ylläpitäjille: painike *Uusi etusivu* vasemmassa alakulmassa tai **Vaihto+U** etusivulla. Valinta on erillään henkilö- ja teossivun valinnoista. Uudella etusivulla on haku (sama *Vain nimet* -asetus kuin valikon haussa), bibliografian laajuus yhtenä lauseena linkkeineen, *Bibliografiasta löytyy* -kortti, jossa pikkukansista valitaan näytettävä kirja ja *Arvo uudet* hakee uudet, viimeisimmät lisäykset hyllyssä nimineen ja tekijöineen sekä *Selaa*-hakemisto kaikkiin osiin. Hyllyn kannen päälle jäävä hiiri avaa saman teoskortin kuin Kirjaehdotuksissa; kortti kertoo, mikä painos lisättiin.
 
 ### Uusi novellisivu (kokeilu)
 
@@ -394,7 +394,7 @@ Tietoja sivustosta -sivusta (`/faq`) on uusi versio vain ylläpitäjille: painik
 
 ### Uusi kirjaehdotussivu (kokeilu)
 
-Kirjaehdotuksista (`/suggestions`) on uusi versio vain ylläpitäjille: painike *Uusi ehdotussivu* tai **Vaihto+U**. Kaikki rajaukset ovat näkyvissä ehdotusten vieressä (puhelimella *Rajaukset*-painikkeen takana), ja ehdotukset päivittyvät heti. Sivu kertoo, montako teosta sopii valintoihin; valinnat näkyvät poistettavina siruina ja tallentuvat osoitteeseen, joten rajatun haun voi jakaa linkkinä. Kymmenen satunnaista ehdotusta näkyy heti, ja *Sekoita* hakee kymmenen muuta.
+Kirjaehdotuksista (`/suggestions`) on uusi versio vain ylläpitäjille: painike *Uusi ehdotussivu* tai **Vaihto+U**. Kaikki rajaukset ovat näkyvissä ehdotusten vieressä (puhelimella *Rajaukset*-painikkeen takana), ja ehdotukset päivittyvät heti. Sivu kertoo, montako teosta sopii valintoihin; valinnat näkyvät poistettavina siruina ja tallentuvat osoitteeseen, joten rajatun haun voi jakaa linkkinä. Kymmenen satunnaista ehdotusta näkyy heti, ja *Sekoita* hakee kymmenen muuta. Kun hiiri on hetken kannen päällä (tai nimi on valittuna näppäimistöllä), kannen viereen aukeaa kortti, jossa ovat teoksen tekijä, alkuteos, genre, sarja, palkinnot, kuvauksen alku, painokset ja *Avaa teossivu*; kosketusnäytöllä kortti aukeaa ensimmäisestä napautuksesta. Nimi vie suoraan teossivulle.
 
 ### Teosten muokkaaminen henkilösivulta
 
