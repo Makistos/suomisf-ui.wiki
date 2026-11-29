@@ -27,9 +27,12 @@ Poistot kysyvät lähes aina vahvistuksen, mutta niitä **ei voi perua**. Poiste
 
 Kaikki lisäys- ja muokkauslomakkeet (teos, painos, henkilö, novelli, palkinnot, kirjasarja, kustantajan sarja, kustantaja, lehti, numero, asiasana) sekä novellien ja kokoomateoksen osien valinta ja painoksen hinnat toimivat samoin:
 
-* **Tallentamattomat muutokset eivät katoa huomaamatta.** Jos suljet ikkunan Esc-näppäimellä tai ruksista, kun lomakkeessa on tallentamattomia muutoksia, sivu kysyy *Hylätäänkö muutokset?* ja kertoo, mitä kenttiä muutit. *Jatka muokkausta* palaa lomakkeeseen, *Hylkää muutokset* sulkee ikkunan. Myös sivun uudelleenlataus tai välilehden sulkeminen kysyy ensin. (Selaimen Takaisin-painike ei vielä kysy.)
+* **Tallentamattomat muutokset eivät katoa huomaamatta.** Jos suljet ikkunan Esc-näppäimellä, ruksista tai *Peruuta*-painikkeesta, kun lomakkeessa on tallentamattomia muutoksia, sivu kysyy *Hylätäänkö muutokset?* ja kertoo, mitä kenttiä muutit. *Jatka muokkausta* palaa lomakkeeseen, *Hylkää muutokset* sulkee ikkunan. Myös sivun uudelleenlataus tai välilehden sulkeminen kysyy ensin. (Selaimen Takaisin-painike ei vielä kysy.)
+* **Peruuta ja Tallenna ovat aina näkyvissä** ikkunan alareunassa, vaikka lomake olisi pitkä. Leveällä näytöllä alareunassa lukee myös, mitä on muutettu tallentamatta (esim. *2 muutosta tallentamatta: Alaotsikko, Muuta*), ja muutetun kentän vasemmassa reunassa on sininen viiva. Uutta tietoa lisättäessä painike kertoo, mitä se tekee: *Lisää teos*, *Lisää painos*, *Lisää henkilö* jne. Painoksen hinnoilla on omat painikkeensa rivien alla.
+* **Onnistunut tallennus sulkee ikkunan** ja kertoo sen ruudun kulmassa: *Tallennettu*, uudesta tiedosta esim. *Teos lisätty*.
 * **Epäonnistunut tallennus ei sulje ikkunaa.** Syy näkyy ikkunan yläreunassa, ja kirjoittamasi tiedot ovat tallessa; korjaa ja tallenna uudelleen.
-* **Tallenna-painike on pois käytöstä tallennuksen ajan** (*Tallennetaan…*), joten yksi painallus tallentaa kerran.
+* **Painikkeet ovat pois käytöstä tallennuksen ajan** (*Tallennetaan…*), joten yksi painallus tallentaa kerran.
+* **Ikkunan otsikko kertoo, mitä muokataan:** ylempänä toiminto (*Muokkaa teosta*, *Novellit*), alla tiedon nimi. Ikkuna on leveällä näytöllä 760 pikseliä leveä ja puhelimessa koko näytön kokoinen.
 * **Kenttien nimet ovat kenttien yläpuolella** aina samassa paikassa, olipa kenttä tyhjä tai täytetty. Pakolliset kentät on merkitty tähdellä (*). Tekijä-, linkki- ja aliasriveillä on sarakkeiden nimet; rivi lisätään *Lisää tekijä* (*Lisää linkki*, *Lisää alias*) -painikkeella ja poistetaan rivin roskakorista.
 * **Kuvauksen muokkaimessa** ovat lihavointi, kursiivi, linkki, luettelot ja *Poista muotoilu*, joka poistaa myös toisesta lähteestä liitetyt värit ja fontit.
 
@@ -132,7 +135,7 @@ Uuden teoksen voi lisätä joko [Ylläpito-valikosta](#ylläpitovalikko) tai min
 
 Pakollisia tietoja ovat **nimeke**, **julkaisuvuosi** ja **tyyppi** (romaani, kokoelma jne.). Julkaisuvuosi on teoksen ensimmäisen julkaisun vuosi, eli käännöksen kohdalla alkuteoksen ilmestymisvuosi.
 
-Kun teos tallennetaan, sille luodaan automaattisesti **ensimmäinen painos**, jolle kopioidaan teoksen nimeke, alaotsikko ja julkaisuvuosi. Siirry tallennuksen jälkeen teossivulle ja täydennä painoksen tiedot, kuten kustantaja ja kääntäjä (ks. [Painoksen muokkaaminen ja kopioiminen](#painoksen-muokkaaminen-ja-kopioiminen)). Huomaa, että käännöksen painosvuosi on yleensä eri kuin teoksen julkaisuvuosi.
+Kun teos tallennetaan (*Lisää teos*), sille luodaan automaattisesti **ensimmäinen painos**, jolle kopioidaan teoksen nimeke, alaotsikko ja julkaisuvuosi. Siirry tallennuksen jälkeen teossivulle ja täydennä painoksen tiedot, kuten kustantaja ja kääntäjä (ks. [Painoksen muokkaaminen ja kopioiminen](#painoksen-muokkaaminen-ja-kopioiminen)). Huomaa, että käännöksen painosvuosi on yleensä eri kuin teoksen julkaisuvuosi.
 
 Ennen lisäämistä kannattaa tarkistaa haulla, ettei teosta ole jo tietokannassa.
 
@@ -171,7 +174,7 @@ Toimintopainikkeen *Poista* poistaa teoksen vahvistuksen jälkeen. Poisto vie mu
 
 ### Kokoomateoksen ja novellien muokkaaminen
 
-**Novellit.** Kokoelmalle ja antologialle lisätään novellit toiminnolla *Muokkaa novelleja*. Valitse ensin henkilö, jolloin *Novellit*-valikkoon tulevat hänen novellinsa, valitse novelli ja paina *Lisää*. Jos novellia ei vielä ole tietokannassa, *Uusi* avaa novellilomakkeen. Novellien järjestystä muutetaan vasemman reunan nuolilla, ja rivin **×** poistaa novellin kokoelmasta (itse novelli jää tietokantaan). Lopuksi paina *Tallenna*.
+**Novellit.** Kokoelmalle ja antologialle lisätään novellit toiminnolla *Muokkaa novelleja*. Valitse ensin henkilö, jolloin *Novelli*-valikkoon tulevat hänen novellinsa, valitse novelli ja paina *Lisää*. Jos novellia ei vielä ole tietokannassa, *Uusi* avaa novellilomakkeen. Novellien järjestystä muutetaan vasemman reunan nuolilla, ja rivin **×** poistaa novellin kokoelmasta (itse novelli jää tietokantaan). Lopuksi paina *Tallenna*.
 
 ![Kokoelman novellien muokkaus](images/yllapito/novellien-muokkaus.png)
 
@@ -221,7 +224,7 @@ Jos uusi painos on lähes samanlainen kuin jokin olemassa oleva, kopiointi on yl
 
 #### Painoksen muokkaaminen ja kopioiminen
 
-Kynäkuvake avaa painoslomakkeen. Ikkunan otsikossa näkyy, mitä painosta muokataan (esim. *Muokkaa painosta: Vihreä matka, 1. painos 1979*), ja lomake on jaettu osiin: *Painos*, *Kustantaja ja sarja*, *Tekijät*, *Kirja esineenä* sekä *Lähde ja tila*.
+Kynäkuvake avaa painoslomakkeen. Ikkunan otsikossa näkyy, mitä painosta muokataan (*Muokkaa painosta* ja sen alla esim. *Kapteeni Nemo, 1. painos 1935*), ja lomake on jaettu osiin: *Painos*, *Kustantaja ja sarja*, *Tekijät*, *Kirja esineenä* sekä *Lähde ja tila*.
 
 ![Painoksen muokkauslomake](images/yllapito/painoksen-muokkaus.png)
 
@@ -288,7 +291,7 @@ Teoksille voi kerätä käytettyjen kirjojen hintoja antikvariaattien verkkokaup
 
 **Painoksen hinnat.** Painoksen €-kuvake avaa painoksen tallennetut hinnat. Värit kertovat, kuinka varmasti ilmoitus on tunnistettu juuri tähän painokseen. Ylläpitäjä voi muokata ja poistaa rivejä sekä lisätä hinnan käsin *Lisää hinta* -painikkeella. Käsin lisätessä voi liittää ilmoituksen osoitteen ja painaa *Hae*, jolloin tiedot täytetään sivulta. Muuten lähde, kunto ja hinta täytetään itse.
 
-![Painoksen hinnat ja käsin lisäys](images/yllapito/painoksen-hinnat.png)
+![Painoksen hinnat](images/yllapito/painoksen-hinnat.png)
 
 ## Henkilöt
 
