@@ -30,6 +30,8 @@ Kaikki lisäys- ja muokkauslomakkeet (teos, painos, henkilö, novelli, palkinnot
 * **Tallentamattomat muutokset eivät katoa huomaamatta.** Jos suljet ikkunan Esc-näppäimellä tai ruksista, kun lomakkeessa on tallentamattomia muutoksia, sivu kysyy *Hylätäänkö muutokset?* ja kertoo, mitä kenttiä muutit. *Jatka muokkausta* palaa lomakkeeseen, *Hylkää muutokset* sulkee ikkunan. Myös sivun uudelleenlataus tai välilehden sulkeminen kysyy ensin. (Selaimen Takaisin-painike ei vielä kysy.)
 * **Epäonnistunut tallennus ei sulje ikkunaa.** Syy näkyy ikkunan yläreunassa, ja kirjoittamasi tiedot ovat tallessa; korjaa ja tallenna uudelleen.
 * **Tallenna-painike on pois käytöstä tallennuksen ajan** (*Tallennetaan…*), joten yksi painallus tallentaa kerran.
+* **Kenttien nimet ovat kenttien yläpuolella** aina samassa paikassa, olipa kenttä tyhjä tai täytetty. Pakolliset kentät on merkitty tähdellä (*). Tekijä-, linkki- ja aliasriveillä on sarakkeiden nimet; rivi lisätään *Lisää tekijä* (*Lisää linkki*, *Lisää alias*) -painikkeella ja poistetaan rivin roskakorista.
+* **Kuvauksen muokkaimessa** ovat lihavointi, kursiivi, linkki, luettelot ja *Poista muotoilu*, joka poistaa myös toisesta lähteestä liitetyt värit ja fontit.
 
 ## Ylläpitovalikko
 
@@ -107,7 +109,7 @@ Toiminnot on kuvattu tarkemmin kohdassa [Samankaltaiset asiasanat](#samankaltais
 
 ### Teosten linkkien lähteet
 
-Teosten linkeillä on lähde, esimerkiksi *Kirjasampo* tai *Wikipedia*. Lähde on teoslomakkeen linkin *Kuvaus*-kenttä, ja se näytetään linkin nimenä teossivulla. Tämä kortti listaa kaikki lähteet sekä sen, montako linkkiä ja teosta kullakin lähteellä on. Listaa voi rajata hakukentällä ja järjestää sarakkeiden otsikoista.
+Teosten linkeillä on lähde, esimerkiksi *Kirjasampo* tai *Wikipedia*. Lähde on teoslomakkeen linkin *Sivusto*-kenttä, ja se näytetään linkin nimenä teossivulla. Tämä kortti listaa kaikki lähteet sekä sen, montako linkkiä ja teosta kullakin lähteellä on. Listaa voi rajata hakukentällä ja järjestää sarakkeiden otsikoista.
 
 ![Teosten linkkien lähteet -kortti](images/yllapito/linkkien-lahteet.png)
 
@@ -151,10 +153,10 @@ Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Saman lomakkeen saa auki myös 
 | Kirjasarjan numero | Teoksen numero sarjassa sellaisena kuin se näytetään, esim. *8* tai *1A*. |
 | Kirjasarjan järjestys | Numero, jonka mukaan sarjan teokset järjestetään. Tarvitaan, jos numero ei itsessään järjesty oikein. |
 | Tyyppi | Romaani, kokoelma, antologia jne. |
-| Tekijät | Teoksen tekijät rooleineen: kirjoittaja, toimittaja tai esiintyy (kun henkilö esiintyy teoksessa, esim. elämäkerrat). Kuvaus-kenttään voi kirjoittaa lisätietoa. Rivejä lisätään ja poistetaan **+** ja **–** -painikkeilla. |
+| Tekijät | Teoksen tekijät rooleineen: kirjoittaja, toimittaja tai esiintyy (kun henkilö esiintyy teoksessa, esim. elämäkerrat). *Lisätieto*-kenttään voi kirjoittaa lisätietoa. Rivi lisätään *Lisää tekijä* -painikkeella ja poistetaan rivin roskakorista. |
 | Genret | Yksi tai useampi järjestelmän genreistä. |
-| Asiasanat | Asiasanat valitaan kirjoittamalla. Uuden asiasanan voi luoda **+**-painikkeella. Katso asiasanojen periaatteet sivulta [Asiasanat](Asiasanat). |
-| Linkit | Linkit teosta käsitteleville sivuille, esim. Kirjasampoon tai Wikipediaan. Kuvaus on linkin lähde, ja se näytetään linkin nimenä (ks. [Teosten linkkien lähteet](#teosten-linkkien-lähteet)). |
+| Asiasanat | Asiasanat valitaan kirjoittamalla ja valitsemalla ehdotuksista. Uuden asiasanan saa kirjoittamalla sen nimen ja valitsemalla ehdotuksista *Lisää uusi: …*. Katso asiasanojen periaatteet sivulta [Asiasanat](Asiasanat). |
+| Linkit | Linkit teosta käsitteleville sivuille, esim. Kirjasampoon tai Wikipediaan: *Osoite* ja *Sivusto*. Sivusto on linkin lähde, ja se näytetään linkin nimenä (ks. [Teosten linkkien lähteet](#teosten-linkkien-lähteet)). Rivi lisätään *Lisää linkki* -painikkeella ja poistetaan rivin roskakorista. |
 | Kuvaus | Teoksen kuvaus muotoiltuna tekstinä. |
 | Kuvauksen lähde | Mistä kuvaus on peräisin, jos se ei ole itse kirjoitettu. |
 | Muuta | Muut teosta koskevat tiedot. |
@@ -409,10 +411,10 @@ Uuden henkilön voi lisätä [Ylläpito-valikosta](#ylläpitovalikko) tai henkil
 | Vaihtoehtoinen nimi (etunimi sukunimi) | Pakollinen. Nimi luonnollisessa järjestyksessä, esim. *Anne Leinonen*. Tämä näytetään henkilösivun otsikkona. |
 | Koko nimi (etunimet sukunimet) | Henkilön täydellinen nimi, jos se poikkeaa edellisestä. |
 | Muita käytettyjä nimen muotoja | Muut kirjoitusasut vapaana tekstinä, esim. eri translitteroinnit. |
-| Aliakset | Henkilön salanimet. Kukin salanimi on oma henkilönsä tietokannassa, ja se valitaan tähän kirjoittamalla (vähintään kolme merkkiä). Rivejä lisätään ja poistetaan **+** ja **–** -painikkeilla. |
+| Aliakset | Henkilön salanimet. Kukin salanimi on oma henkilönsä tietokannassa, ja se valitaan tähän kirjoittamalla (vähintään kolme merkkiä). Rivi lisätään *Lisää alias* -painikkeella ja poistetaan rivin roskakorista. |
 | Syntymävuosi, Kuolinvuosi | Vuosiluvut. |
 | Kansallisuus | Valitaan listasta kirjoittamalla. |
-| Linkit | Linkit henkilöä käsitteleville sivuille. Kuvaus on linkin nimi henkilösivulla. |
+| Linkit | Linkit henkilöä käsitteleville sivuille: *Osoite* ja *Sivusto*. Sivusto on linkin nimi henkilösivulla. |
 | Kuvaus | Henkilön esittely muotoiltuna tekstinä. |
 | Lähde | Kuvauksen lähde. |
 | Wikidata QID | Henkilön Wikidata-tunniste, esim. *Q11851673*. Sitä käytetään kuvan hakemiseen (ks. [Kuva](#kuva)). |
