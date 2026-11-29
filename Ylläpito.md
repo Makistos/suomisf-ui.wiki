@@ -146,7 +146,7 @@ Toimintopainikkeen *Muokkaa* avaa teoslomakkeen. Ikkunan otsikossa näkyy teokse
 |---|---|
 | Nimeke | Teoksen suomenkielinen nimi. |
 | Alaotsikko | Mahdollinen alaotsikko. |
-| Alkuperäinen nimeke | Alkuteoksen nimi. Jätetään tyhjäksi kotimaisilla teoksilla. |
+| Alkuperäinen nimeke | Alkuteoksen nimi. Voi olla tyhjä kotimaisilla teoksilla. |
 | Julkaisuvuosi | Teoksen ensimmäinen julkaisuvuosi millä tahansa kielellä. |
 | Kieli | Alkuteoksen kieli. |
 | Kirjasarja | Sarja, johon teos kuuluu (esim. *Jules Vernen romaanit*). Kirjasarja kuvaa teosten yhteyttä, kustantajan sarja on painoksen tieto. |
