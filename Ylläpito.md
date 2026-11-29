@@ -264,7 +264,7 @@ Kosketusnäytöllä (puhelin, tabletti) hiiren oikeaa painiketta ei ole, joten k
 
 ### Palkinnot
 
-Toimintopainikkeen *Palkinnot* avaa teoksen palkintojen listan. Kullakin rivillä on vuosi, palkinto ja kategoria. Palkinto valitaan kirjoittamalla, ja kategorialistassa ovat vain ne valitun palkinnon kategoriat, jotka koskevat teoksia. *Lisää palkinto* lisää uuden rivin ja roskakori poistaa rivin. Muutokset tallentuvat vasta *Tallenna*-painikkeesta.
+Toimintopainikkeen *Palkinnot* avaa teoksen palkintojen listan. Kullakin rivillä on vuosi, palkinto ja kategoria (sarakkeiden nimet näkyvät rivien yläpuolella). Palkinto valitaan kirjoittamalla, ja kategorialistassa ovat vain ne valitun palkinnon kategoriat, jotka koskevat teoksia. *Lisää palkinto* lisää uuden rivin ja roskakori poistaa rivin. Muutokset tallentuvat vasta *Tallenna*-painikkeesta.
 
 ![Teoksen palkinnot](images/yllapito/teoksen-palkinnot.png)
 
@@ -403,13 +403,15 @@ Henkilösivun teoslistoissa (*Kirjoittanut* ja *Esiintyy* välilehdillä *Teokse
 
 Uuden henkilön voi lisätä [Ylläpito-valikosta](#ylläpitovalikko) tai henkilösivun toimintopainikkeen *Uusi henkilö* -toiminnolla. Henkilö syntyy myös automaattisesti, kun teoksen, painoksen tai novellin lomakkeelle kirjoitetaan tekijä, jota ei löydy tietokannasta. Tällöin henkilöllä on pelkkä nimi, ja muut tiedot täydennetään henkilösivulta *Muokkaa*-toiminnolla.
 
+Lomake on jaettu osiin *Nimet*, *Elämä*, *Esittely* ja *Linkit*, ja ikkunan otsikossa näkyy henkilön nimi.
+
 ![Henkilön muokkauslomake](images/yllapito/henkilon-muokkaus.png)
 
 | Kenttä | Sisältö |
 |---|---|
-| Nimi (sukunimi, etunimi) | Pakollinen. Nimi, jolla henkilö järjestetään listoissa, esim. *Leinonen, Anne*. |
-| Vaihtoehtoinen nimi (etunimi sukunimi) | Pakollinen. Nimi luonnollisessa järjestyksessä, esim. *Anne Leinonen*. Tämä näytetään henkilösivun otsikkona. |
-| Koko nimi (etunimet sukunimet) | Henkilön täydellinen nimi, jos se poikkeaa edellisestä. |
+| Nimi | Pakollinen, muodossa *Sukunimi, Etunimi*. Nimi, jolla henkilö järjestetään listoissa, esim. *Leinonen, Anne*. |
+| Vaihtoehtoinen nimi | Pakollinen, muodossa *Etunimi Sukunimi*. Nimi luonnollisessa järjestyksessä, esim. *Anne Leinonen*. Tämä näytetään henkilösivun otsikkona. |
+| Koko nimi | Henkilön täydellinen nimi muodossa *Etunimet Sukunimet*, jos se poikkeaa edellisestä. |
 | Muita käytettyjä nimen muotoja | Muut kirjoitusasut vapaana tekstinä, esim. eri translitteroinnit. |
 | Aliakset | Henkilön salanimet. Kukin salanimi on oma henkilönsä tietokannassa, ja se valitaan tähän kirjoittamalla (vähintään kolme merkkiä). Rivi lisätään *Lisää alias* -painikkeella ja poistetaan rivin roskakorista. |
 | Syntymävuosi, Kuolinvuosi | Vuosiluvut. |
@@ -468,7 +470,7 @@ Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
 
 ### Novellin muokkaaminen
 
-*Muokkaa* avaa novellilomakkeen.
+*Muokkaa* avaa novellilomakkeen. Lomake on jaettu osiin *Perustiedot*, *Tekijät*, *Luokittelu* ja *Muistiinpanot*, ja ikkunan otsikossa näkyy novellin nimi.
 
 ![Novellin muokkauslomake](images/yllapito/novellin-muokkaus.png)
 
@@ -478,7 +480,7 @@ Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
 | Alkuperäinen nimi | Alkuperäinen nimi käännetyillä novelleilla. |
 | Muistiinpanot | Vapaamuotoiset lisätiedot. |
 | Alkuperäinen julkaisuvuosi | Vuosi, jona novelli julkaistiin ensimmäisen kerran millä tahansa kielellä. |
-| Tyyppi | Novelli, pitkä novelli, pienoisromaani, runo, raapale, filk-laulu, artikkeli, esipuhe tai jälkisanat. |
+| Tyyppi | Valinta: novelli, pitkä novelli, pienoisromaani, runo, raapale, filk-laulu, artikkeli, esipuhe tai jälkisanat. |
 | Kieli | Alkukieli. |
 | Genret, Asiasanat | Kuten teoksilla. |
 | Tekijät | Kirjoittaja, kääntäjä tai esiintyy (kun henkilö esiintyy tekstissä). Kääntäjä merkitään novellille, koska käännös kulkee novellin mukana kirjasta toiseen. |
@@ -505,7 +507,7 @@ Uusi lehti lisätään minkä tahansa lehden sivun toiminnolla *Uusi lehti*, ja 
 |---|---|
 | Nimi | Pakollinen. Lehden nimi. |
 | Kustantaja | Lehden julkaisija, esim. yhdistys. Valitaan kustantajista kirjoittamalla. |
-| Tyyppi | Pakollinen. Fanzine, SF-lehti, kauhulehti tai muu lehti. |
+| Tyyppi | Pakollinen valinta: fanzine, SF-lehti, kauhulehti tai muu lehti. |
 | Linkki | Lehden kotisivu. |
 | ISSN | Lehden ISSN. |
 | (tekstikenttä) | Lehden kuvaus. |
@@ -606,7 +608,7 @@ Asiasanoja lisätään teoksille, novelleille ja lehdille niiden lomakkeilla. Uu
 
 ### Asiasanan muokkaaminen
 
-*Muokkaa* avaa lomakkeen, jossa ovat asiasanan **nimi**, **tyyppi** (aihe, alagenre, tyyli, toimija, paikka, aika tai lista) ja **kuvaus**. Muutokset tallentuvat *Vaihda*-painikkeesta.
+*Muokkaa* avaa lomakkeen, jossa ovat asiasanan **nimi**, **tyyppi** (aihe, alagenre, tyyli, toimija, paikka, aika tai lista) ja **kuvaus**. Tyyppi valitaan napsauttamalla. Muutokset tallentuvat *Tallenna*-painikkeesta.
 
 Lomakkeen alaosassa on asiasanan **samankaltaiset asiasanat**: kunkin kohdalla näkyy, onko kyse kaksoiskappaleesta vai liittyvästä asiasanasta ja millä perusteella se on löytynyt. Nämä muutokset tallentuvat heti:
 
