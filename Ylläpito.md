@@ -376,6 +376,19 @@ Novellihakemistosta (`/shortstoryindex`) on uusi versio vain ylläpitäjille: pa
 
 Käyttäjän sivusta (`/users/:id`), käyttäjäluettelosta (`/users`) ja ylläpitosivusta (`/admin`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi profiilisivu*, *Uusi käyttäjäluettelo* ja *Uusi ylläpitosivu* tai **Vaihto+U**. Käyttäjän sivulla on välilehdet Kokoelma, Muistilista, Luetut ja Tilastot määrineen; listat ovat sivuittain (25 tai 50), ja niitä voi hakea, järjestää ja rajata kunnon tai mielipiteen mukaan. Hinnan perässä lukee, kuinka hyvin hinta vastaa painosta. Oman sivun omistaja voi ladata listan CSV-tiedostona, ja sivu kertoo, että listat näkyvät kaikille. Tilastoissa ovat määrät, kokoelman arvo erittelyineen sekä genret, kustantajat ja painovuodet palkkeina. Ylläpitosivulla työkalujen valintapainikkeet ovat rivissä sivun yläosassa, ja kerrallaan näkyy yksi työkalu; valinta on osoitteessa (esim. `/admin?tyokalu=asiasanaparit`). Yläreunassa ovat pikatoiminnot Uusi teos, Uusi henkilö, Muutokset ja Käyttäjät.
 
+### Palaute
+
+Uuden ylläpitosivun ensimmäinen työkalu on **Palaute**: käyttäjien ja vierailijoiden viestit ylläpidolle (päävalikon *Palaute*). Työkalun painikkeessa ja *Ylläpito*-valikon perässä näkyy lukemattomien viestien määrä. Vasemmalla on viestilista (oletuksena avoimet eli *Lukematta*, *Luettu* ja *Vastattu*; rajaus tilan ja aiheen mukaan), oikealla valittu viesti. Kaikki valinnat ovat osoitteessa, esim. `/admin?tyokalu=palaute&tila=lukematta&viesti=12`.
+
+* Viestin avaaminen merkitsee sen luetuksi. Viestissä näkyvät aihe, sivu, jota se koskee (linkkinä), lähettäjä ja viestit kuvineen. Viestien teksti näytetään aina tekstinä.
+* **Kirjautuneelle käyttäjälle** vastataan sivulla: *Vastaa käyttäjälle* (teksti ja enintään kolme kuvaa), jolloin tila on *Vastattu* ja vastaus näkyy käyttäjän *Omissa viesteissä*. Käyttäjän uusi vastaus palauttaa viestin tilaan *Lukematta*.
+* **Vierailijalle** vastataan omasta sähköpostista: osoite on linkki, joka avaa oman sähköpostiohjelmasi. Merkitse viesti sitten *Merkitse vastatuksi*. Ilman sähköpostia vierailijalle ei voi vastata.
+* *Valmis* päättää käsittelyn; *Avaa uudelleen* palauttaa viestin luetuksi.
+* **Ylläpidon keskustelu** on vain ylläpitäjille näkyvä muotoiltu teksti (*Tallenna keskustelu*); sen alla näkyy, kuka tallensi viimeksi ja milloin.
+* *Poista henkilötiedot* poistaa viestin sähköpostiosoitteen ja kuvat, mutta teksti, sivu ja keskustelu jäävät. *Poista viesti* poistaa kaiken. Molemmat kysyvät varmistuksen.
+
+Uudesta viestistä ja käyttäjän vastauksesta lähtee ilmoitus ylläpidon Discord-kanavalle, jos se on otettu käyttöön; ilmoituksessa ei ole sähköpostiosoitetta eikä kuvia.
+
 ### Uudet uusimpien lisäysten ja muutosten sivut (kokeilu)
 
 Uusimmista lisäyksistä (`/latest`) ja muutoksista (`/changes`) on uudet versiot vain ylläpitäjille: painikkeet *Uusi uusimpien sivu* ja *Uusi muutossivu* tai **Vaihto+U**. Sivut linkittävät toisiinsa yläreunassa. Uusimmissa lisäyksissä ovat välilehdet Teokset, Painokset, Novellit, Henkilöt ja Kannet, uusin ensin; *Näytä seuraavat 20* lisää listaan. Muutossivulla on palkki jokaiselle 30 päivästä (palkista pääsee sen päivän muutoksiin), rajaukset nimellä, tyypillä ja toiminnolla sekä ylläpitäjille käyttäjällä. Muutokset näytetään päivittäin: kohde, muutetut kentät, käyttäjä (vain ylläpitäjille) ja toiminto; *Historia* avaa teoksen muutoshistorian. *Vanhemmat muutokset* hakee aiemmat päivät. Muut kuin ylläpitäjät eivät näe uudessa syötteessä käyttäjien nimiä eivätkä vanhoja arvoja.

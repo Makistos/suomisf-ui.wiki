@@ -46,7 +46,8 @@ Valikon sisältö riippuu siitä, oletko kirjautunut:
 
 * **Kirjat**, **Lehdet** ja **Novellit** vievät kirjojen hakuun, lehtiluetteloon ja novellien hakuun.
 * **Hakemistot** (kirjautuneena **Muut**) sisältää Kirjaehdotukset, Henkilöt, Kustantajat, Kirjasarjat, Kustantajan sarjat, Asiasanat, Palkinnot ja Tietokirjat. Kirjautuneena siellä on lisäksi **Tilastot**.
-* **Käyttäjävalikko** (henkilökuvake) sisältää kirjautumattomana *Kirjaudu* ja *Rekisteröidy*. Kirjautuneena kuvakkeen vieressä näkyy käyttäjänimesi, ja valikossa ovat *Käyttäjät*, *Omat tiedot* ja *Kirjaudu ulos*.
+* **Palaute** avaa ikkunan, jolla voi lähettää viestin ylläpidolle, ks. [Virheiden ilmoittaminen](#virheiden-ilmoittaminen).
+* **Käyttäjävalikko** (henkilökuvake) sisältää kirjautumattomana *Kirjaudu* ja *Rekisteröidy*. Kirjautuneena kuvakkeen vieressä näkyy käyttäjänimesi, ja valikossa ovat *Käyttäjät*, *Omat viestit*, *Omat tiedot* ja *Kirjaudu ulos*. Kun ylläpito on vastannut viestiisi, nimesi ja *Omat viestit* -kohdan perässä näkyy lukemattomien vastausten määrä, esim. *Omat viestit (1)*.
 
 ![Päävalikko kirjautumattomana, Hakemistot avattuna](images/ohje/valikko-kirjautumaton.png)
 
@@ -538,4 +539,14 @@ Käyttöliittymä on tehty TypeScriptillä ja Reactilla (komponenttikirjasto Pri
 
 Bibliografiassa on varmasti virheitä ja puutteita. Tietoja on koottu monista lähteistä, ja jopa Kansalliskirjaston tiedoissa on virheitä ja siitä puuttuu paljon painoksia.
 
-Sekä sisällöllisistä virheistä että sivuston toimintaan liittyvistä ongelmista voi ilmoittaa sähköpostilla osoitteeseen **yp (at) sf-bibliografia.fi**. Kerro ilmoituksessa, mitä sivua tai kirjaa asia koskee (esim. sivun osoite) ja mikä tieto on väärin tai puuttuu. Jos tiedät oikean tiedon lähteen, mainitse sekin.
+Sekä sisällöllisistä virheistä että sivuston toimintaan liittyvistä ongelmista voi ilmoittaa päävalikon **Palaute**-kohdasta. Viestin voi lähettää kuka tahansa, myös kirjautumaton:
+
+* Valitse **aihe**: *Virhe tai puute tiedoissa*, *Bugi sivustossa* tai *Muu palaute*.
+* Jos olet teoksen, painoksen, henkilön tai muun tietosivun kohdalla, valinta *Koskee tätä sivua* on valmiina, ja sivu tallentuu viestin mukaan. Poista valinta, jos viesti ei koske sivua.
+* Kirjoita **viesti**: mikä tieto on väärin tai puuttuu ja mistä oikean tiedon voi tarkistaa.
+* **Sähköposti** ei ole pakollinen. Jos haluat vastauksen, kirjoita osoitteesi; sitä käytetään vain vastaamiseen.
+* Voit liittää enintään kolme **kuvaa** (jpg, png tai webp), esimerkiksi valokuvan kirjan kannesta tai nimiösivusta.
+
+Kirjautuneena sähköpostikenttään tulee valmiiksi tilisi osoite, ja ylläpidon vastaukset näkyvät sivulla **Omat viestit** (käyttäjävalikossa). Siellä näet lähettämäsi viestit, niiden tilan (*Odottaa*, *Vastattu*, *Käsitelty*) ja ylläpidon vastaukset, ja voit vastata takaisin, myös kuvan kanssa.
+
+Ilmoittaa voi myös sähköpostilla osoitteeseen **yp (at) sf-bibliografia.fi**. Kerro silloin, mitä sivua tai kirjaa asia koskee (esim. sivun osoite) ja mikä tieto on väärin tai puuttuu.
