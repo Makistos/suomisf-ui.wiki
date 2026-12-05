@@ -253,7 +253,7 @@ Kynäkuvake avaa painoslomakkeen. Ikkunan otsikossa näkyy, mitä painosta muoka
 
 Jos painoksella ei ole kansikuvaa, painoksen kohdalla on ylläpitäjälle *Lisää kuva* -painike, josta valitaan kuvatiedosto koneelta tai puhelimesta (puhelimessa myös kameralla otettu kuva). Kuva tallentuu heti valinnan jälkeen.
 
-Selain pienentää tai suurentaa kuvan ennen tallennusta tasan 500 pikselin korkuiseksi; leveys muuttuu samassa suhteessa. Kuva tallennetaan JPEG-muodossa, joten myös PNG-kuvat ja kuvakaappaukset käyvät. Jos selain ei osaa lukea kuvaa (esim. HEIC-kuva Android-puhelimessa), sivulle tulee virheilmoitus; muunna kuva silloin JPEG-muotoon. Alle 500 pikselin korkuinen kuva suurennetaan ja näyttää siksi sumealta, joten käytä mieluummin isompaa kuvaa. Jos samanniminen kuva on jo palvelimella (puhelimet antavat usein kaikille kuville saman nimen), uuden kuvan nimeen lisätään numero, eikä vanha kuva korvaudu.
+Palvelin pienentää tai suurentaa kuvan tallennettaessa tasan 500 pikselin korkuiseksi; leveys muuttuu samassa suhteessa. Pienennys tehdään laadukkaasti (pikselien keskiarvoistus), joten teksti pysyy terävänä; valmiiksi 500 pikselin korkuista JPEG-kuvaa ei muuteta. Selain muuntaa muut kuvamuodot JPEGiksi, joten myös PNG-kuvat ja kuvakaappaukset käyvät, ja pienentää yli 2000 pikselin korkuiset kuvat (esim. puhelinkuvat) ennen lähetystä. Jos selain ei osaa lukea kuvaa (esim. HEIC-kuva Android-puhelimessa), sivulle tulee virheilmoitus; muunna kuva silloin JPEG-muotoon. Jos palvelin ei osaa lukea kuvaa, tulee virhe *Kuvaa ei voitu lukea* eikä mitään tallenneta. Alle 500 pikselin korkuinen kuva suurennetaan ja näyttää siksi sumealta, joten käytä mieluummin isompaa kuvaa. Jos samanniminen kuva on jo palvelimella (puhelimet antavat usein kaikille kuville saman nimen), uuden kuvan nimeen lisätään numero, eikä vanha kuva korvaudu.
 
 Olemassa olevan kuvan toiminnot saa auki napsauttamalla kuvaa hiiren oikealla painikkeella:
 
@@ -745,7 +745,7 @@ Yhteistä kansikuville:
 * Kun kohteella ei ole kuvaa, ylläpitäjälle näkyy *Lisää kuva* -painike. Kuva tallentuu heti, kun tiedosto on valittu.
 * Kuvan oikean painikkeen valikossa ovat *Lisää kuva* (esim. takakansi), *Poista kuva* ja *Kopioi osoite*. Jos kuvia on useita, niiden välillä liikutaan kuvan reunojen nuolilla.
 * **Poista kuva** poistaa näkyvissä olevan kuvan heti, ilman vahvistusta. Kosketusnäytöllä kuvan alla ovat **+**- ja roskakoripainikkeet, ja poisto kysyy vahvistuksen.
-* Kuva muutetaan ennen tallennusta tasan 500 pikselin korkuiseksi JPEG-kuvaksi. Samanniminen vanha kuva ei korvaudu, vaan uuden nimeen lisätään numero.
+* Palvelin muuttaa kuvan tallennettaessa tasan 500 pikselin korkuiseksi JPEG-kuvaksi. Samanniminen vanha kuva ei korvaudu, vaan uuden nimeen lisätään numero.
 * Kun painos kopioidaan, kopio viittaa samaan kuvatiedostoon kuin alkuperäinen.
 
 Kuvien alkuperästä: kansikuvat on koottu useilta sivustoilta, ja osa on itse skannattuja. Henkilökuviksi valitaan vain kuvia, joiden lisenssi sallii uudelleenkäytön, ja kuvan tekijä ja lisenssi tallennetaan kuvan mukana.
