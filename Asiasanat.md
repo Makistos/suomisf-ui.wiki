@@ -47,6 +47,8 @@ Kirjasampo käyttää asiasanojen yhdistelmiä, kuten alalaidassa oleva "etsint�
 
 Tallenna-napin painaminen tallentaa asiasanat teokselle ja kirjaa päivämäärän. Jo olemassaolevia asiasanoja ei koskaan poisteta vaikka Kirjasammosta asiasanaa ei löytyisikään.
 
+Asiasanoja voi liittää myös kirjasarjoille: kirjasarjan muokkauslomakkeen *Asiasanat*-kenttä toimii kuten teoslomakkeella. Sarjat näkyvät asiasanan sivulla *Kirjasarjat*-otsikon alla, ja ne lasketaan mukaan asiasanan käyttömäärään asiasanaluettelossa. Asiasanaa, jota kirjasarja käyttää, ei voi poistaa ennen kuin se on otettu pois sarjoilta.
+
 ## Kirjasammon semanttinen haku
 
 Kirjasammosta voi hakea teoksia semanttisella haulla. Alla oleva esimerkki hakee kaikki teokset, joilta löytyy sekä tieteiskirjallisuus että kulttikirjat tiedoista. Tämän haun voi syöttää osoitteessa https://ldf.fi/kirjasampo/sparql.
