@@ -210,6 +210,22 @@ Lisäksi samaan kirjasarjaan kuuluvia teoksia näytetään vain yksi ja muista s
 
 Listoja ei lasketa sivua avattaessa. Ne laskee taustalla ajettava ohjelma `scripts/work_similarity.py`, joka ajetaan tarvittaessa, esimerkiksi asiasanoitusten jälkeen. Jos tiedot eivät ole muuttuneet edellisestä ajosta, ohjelma ei tee mitään. Muokattu teos näkyy siis listoilla vasta seuraavan ajon jälkeen.
 
+### Sovitukset
+
+Teossivun *Sovitukset*-osiossa näkyvät teoksesta tehdyt elokuvat ja tv-sarjat. Ne muodostetaan teoksen linkeistä: TMDb-, Wikipedia- ja Wikidata-linkeistä luetaan sovituksen tiedot (tyyppi, nimet, ohjaajat tai kanavat, vuodet), ja saman sovituksen IMDb-, Elonet- ja Internet Archive -linkit näytetään samalla rivillä. Osio näkyy teoksille, joilla on asiasana *elokuva* tai *tv-sarja*.
+
+**Lisää sovitus** (uudella teossivulla Sovitukset-otsikon vieressä tai ylläpitolaatikossa, nykyisellä sivulla pikavalikossa) hakee sovituksen Wikidata-tunnisteella (esim. *Q114819*) tai suomen- tai englanninkielisen Wikipedia-sivun osoitteella. Esikatselun jälkeen *Tallenna* lisää teokselle suomenkielisen Wikipedia-sivun linkin tai, jos sellaista ei ole, englanninkielisen. Jos kummallakaan kielellä ei ole sivua, lisätään Wikidata-linkki. Teokselle lisätään tarvittaessa myös asiasana *elokuva* tai *tv-sarja*.
+
+**Muokkaa sovituksia** (Sovitukset-otsikon vieressä tai pikavalikossa, kun teoksella on sovituksia) avaa ikkunan, jossa on teoksen kaikki sovitukset:
+
+* **Lisääminen:** *Lisää Wikidatasta / Wikipediasta* avaa Lisää sovitus -ikkunan. *Lisää linkillä* avaa tyhjän kortin, johon voi kirjoittaa yhden tai useamman linkin (TMDb, Wikipedia, Wikidata, IMDb, Elonet tai Internet Archive).
+* **Muokkaaminen:** *Muokkaa* avaa sovituksen kortin. Linkkejä voi lisätä (*+ Linkki*) ja poistaa. Tyypin, nimet, ohjaajat tai kanavat (pilkulla erotettuina) ja vuodet voi kirjoittaa käsin. Kentän alla näkyy, mitä lähteessä on (*Lähde: …* tai *Lähteessä ei tietoa*), ja ↺ palauttaa lähteen tiedon. Käsin kirjoitetut tiedot ovat sovituksen, eivät teoksen: ne näkyvät kaikilla teoksilla, joilla on sama sovitus (kortti kertoo, montako niitä on), eikä lähteen uudelleenluku kumoa niitä.
+* **Poistaminen:** *Poista sovitus* poistaa sovituksen linkit tältä teokselta. Muut teokset eivät muutu. Kun poistettava on teoksen viimeinen sovitus, vahvistusikkunassa on valinta (oletuksena päällä), joka poistaa myös asiasanan *elokuva* tai *tv-sarja*.
+
+Jos toinen ylläpitäjä on muuttanut sovitusta sillä välin, tallennus ilmoittaa *Sovitus on muuttunut, avaa lomake uudelleen.* ja ikkuna lukee sovitukset uudelleen. Muutokset näkyvät teoksen muutoshistoriassa (*Linkit*, *Sovitus*).
+
+Teoslomakkeessa lisätty Wikipedia-linkki on tavallinen linkki (yleensä kirjan oma artikkeli), eikä siitä lueta sovitusta. Elokuvan tai sarjan Wikipedia-sivu kannattaa siksi lisätä Lisää sovitus- tai Muokkaa sovituksia -ikkunassa. Taustalla ajettava ohjelma lukee päivittäin uudelleen vielä käynnissä olevat sarjat ja lukemiset, jotka epäonnistuivat.
+
 ### Painokset
 
 Teossivun *Painokset*-välilehdellä ovat teoksen kaikki painokset. Ylläpitäjän painoskohtaiset kuvakkeet (muokkaa, kopioi, poista) näkyvät vain, kun painos näytetään yksinään. Näkymissä *Lyhyt* ja *Tiivistetty* samankaltaiset painokset yhdistetään yhdeksi riviksi, eikä niitä voi muokata. Valitse siksi näkymä **Kaikki**, kun haluat muokata painoksia.
