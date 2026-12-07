@@ -224,6 +224,8 @@ Teossivun *Sovitukset*-osiossa näkyvät teoksesta tehdyt elokuvat ja tv-sarjat.
 
 **Kirjasarjan sovitukset.** Jos elokuva tai sarja perustuu koko kirjasarjaan, sen linkit lisätään kirjasarjalle eikä jokaiselle kirjalle: kirjasarjan sivulla (uudella sivulla *Sovitukset*-osion otsikon vieressä tai pikavalikossa, nykyisellä sivulla pikavalikossa) ovat samat *Lisää sovitus*- ja *Muokkaa sovituksia* -ikkunat, ja Lisää sovitus antaa kirjasarjalle asiasanan *elokuva* tai *tv-sarja*. Kirjasarjan sovitus näkyy sarjan ja sen alasarjojen jokaisen teoksen sivulla rivillä *Kirjasarjan sovitus: <sarja>*, vaikkei teoksella olisi asiasanaa, ja Sovitukset-sivulla yhtenä kirjasarjan rivinä, jonka *Perustuu teoksiin* luettelee sarjan ja alasarjojen kirjat. Teoksen Muokkaa sovituksia -ikkunassa kirjasarjan linkit ja sovituksen tiedot näkyvät harmaina (*Muokkaa kirjasarjan sivulla*); teoksen omat linkit samaan sovitukseen voi poistaa siellä. Jos elokuva on linkitetty sekä kirjaan että sen kirjasarjaan, sitä muokataan kirjasarjan sivulla: kirjan Muokkaa sovituksia -ikkunassa sovituksen tiedot ovat lukittuja ja yhteinen linkki näkyy harmaana kirjasarjan linkkinä. Sen vieressä oleva *Poista teoksen oma linkki* poistaa vain kirjan oman kopion linkistä; kirjasarjan linkki ja sovitus kirjan sivulla säilyvät.
 
+**Novellin sovitukset.** Jos elokuva tai sarja perustuu novelliin (esim. *Rita Hayworth ja Shawshankin vankila*), sen linkit lisätään novellille eikä kokoelmalle: novellin sivulla (uudella sivulla *Sovitukset*-osion otsikon vieressä tai, kun sovituksia ei vielä ole, pikavalikossa; nykyisellä sivulla pikavalikossa) ovat samat *Lisää sovitus*- ja *Muokkaa sovituksia* -ikkunat, ja Lisää sovitus antaa novellille asiasanan *elokuva* tai *tv-sarja*. Linkit voi lisätä myös novellilomakkeen *Linkit*-osassa. Novellin sovitus näkyy jokaisen kokoelman ja antologian sivulla, jossa novelli on, rivillä *Novellista: <novelli>*, vaikkei kokoelmalla olisi asiasanaa, ja Sovitukset-sivulla novellin rivinä kirjailijan teosten joukossa (*Kokoelmissa:* luettelee kokoelmat). Kokoelman Muokkaa sovituksia -ikkunassa novellin sovitus näkyy harmaana (*Muokkaa novellin sivulla*): sitä muokataan aina novellin sivulla. Jos sama elokuva on linkitetty myös novellin kokoelman kirjasarjaan, se näkyy kirjasarjan sovituksena.
+
 Jos toinen ylläpitäjä on muuttanut sovitusta sillä välin, tallennus ilmoittaa *Sovitus on muuttunut, avaa lomake uudelleen.* ja ikkuna lukee sovitukset uudelleen. Muutokset näkyvät teoksen muutoshistoriassa (*Linkit*, *Sovitus*).
 
 Teoslomakkeessa lisätty Wikipedia-linkki on tavallinen linkki (yleensä kirjan oma artikkeli), eikä siitä lueta sovitusta. Elokuvan tai sarjan Wikipedia-sivu kannattaa siksi lisätä Lisää sovitus- tai Muokkaa sovituksia -ikkunassa. Taustalla ajettava ohjelma lukee päivittäin uudelleen vielä käynnissä olevat sarjat ja lukemiset, jotka epäonnistuivat.
@@ -502,11 +504,11 @@ Novelleiksi tallennetaan kaikki lyhyet tekstit, jotka julkaistaan kokoelmissa, a
 
 Uusia novelleja ei lisätä novellisivulta, vaan sen kautta, mihin novelli kuuluu: kokoelman *Muokkaa novelleja* -toiminnolla (ks. [Kokoomateoksen ja novellien muokkaaminen](#kokoomateoksen-ja-novellien-muokkaaminen)) tai lehden numeron sisällön kautta (ks. [Artikkelit ja novellit](#artikkelit-ja-novellit)). Kummassakin on *Uusi*-painike, joka avaa novellilomakkeen.
 
-Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
+Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista* sekä *Lisää sovitus* (uudella sivulla vain, kun sovituksia ei vielä ole) ja nykyisellä sivulla *Muokkaa sovituksia* (kun novellilla on sovituksia). Sovituksista ks. [Sovitukset](#sovitukset).
 
 ### Novellin muokkaaminen
 
-*Muokkaa* avaa novellilomakkeen. Lomake on jaettu osiin *Perustiedot*, *Tekijät*, *Luokittelu* ja *Muistiinpanot*, ja ikkunan otsikossa näkyy novellin nimi.
+*Muokkaa* avaa novellilomakkeen. Lomake on jaettu osiin *Perustiedot*, *Tekijät*, *Luokittelu*, *Linkit* ja *Muistiinpanot*, ja ikkunan otsikossa näkyy novellin nimi.
 
 ![Novellin muokkauslomake](images/yllapito/novellin-muokkaus.png)
 
@@ -519,6 +521,7 @@ Novellisivun toimintopainikkeessa ovat *Muokkaa*, *Palkinnot* ja *Poista*.
 | Tyyppi | Valinta: novelli, pitkä novelli, pienoisromaani, runo, raapale, filk-laulu, artikkeli, esipuhe tai jälkisanat. |
 | Kieli | Alkukieli. |
 | Genret, Asiasanat | Kuten teoksilla. |
+| Linkit | Kuten teoksilla. Elokuvan tai sarjan linkit (TMDb, IMDb ym.) näkyvät novellin sivulla *Sovitukset*-osiossa, kun novellilla on asiasana *elokuva* tai *tv-sarja*; muut linkit näkyvät linkkeinä. |
 | Tekijät | Kirjoittaja, kääntäjä tai esiintyy (kun henkilö esiintyy tekstissä). Kääntäjä merkitään novellille, koska käännös kulkee novellin mukana kirjasta toiseen. |
 
 Novelli poistetaan novellisivun toimintopainikkeen *Poista*-toiminnolla; lomakkeessa ei ole poistopainiketta.
