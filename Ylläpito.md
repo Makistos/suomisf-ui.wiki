@@ -738,7 +738,7 @@ Palkinnon kategorioita ei voi lisätä tai muokata käyttöliittymästä. Uudet 
 
 Joidenkin palkintojen voittajat voi tuoda ulkoisesta lähteestä: ulkomaisten palkintojen osalta [sfadb.com](https://www.sfadb.com/)-sivustolta ja osan muista Wikipediasta. Jos palkinnolle on lähde, sen sivun toimintopainikkeessa on *Tuo voittajat*.
 
-Toiminto hakee lähteestä kaikki voittajat ja yrittää löytää kullekin vastaavan teoksen tai novellin tietokannasta alkuperäisen nimen ja tekijän perusteella. Kokonaan henkilöille myönnettävissä palkinnoissa (esim. SFWA:n Grand Master) haetaan vastaava henkilö. Mitään ei tallenneta ennen kuin valitset rivit ja painat *Tallenna valitut*.
+Toiminto hakee lähteestä kaikki voittajat ja yrittää löytää kullekin vastaavan teoksen tai novellin tietokannasta alkuperäisen nimen ja tekijän perusteella. Kokonaan henkilöille myönnettävissä palkinnoissa (esim. SFWA:n Grand Master) haetaan vastaava henkilö. Suomenkielisestä Wikipediasta tuotavissa käännöskirjojen palkinnoissa (Tähtivaeltaja, Tähtifantasia, Blogistanian kirjallisuuspalkinnot) teos haetaan myös suomenkielisellä nimellä. Blogistanian kirjallisuuspalkinnoista tuodaan kolme listaa omiin kategorioihinsa: Finlandia (*Paras romaani*), Globalia (*Paras ulkomainen romaani*) ja Kuopus (*Paras lasten- tai nuortenkirja*). Tieto-listaa ei tuoda. Mitään ei tallenneta ennen kuin valitset rivit ja painat *Tallenna valitut*.
 
 ![Voittajien tuonnin esikatselu](images/yllapito/voittajien-tuonti.png)
 
