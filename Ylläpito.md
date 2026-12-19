@@ -98,6 +98,18 @@ Valitse lukumäärä ja paina *Hae teoksia*. Teossivulla asiasanat tuodaan *Tuo 
 
 ![Kirjasampo-asiasanat tuomatta -kortti, haku Ei Kirjasampo-linkkiä](images/yllapito/kirjasampo-ei-linkkia.png)
 
+### Kirjasampo: puuttuvat
+
+Tarkistaa, onko Kirjasampo lisännyt teoksia, joilla on asiasana *puuttuu_kirjasammosta*. Paina *Aloita tarkistus*. Tarkistus käy läpi merkittyjen teosten kirjoittajat:
+
+* Jos kirjoittajalla on Kirjasampo-linkki, luetaan hänen Kirjasampo-sivunsa teosluettelo.
+* Jos linkkiä ei ole, kirjoittajaa haetaan Kirjasammosta nimellä. Kun samanniminen henkilö löytyy, hänelle tallennetaan Kirjasampo-linkki (muutoshistoriaan tarkistuksen aloittajan nimissä), jolloin seuraava tarkistus ei hae häntä enää. Jos henkilöä ei löydy, hänen teoksensa ovat yhä Kirjasammosta poissa.
+* Teokset, joilla ei ole kirjoittajaa, haetaan nimellä. Niiden löydöissä lukee *vain nimi*, koska tekijää ei ole voitu tarkistaa.
+
+Kirjasampoon tehdään yksi haku minuutissa, joten tarkistus kestää useita tunteja. Se jatkuu palvelimella, vaikka sivun sulkee, ja jatkaa siitä mihin jäi, jos palvelin käynnistetään uudelleen. Kerrallaan voi olla käynnissä vain yksi tarkistus. Kaikki ylläpitäjät näkevät käynnissä olevan tarkistuksen edistymisen, aloittajan ja aloitusajan, ja sen voi keskeyttää *Keskeytä*-napilla. Muuten sivulla näkyy, milloin edellinen tarkistus tehtiin ja mitä se löysi.
+
+Löytyneet-listassa on teos, sen kirjoittaja ja linkki teokseen Kirjasammossa. Tarkistus ei muuta teoksia: lisää teokselle Kirjasampo-linkki ja poista asiasana *puuttuu_kirjasammosta* itse. Teos, jolle linkki on jo lisätty, näkyy listassa yliviivattuna.
+
 Kun asiasanat on tuotu, teos ei enää näy tässä haussa, vaikka tuonti ei olisi lisännyt yhtään uutta asiasanaa. Jos kaikki teokset on käyty läpi, haku vastaa "Teoksia ei löytynyt".
 
 ### Samankaltaiset asiasanat
