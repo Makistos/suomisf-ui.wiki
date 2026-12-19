@@ -108,7 +108,7 @@ Tarkistaa, onko Kirjasampo lisännyt teoksia, joilla on asiasana *puuttuu_kirjas
 
 Kirjasampoon tehdään yksi haku minuutissa, joten tarkistus kestää useita tunteja. Se jatkuu palvelimella, vaikka sivun sulkee, ja jatkaa siitä mihin jäi, jos palvelin käynnistetään uudelleen. Kerrallaan voi olla käynnissä vain yksi tarkistus. Kaikki ylläpitäjät näkevät käynnissä olevan tarkistuksen edistymisen, aloittajan ja aloitusajan, ja sen voi keskeyttää *Keskeytä*-napilla. Muuten sivulla näkyy, milloin edellinen tarkistus tehtiin ja mitä se löysi.
 
-Löytyneet-listassa on teos, sen kirjoittaja ja linkki teokseen Kirjasammossa. Tarkistus ei muuta teoksia: lisää teokselle Kirjasampo-linkki ja poista asiasana *puuttuu_kirjasammosta* itse. Teos, jolle linkki on jo lisätty, näkyy listassa yliviivattuna.
+Löytyneet-listassa on teos, sen kirjoittaja ja linkki teokseen Kirjasammossa. Tarkistus ei muuta teoksia itse. Kun löytö on oikea, paina sen kohdalla *Lisää linkki ja poista asiasana*: teokselle lisätään löydetty Kirjasampo-linkki (ellei sillä jo ole Kirjasampo-linkkiä) ja siltä poistetaan asiasana *puuttuu_kirjasammosta*. Molemmat muutokset kirjataan muutoshistoriaan napin painajan nimissä. *Vain nimi* -löydöissä katso ensin Kirjasammosta, että kyse on samasta teoksesta. Käsitelty löytö näkyy listassa yliviivattuna ja merkinnällä *(käsitelty)*.
 
 Kun asiasanat on tuotu, teos ei enää näy tässä haussa, vaikka tuonti ei olisi lisännyt yhtään uutta asiasanaa. Jos kaikki teokset on käyty läpi, haku vastaa "Teoksia ei löytynyt".
 
