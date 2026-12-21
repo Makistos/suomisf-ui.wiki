@@ -442,7 +442,7 @@ Omalle profiilisivullesi pääset päävalikon käyttäjävalikosta: **Omat tied
 * **Muistilista:** muistilistallasi olevat painokset samalla tavalla.
 * **Luetut:** luetuiksi merkitsemäsi teokset: tekijä, nimi, vuosi, arvio ja muistiinpano.
 
-Listoja voi hakea nimellä, kirjoittajalla, kustantajalla tai huomautuksella ja järjestää *Järjestys*-valinnalla. Kokoelman ja muistilistan voi rajata kunnon mukaan ja luetut arvion mukaan (*Mielipide*). Listat näytetään sivuittain (25 tai 50 riviä). Omalla sivullasi *Lataa CSV* lataa koko listan taulukkolaskentaan.
+Listoja voi hakea nimellä, kirjoittajalla, kustantajalla tai huomautuksella ja järjestää *Järjestys*-valinnalla. Kokoelman ja muistilistan voi rajata kunnon mukaan ja luetut arvion mukaan (*Mielipide*). Listat näytetään sivuittain (25 tai 50 riviä). Omalla sivullasi *Lataa CSV* lataa koko listan taulukkolaskentaan ja *Lataa PDF* tulostettavaksi taulukoksi.
 
 ### Tilastot
 
