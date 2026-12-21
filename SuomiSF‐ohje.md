@@ -267,6 +267,7 @@ Henkilön sivun yläosassa ovat:
 * kuva, jos sellainen on löytynyt, sekä sen tekijä ja lisenssi
 * nimi ja tiedot: koko nimi, salanimet tai oikea henkilö (ks. [Salanimet](#salanimet)), muut nimet, kansallisuus, elinvuodet ja roolit (esim. *kirjoittaja, kääntäjä*). Roolit tulevat henkilön omista tekijyyksistä: kirja tai artikkeli, jossa henkilö vain esiintyy tai jonka aiheena hän on, ei anna roolia.
 * **Tuotanto:** kirjojen, painosten, novellien ja artikkelien sekä palkintojen määrät
+* **Sovitukset:** henkilön kirjoista ja novelleista tehtyjen elokuvien, tv-sarjojen ja kuunnelmien määrä; linkki avaa tuotannon **Sovitukset**-välilehden, jossa ne ovat samassa muodossa kuin Hakemistot-valikon Sovitukset-sivulla. Mukana ovat salanimellä kirjoitetut teokset, ei toimitettuja tai suomennettuja.
 * esittely, joka aukeaa painikkeesta *Näytä kuvaus*
 
 Sivupalkissa ovat **Genret**-palkit, **Yleisimmät asiasanat** ja **Linkit** muille sivustoille.
